@@ -1,0 +1,21 @@
+// Paste into Power BI Desktop: Modeling > New measure. Tables come from dashboard/powerbi_data/*.csv
+// Relationships: mcda_results[phone_id] -> smartphones[phone_id] (many to one)
+//                specifications[phone_id] -> smartphones[phone_id] (one to one)
+
+Phones = COUNTROWS ( smartphones )
+
+Median Price = MEDIAN ( smartphones[price] )
+
+Average Price = AVERAGE ( smartphones[price] )
+
+Share 5G =
+DIVIDE ( CALCULATE ( COUNTROWS ( smartphones ), specifications[has_5g] = 1 ), [Phones] )
+
+Avg Battery mAh = AVERAGE ( specifications[battery_mah] )
+
+Top 10 TOPSIS Flag =
+IF ( CALCULATE ( MIN ( mcda_results[rank] ), mcda_results[method] = "topsis" ) <= 10, 1, 0 )
+
+Avg TOPSIS Score = CALCULATE ( AVERAGE ( mcda_results[score] ), mcda_results[method] = "topsis" )
+
+Avg SAW Score = CALCULATE ( AVERAGE ( mcda_results[score] ), mcda_results[method] = "saw" )

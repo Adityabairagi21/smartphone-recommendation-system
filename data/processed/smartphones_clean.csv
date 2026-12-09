@@ -1,0 +1,981 @@
+phone_id,brand_name,model,price,rating,has_5g,has_nfc,has_ir_blaster,processor_brand,num_cores,processor_speed,battery_capacity,fast_charging_available,fast_charging,ram_capacity,internal_memory,screen_size,refresh_rate,num_rear_cameras,num_front_cameras,os,primary_camera_rear,primary_camera_front,extended_memory_available,extended_upto,resolution_width,resolution_height,plausible,cpu_proxy,ppi,price_per_gb_ram,has_fast_charging,mcda_eligible
+1,oneplus,OnePlus 11 5G,54999,89.0,True,True,False,snapdragon,8.0,3.2,5000.0,1,100.0,12.0,256.0,6.7,120,3,1.0,android,50.0,16.0,0,,1440,3216,True,25.6,525.9210168998101,4583.25,True,True
+2,oneplus,OnePlus Nord CE 2 Lite 5G,19989,81.0,True,False,False,snapdragon,8.0,2.2,5000.0,1,33.0,6.0,128.0,6.59,120,3,1.0,android,64.0,16.0,1,1024.0,1080,2412,True,17.6,401.0247511261829,3331.5,True,True
+3,samsung,Samsung Galaxy A14 5G,16499,75.0,True,False,False,exynos,8.0,2.4,5000.0,1,15.0,4.0,64.0,6.6,90,3,1.0,android,50.0,13.0,1,1024.0,1080,2408,True,19.2,399.8640724050703,4124.75,True,True
+4,motorola,Motorola Moto G62 5G,14999,81.0,True,False,False,snapdragon,8.0,2.2,5000.0,1,,6.0,128.0,6.55,120,3,1.0,android,50.0,16.0,1,1024.0,1080,2400,True,17.6,401.8023609061614,2499.8333333333335,True,True
+5,realme,Realme 10 Pro Plus,24999,82.0,True,False,False,dimensity,8.0,2.6,5000.0,1,67.0,6.0,128.0,6.7,120,3,1.0,android,108.0,16.0,0,,1080,2412,True,20.8,394.44076267485747,4166.5,True,True
+6,samsung,Samsung Galaxy F23 5G (6GB RAM + 128GB),16999,80.0,True,True,False,snapdragon,8.0,2.2,5000.0,1,25.0,6.0,128.0,6.6,120,3,1.0,android,50.0,8.0,1,1024.0,1080,2408,True,17.6,399.8640724050703,2833.1666666666665,True,True
+7,apple,Apple iPhone 14,65999,81.0,True,True,False,bionic,6.0,3.22,3279.0,1,,6.0,128.0,6.1,60,2,1.0,ios,12.0,12.0,0,,1170,2532,True,19.32,457.2543463119592,10999.833333333334,True,True
+8,xiaomi,Xiaomi Redmi Note 12 Pro Plus,29999,86.0,True,False,True,dimensity,8.0,2.6,4980.0,1,120.0,8.0,256.0,6.67,120,3,1.0,android,200.0,16.0,0,,1080,2400,True,20.8,394.57353282389164,3749.875,True,True
+9,nothing,Nothing Phone 1,26749,85.0,True,True,False,snapdragon,8.0,2.5,4500.0,1,33.0,8.0,128.0,6.55,120,2,1.0,android,50.0,16.0,0,,1080,2400,True,20.0,401.8023609061614,3343.625,True,True
+10,oneplus,OnePlus Nord 2T 5G,28999,84.0,True,True,False,dimensity,8.0,3.0,4500.0,1,80.0,8.0,128.0,6.43,90,3,1.0,android,50.0,32.0,0,,1080,2400,True,24.0,409.3010052776606,3624.875,True,True
+11,realme,Realme 10 Pro,18999,82.0,True,False,False,snapdragon,8.0,2.2,5000.0,1,33.0,6.0,128.0,6.72,120,2,1.0,android,108.0,16.0,1,1024.0,1080,2400,True,17.6,391.6377178475234,3166.5,True,True
+12,oppo,Oppo A78,18999,79.0,True,True,False,dimensity,8.0,2.2,5000.0,1,33.0,8.0,128.0,6.56,90,2,1.0,android,50.0,8.0,1,,720,1612,True,17.6,269.1291008656963,2374.875,True,True
+13,xiaomi,Xiaomi Redmi Note 12 Pro 5G,24762,79.0,True,False,True,dimensity,8.0,2.6,5000.0,1,67.0,6.0,128.0,6.67,120,3,1.0,android,50.0,16.0,0,,1080,2400,True,20.8,394.57353282389164,4127.0,True,True
+14,vivo,Vivo T1 5G (6GB RAM + 128GB),16990,80.0,True,False,False,snapdragon,8.0,2.2,5000.0,1,18.0,6.0,128.0,6.58,120,3,1.0,android,50.0,16.0,1,1024.0,1080,2408,True,17.6,401.07946472241093,2831.6666666666665,True,True
+15,samsung,Samsung Galaxy S23 Ultra 5G,114990,,True,True,False,snapdragon,8.0,3.2,5000.0,1,45.0,8.0,256.0,6.8,120,4,1.0,android,200.0,12.0,0,,1440,3088,True,25.6,501.0659916893998,14373.75,True,True
+16,apple,Apple iPhone 13,62999,79.0,True,True,False,bionic,6.0,3.22,3240.0,1,,4.0,128.0,6.1,60,2,1.0,ios,12.0,12.0,0,,1170,2532,True,19.32,457.2543463119592,15749.75,True,True
+17,vivo,Vivo Y16,9999,65.0,False,False,False,helio,8.0,2.3,5000.0,1,10.0,3.0,32.0,6.51,60,2,1.0,android,13.0,5.0,1,,720,1600,True,18.4,269.5141284111989,3333.0,True,True
+18,oppo,OPPO Reno 9 Pro Plus,45999,86.0,True,True,False,snapdragon,8.0,3.2,4700.0,1,80.0,16.0,256.0,6.7,120,3,1.0,android,50.0,32.0,0,,1080,2412,True,25.6,394.44076267485747,2874.9375,True,True
+19,oneplus,OnePlus 10R 5G,32999,86.0,True,True,False,dimensity,8.0,2.85,5000.0,1,80.0,8.0,128.0,6.7,120,3,1.0,android,50.0,16.0,0,,1080,2412,True,22.8,394.44076267485747,4124.875,True,True
+20,vivo,Vivo Y22,14499,72.0,False,False,False,helio,8.0,2.0,5000.0,1,18.0,4.0,64.0,6.55,60,2,1.0,android,50.0,8.0,1,1024.0,720,1612,True,16.0,269.5399849891553,3624.75,True,True
+21,oneplus,OnePlus 11R,39999,85.0,True,True,False,snapdragon,8.0,3.2,5000.0,1,100.0,8.0,128.0,6.7,120,3,1.0,android,50.0,16.0,0,,1080,2412,True,25.6,394.44076267485747,4999.875,True,True
+22,vivo,Vivo V25 Pro 5G,35999,85.0,True,False,False,dimensity,8.0,3.0,4830.0,1,66.0,8.0,128.0,6.56,120,3,1.0,android,64.0,32.0,0,,1080,2376,True,24.0,397.85639181347983,4499.875,True,True
+23,poco,Poco X4 Pro 5G,14999,80.0,True,False,True,snapdragon,8.0,2.2,5000.0,1,67.0,6.0,64.0,6.67,120,3,1.0,android,64.0,16.0,1,1024.0,1080,2400,True,17.6,394.57353282389164,2499.8333333333335,True,True
+24,xiaomi,Xiaomi Redmi Note 12,17859,76.0,True,False,True,snapdragon,8.0,2.0,5000.0,1,33.0,4.0,128.0,6.67,120,3,1.0,android,48.0,13.0,1,1024.0,1080,2400,True,16.0,394.57353282389164,4464.75,True,True
+25,vivo,Vivo V26 Pro,42990,87.0,True,True,False,dimensity,8.0,3.2,4800.0,1,100.0,12.0,256.0,6.7,120,3,1.0,android,64.0,32.0,0,,1080,2400,True,25.6,392.8067856619936,3582.5,True,True
+26,samsung,Samsung Galaxy S20 FE 5G,31239,88.0,True,True,False,snapdragon,8.0,2.84,4500.0,1,,8.0,128.0,6.5,120,3,1.0,android,12.0,32.0,1,,1080,2400,True,22.72,404.89314829774725,3904.875,True,True
+27,oneplus,OnePlus Nord CE 2 Lite 5G (8GB RAM + 128GB),21995,84.0,True,False,False,snapdragon,8.0,2.2,5000.0,1,33.0,8.0,128.0,6.59,120,3,1.0,android,64.0,16.0,1,1024.0,1080,2412,True,17.6,401.0247511261829,2749.375,True,True
+28,apple,Apple iPhone 14 Pro Max,129990,76.0,True,True,False,bionic,6.0,,4323.0,1,,6.0,128.0,6.7,120,3,1.0,ios,48.0,12.0,0,,1290,2796,True,,459.5879875379156,21665.0,True,False
+29,vivo,Vivo V25 5G,27999,83.0,True,False,False,dimensity,8.0,2.0,4500.0,1,44.0,8.0,128.0,6.44,90,3,1.0,android,64.0,50.0,1,1024.0,1080,2408,True,16.0,409.7985835207242,3499.875,True,True
+30,oneplus,OnePlus 11 Pro,69999,,True,True,False,snapdragon,8.0,3.2,4500.0,1,100.0,8.0,128.0,6.7,120,3,1.0,android,50.0,16.0,0,,1440,3216,True,25.6,525.9210168998101,8749.875,True,True
+31,realme,Realme 10 Pro (8GB RAM + 128GB),19999,84.0,True,False,False,snapdragon,8.0,2.2,5000.0,1,33.0,8.0,128.0,6.72,120,2,1.0,android,108.0,16.0,1,1024.0,1080,2400,True,17.6,391.6377178475234,2499.875,True,True
+32,poco,Poco X5 Pro,20999,81.0,True,True,True,snapdragon,8.0,2.4,5000.0,1,67.0,6.0,128.0,6.67,120,3,1.0,android,108.0,16.0,0,,1080,2400,True,19.2,394.57353282389164,3499.8333333333335,True,True
+33,vivo,Vivo V27,27990,83.0,True,False,False,dimensity,8.0,2.2,4700.0,1,67.0,8.0,256.0,6.56,120,3,1.0,android,64.0,50.0,1,,1080,2400,True,17.6,401.18985730721914,3498.75,True,True
+34,apple,Apple iPhone 11,38999,73.0,False,True,False,bionic,6.0,2.65,3110.0,0,,4.0,64.0,6.1,60,2,1.0,ios,12.0,12.0,0,,828,1792,True,15.899999999999999,323.613699324913,9749.75,False,True
+35,samsung,Samsung Galaxy M53 5G,23790,85.0,True,False,False,dimensity,8.0,2.4,5000.0,1,25.0,6.0,128.0,6.7,120,4,1.0,android,108.0,32.0,1,1024.0,1080,2400,True,19.2,392.8067856619936,3965.0,True,True
+36,samsung,Samsung Galaxy S21 FE 5G,39999,87.0,True,True,False,exynos,8.0,2.9,4500.0,1,25.0,8.0,128.0,6.4,120,3,1.0,android,12.0,32.0,0,,1080,2340,True,23.2,402.68871740464743,4999.875,True,True
+37,oppo,Oppo Reno 8T,29990,87.0,True,True,False,snapdragon,8.0,2.2,5000.0,1,66.0,8.0,256.0,6.67,120,3,1.0,android,108.0,16.0,1,1024.0,1080,2400,True,17.6,394.57353282389164,3748.75,True,True
+38,samsung,Samsung Galaxy S22 Ultra 5G,91999,,True,True,False,snapdragon,8.0,3.0,5000.0,1,45.0,12.0,256.0,6.8,120,4,1.0,android,108.0,40.0,0,,1440,3080,True,24.0,500.0,7666.583333333333,True,True
+39,xiaomi,Xiaomi Redmi Note 12 Pro Max 5G,32999,83.0,True,False,True,snapdragon,8.0,2.36,5200.0,1,210.0,6.0,128.0,6.67,120,4,1.0,android,108.0,32.0,1,512.0,1080,2460,True,18.88,402.79364037010095,5499.833333333333,True,True
+40,oppo,OPPO Reno 9 5G,28499,83.0,True,True,False,snapdragon,8.0,2.4,4500.0,1,67.0,8.0,256.0,6.7,120,2,1.0,android,64.0,32.0,0,,1080,2412,True,19.2,394.44076267485747,3562.375,True,True
+41,oneplus,OnePlus Nord CE 3 5G,21999,83.0,True,True,False,snapdragon,8.0,2.2,5000.0,1,67.0,6.0,128.0,6.7,120,3,1.0,android,108.0,16.0,1,1024.0,1080,2412,True,17.6,394.44076267485747,3666.5,True,True
+42,xiaomi,Xiaomi Redmi Note 11 Pro Plus 5G,19999,83.0,True,False,True,snapdragon,8.0,2.2,5000.0,1,67.0,6.0,128.0,6.67,120,3,1.0,android,108.0,16.0,1,1024.0,1080,2400,True,17.6,394.57353282389164,3333.1666666666665,True,True
+43,motorola,Motorola Edge 20 Fusion 5G,18999,87.0,True,True,False,dimensity,8.0,2.4,5000.0,1,30.0,6.0,128.0,6.67,90,3,1.0,android,108.0,32.0,1,1024.0,1080,2400,True,19.2,394.57353282389164,3166.5,True,True
+44,realme,Realme 10 Pro Plus (8GB RAM + 256GB),27999,85.0,True,False,False,dimensity,8.0,2.6,5000.0,1,67.0,8.0,256.0,6.7,120,3,1.0,android,108.0,16.0,0,,1080,2412,True,20.8,394.44076267485747,3499.875,True,True
+45,vivo,Vivo Y35,18499,80.0,False,False,False,snapdragon,8.0,2.4,5000.0,1,44.0,8.0,128.0,6.58,90,3,1.0,android,50.0,16.0,1,1024.0,1080,2408,True,19.2,401.07946472241093,2312.375,True,True
+46,samsung,Samsung Galaxy M33 5G,17478,81.0,True,True,False,exynos,8.0,2.4,6000.0,1,25.0,6.0,128.0,6.6,120,4,1.0,android,50.0,8.0,1,1024.0,1080,2400,True,19.2,398.7584036265693,2913.0,True,True
+47,xiaomi,Xiaomi Redmi Note 11,11936,76.0,False,False,True,snapdragon,8.0,2.4,5000.0,1,33.0,4.0,64.0,6.43,90,4,1.0,android,50.0,13.0,1,512.0,1080,2400,True,19.2,409.3010052776606,2984.0,True,True
+48,realme,Realme C33,8950,64.0,False,False,False,unisoc,8.0,1.8,5000.0,0,,3.0,32.0,6.5,60,2,1.0,android,50.0,5.0,1,1024.0,720,1600,True,14.4,269.92876553183146,2983.3333333333335,False,True
+49,vivo,Vivo Y16 (4GB RAM + 64GB),12489,68.0,False,False,False,helio,8.0,2.3,5000.0,1,10.0,4.0,64.0,6.51,60,2,1.0,android,13.0,5.0,1,,720,1600,True,18.4,269.5141284111989,3122.25,True,True
+50,samsung,Samsung Galaxy A74 5G,42999,,True,True,False,snapdragon,8.0,2.36,5000.0,1,33.0,8.0,128.0,6.7,120,4,1.0,android,108.0,32.0,1,1024.0,1080,2412,True,18.88,394.44076267485747,5374.875,True,True
+51,samsung,Samsung Galaxy A14 5G (6GB RAM + 128GB),18999,79.0,True,False,False,exynos,8.0,2.4,5000.0,1,15.0,6.0,128.0,6.6,90,3,1.0,android,50.0,13.0,1,1024.0,1080,2408,True,19.2,399.8640724050703,3166.5,True,True
+52,iqoo,iQOO Neo 7 5G,29999,82.0,True,True,True,dimensity,8.0,3.1,5000.0,1,120.0,8.0,128.0,6.78,120,3,1.0,android,64.0,16.0,0,,1080,2400,True,24.8,388.1718973355984,3749.875,True,True
+53,jio,Jio JioPhone 5G,11990,64.0,True,False,False,snapdragon,8.0,2.2,5000.0,1,18.0,4.0,32.0,6.5,90,1,1.0,android,13.0,8.0,1,512.0,720,1600,True,17.6,269.92876553183146,2997.5,True,True
+54,motorola,Motorola Moto G82 5G,18999,83.0,True,True,False,snapdragon,8.0,2.2,5000.0,1,30.0,6.0,128.0,6.6,120,3,1.0,android,50.0,16.0,1,1024.0,1080,2400,True,17.6,398.7584036265693,3166.5,True,True
+55,realme,Realme 10,13999,74.0,False,False,False,helio,8.0,2.2,5000.0,1,33.0,4.0,64.0,6.4,90,2,1.0,android,50.0,16.0,1,1024.0,1080,2400,True,17.6,411.2196037398995,3499.75,True,True
+56,realme,Realme 9i 5G,14965,75.0,True,False,False,dimensity,8.0,2.4,5000.0,1,18.0,4.0,64.0,6.6,90,3,1.0,android,50.0,8.0,1,1024.0,1080,2408,True,19.2,399.8640724050703,3741.25,True,True
+57,apple,Apple iPhone 14 Plus,74999,82.0,True,True,False,bionic,6.0,3.22,4325.0,1,,6.0,128.0,6.7,60,2,1.0,ios,12.0,12.0,0,,1284,2778,True,19.32,456.7734819486999,12499.833333333334,True,True
+58,xiaomi,Xiaomi Redmi Note 10S,10999,78.0,False,False,True,helio,8.0,2.05,5000.0,1,33.0,6.0,64.0,6.43,60,4,1.0,android,64.0,13.0,1,512.0,1080,2400,True,16.4,409.3010052776606,1833.1666666666667,True,True
+59,samsung,Samsung Galaxy S23 Plus,84990,89.0,True,True,False,snapdragon,8.0,3.2,4700.0,1,45.0,8.0,256.0,6.6,120,3,1.0,android,50.0,12.0,0,,1080,2340,True,25.6,390.48602899844605,10623.75,True,True
+60,motorola,Motorola Moto G32,10499,75.0,False,False,False,snapdragon,8.0,2.4,5000.0,1,33.0,4.0,64.0,6.55,90,3,1.0,android,50.0,16.0,1,1024.0,1080,2400,True,19.2,401.8023609061614,2624.75,True,True
+61,xiaomi,Xiaomi Redmi Note 13 Pro 5G,17990,78.0,True,True,True,dimensity,8.0,2.0,5000.0,1,67.0,6.0,128.0,6.67,120,3,1.0,android,108.0,16.0,0,,1080,2460,True,16.0,402.79364037010095,2998.3333333333335,True,True
+62,vivo,Vivo S16,29990,85.0,True,True,False,snapdragon,8.0,3.2,4600.0,1,66.0,8.0,128.0,6.78,120,3,1.0,android,64.0,50.0,0,,1080,2400,True,25.6,388.1718973355984,3748.75,True,True
+63,samsung,Samsung Galaxy A23,18499,79.0,False,False,False,snapdragon,8.0,2.4,5000.0,1,25.0,6.0,128.0,6.6,60,4,1.0,android,50.0,8.0,1,1024.0,1080,2408,True,19.2,399.8640724050703,3083.1666666666665,True,True
+64,vivo,Vivo Y22 (6GB RAM + 128GB),16499,75.0,False,False,False,helio,8.0,2.0,5000.0,1,18.0,6.0,128.0,6.55,60,2,1.0,android,50.0,8.0,1,1024.0,720,1612,True,16.0,269.5399849891553,2749.8333333333335,True,True
+65,poco,Poco M4 Pro 5G (6GB RAM + 128GB),14999,81.0,True,False,True,dimensity,8.0,2.4,5000.0,1,33.0,6.0,128.0,6.6,90,2,1.0,android,50.0,16.0,1,1024.0,1080,2400,True,19.2,398.7584036265693,2499.8333333333335,True,True
+66,vivo,Vivo S16 Pro,35499,86.0,True,True,False,dimensity,8.0,3.1,4600.0,1,66.0,8.0,256.0,6.78,120,3,1.0,android,50.0,50.0,0,,1080,2400,True,24.8,388.1718973355984,4437.375,True,True
+67,oneplus,OnePlus 10 Pro 5G,60999,89.0,True,True,False,snapdragon,8.0,3.0,5000.0,1,80.0,8.0,128.0,6.7,120,3,1.0,android,50.0,32.0,0,,1440,3216,True,24.0,525.9210168998101,7624.875,True,True
+68,xiaomi,Xiaomi Redmi Note 12 Pro Plus (12GB RAM + 256GB),32999,87.0,True,False,True,dimensity,8.0,2.6,4980.0,1,120.0,12.0,256.0,6.67,120,3,1.0,android,200.0,16.0,0,,1080,2400,True,20.8,394.57353282389164,2749.9166666666665,True,True
+69,samsung,Samsung Galaxy F23 5G,15999,78.0,True,True,False,snapdragon,8.0,2.2,5000.0,1,25.0,4.0,128.0,6.6,120,3,1.0,android,50.0,8.0,1,1024.0,1080,2408,True,17.6,399.8640724050703,3999.75,True,True
+70,oppo,Oppo Find N Fold,99990,,True,True,False,snapdragon,8.0,3.2,5000.0,1,67.0,8.0,256.0,7.1,120,2,,other,50.0,,0,,1792,1920,True,25.6,369.90710136217587,12498.75,True,True
+71,oppo,OPPO A17K,9499,62.0,False,False,False,helio,8.0,2.3,5000.0,0,,3.0,64.0,6.56,60,1,1.0,android,8.0,5.0,1,1024.0,720,1612,True,18.4,269.1291008656963,3166.3333333333335,False,True
+72,vivo,Vivo V23 5G (12GB RAM + 256GB),27994,86.0,True,False,False,dimensity,8.0,2.5,4200.0,1,44.0,12.0,256.0,6.44,90,3,2.0,android,64.0,50.0,1,,1080,2400,True,20.0,408.66544471045916,2332.8333333333335,True,True
+73,iqoo,iQOO Z6 Lite 5G,13989,75.0,True,False,False,snapdragon,8.0,2.0,5000.0,1,18.0,4.0,64.0,6.58,120,2,1.0,android,50.0,8.0,1,1024.0,1080,2408,True,16.0,401.07946472241093,3497.25,True,True
+74,oneplus,OnePlus 10T,44999,85.0,True,True,False,snapdragon,8.0,3.2,4800.0,1,150.0,8.0,128.0,6.7,120,3,1.0,android,50.0,16.0,0,,1080,2412,True,25.6,394.44076267485747,5624.875,True,True
+75,xiaomi,Xiaomi Redmi Note 10T 5G (6GB RAM +128GB),13999,79.0,True,False,True,dimensity,8.0,2.2,5000.0,1,18.0,6.0,128.0,6.5,90,3,1.0,android,48.0,8.0,1,1024.0,1080,2400,True,17.6,404.89314829774725,2333.1666666666665,True,True
+76,gionee,Gionee G13 Pro,6190,,False,False,False,tiger,4.0,2.0,3500.0,0,,4.0,32.0,6.26,60,2,1.0,other,13.0,5.0,1,,720,1600,True,8.0,280.2774721975886,1547.5,False,True
+77,apple,Apple iPhone 13 Pro,119900,83.0,True,True,False,bionic,6.0,3.22,3095.0,1,,6.0,128.0,6.1,120,3,1.0,ios,12.0,12.0,0,,1170,2532,True,19.32,457.2543463119592,19983.333333333332,True,True
+78,oppo,OPPO F22 Pro,27660,83.0,True,False,False,snapdragon,8.0,2.2,4800.0,1,67.0,8.0,128.0,6.58,120,3,1.0,android,64.0,32.0,1,1024.0,1080,2400,True,17.6,399.97043524853456,3457.5,True,True
+79,samsung,Samsung Galaxy A34 5G,24999,75.0,True,True,False,exynos,8.0,,5000.0,1,33.0,6.0,128.0,6.5,90,4,1.0,android,48.0,13.0,1,1024.0,1080,2400,True,,404.89314829774725,4166.5,True,False
+80,xiaomi,Xiaomi Redmi 10A (4GB RAM + 64GB),8388,66.0,False,False,False,helio,8.0,2.0,5000.0,0,,4.0,64.0,6.53,60,1,1.0,android,13.0,5.0,1,512.0,720,1600,True,16.0,268.68866400565156,2097.0,False,True
+81,motorola,Motorola Moto G72 4G,15999,83.0,False,True,False,helio,8.0,2.2,5000.0,1,33.0,6.0,128.0,6.55,120,3,1.0,android,108.0,16.0,1,,1080,2400,True,17.6,401.8023609061614,2666.5,True,True
+82,samsung,Samsung Galaxy A14 5G (8GB RAM + 128GB),20999,82.0,True,False,False,exynos,8.0,2.4,5000.0,1,15.0,8.0,128.0,6.6,90,3,1.0,android,50.0,13.0,1,1024.0,1080,2408,True,19.2,399.8640724050703,2624.875,True,True
+83,realme,Realme 9 5G,13999,75.0,True,False,False,dimensity,8.0,2.4,5000.0,1,18.0,4.0,64.0,6.5,90,3,1.0,android,48.0,16.0,1,1024.0,1080,2400,True,19.2,404.89314829774725,3499.75,True,True
+84,vivo,Vivo T1 5G (8GB RAM + 128GB),19990,83.0,True,False,False,snapdragon,8.0,2.2,5000.0,1,18.0,8.0,128.0,6.58,120,3,1.0,android,50.0,16.0,1,1024.0,1080,2408,True,17.6,401.07946472241093,2498.75,True,True
+85,samsung,Samsung Galaxy M13 5G,13999,75.0,True,False,False,dimensity,8.0,2.2,5000.0,1,15.0,6.0,128.0,6.5,90,2,1.0,android,50.0,5.0,1,1024.0,720,1600,True,17.6,269.92876553183146,2333.1666666666665,True,True
+86,motorola,Motorola Edge 30 5G,22999,83.0,True,True,False,snapdragon,8.0,2.5,4020.0,1,33.0,6.0,128.0,6.5,144,3,1.0,android,50.0,32.0,0,,1080,2400,True,20.0,404.89314829774725,3833.1666666666665,True,True
+87,samsung,Samsung Galaxy A23 5G,22999,79.0,True,False,False,snapdragon,8.0,2.2,5000.0,1,25.0,6.0,128.0,6.6,120,4,1.0,android,50.0,8.0,1,1024.0,1080,2408,True,17.6,399.8640724050703,3833.1666666666665,True,True
+88,oppo,OPPO K10 5G,16999,79.0,True,False,False,dimensity,8.0,2.4,5000.0,1,33.0,8.0,128.0,6.56,90,2,1.0,android,48.0,8.0,1,1024.0,720,1612,True,19.2,269.1291008656963,2124.875,True,True
+89,xiaomi,Xiaomi Redmi Note 11 (6GB RAM + 128GB),14290,80.0,False,False,True,snapdragon,8.0,2.4,5000.0,1,33.0,6.0,128.0,6.43,90,4,1.0,android,50.0,13.0,1,512.0,1080,2400,True,19.2,409.3010052776606,2381.6666666666665,True,True
+90,samsung,Samsung Galaxy A73 5G,41999,,True,True,False,snapdragon,8.0,2.4,5000.0,1,25.0,8.0,128.0,6.7,120,4,1.0,android,108.0,32.0,1,1024.0,1080,2400,True,19.2,392.8067856619936,5249.875,True,True
+91,vivo,Vivo Y21 2021,13489,69.0,False,False,False,helio,8.0,2.3,5000.0,1,18.0,4.0,64.0,6.51,60,2,1.0,android,13.0,8.0,1,1024.0,720,1600,True,18.4,269.5141284111989,3372.25,True,True
+92,oneplus,OnePlus Ace Racing Edition 5G,22990,83.0,True,True,False,dimensity,8.0,2.85,5000.0,1,,8.0,128.0,6.59,120,3,1.0,android,64.0,16.0,0,,1080,2412,True,22.8,401.0247511261829,2873.75,True,True
+93,motorola,Motorola Moto G62 (8GB RAM + 128GB),16499,84.0,True,False,False,snapdragon,8.0,2.2,5000.0,1,,8.0,128.0,6.55,120,3,1.0,android,50.0,16.0,1,1024.0,1080,2400,True,17.6,401.8023609061614,2062.375,True,True
+94,vivo,Vivo X90 Pro Plus 5G,73999,,True,True,True,snapdragon,8.0,3.2,4700.0,1,80.0,12.0,256.0,6.78,120,4,1.0,android,50.3,32.0,0,,1440,3200,True,25.6,517.5625297807978,6166.583333333333,True,True
+95,realme,Realme C33 (4GB RAM + 64GB),9999,67.0,False,False,False,unisoc,8.0,1.8,5000.0,0,,4.0,64.0,6.5,60,2,1.0,android,50.0,5.0,1,1024.0,720,1600,True,14.4,269.92876553183146,2499.75,False,True
+96,realme,Realme 9i,12499,75.0,False,False,False,snapdragon,8.0,2.4,5000.0,1,33.0,4.0,64.0,6.6,90,3,1.0,android,50.0,16.0,1,1024.0,1080,2412,True,19.2,400.4171378669008,3124.75,True,True
+97,oppo,OPPO A17,12499,72.0,False,False,False,helio,8.0,2.3,5000.0,1,,4.0,64.0,6.56,60,2,1.0,android,50.0,5.0,1,1024.0,720,1612,True,18.4,269.1291008656963,3124.75,True,True
+98,iqoo,iQOO 11 5G,59999,88.0,True,True,False,snapdragon,8.0,3.2,5000.0,1,120.0,8.0,256.0,6.78,144,3,1.0,android,50.0,16.0,0,,1440,3200,True,25.6,517.5625297807978,7499.875,True,True
+99,vivo,Vivo X Fold 5G,106990,,True,True,False,snapdragon,8.0,3.0,4600.0,1,66.0,12.0,256.0,8.03,120,4,1.0,android,50.0,16.0,0,,1916,2160,True,24.0,359.56747090184024,8915.833333333334,True,True
+100,vivo,Vivo T1 5G,15990,78.0,True,False,False,snapdragon,8.0,2.2,5000.0,1,18.0,4.0,128.0,6.58,120,3,1.0,android,50.0,16.0,1,1024.0,1080,2408,True,17.6,401.07946472241093,3997.5,True,True
+101,apple,Apple iPhone 14 Pro,119990,75.0,True,True,False,bionic,6.0,,3200.0,1,,6.0,128.0,6.1,120,3,1.0,ios,48.0,12.0,0,,1179,2556,True,,461.4448931470025,19998.333333333332,True,False
+102,xiaomi,Xiaomi Redmi Note 11 Pro Max 5G,19999,83.0,True,False,True,snapdragon,8.0,2.4,5200.0,1,33.0,6.0,128.0,6.67,120,4,1.0,android,108.0,32.0,1,512.0,1080,2400,True,19.2,394.57353282389164,3333.1666666666665,True,True
+103,motorola,Motorola Moto S30 Pro,23990,83.0,True,False,False,snapdragon,8.0,2.9,4400.0,1,68.0,8.0,128.0,6.55,144,3,1.0,android,50.0,32.0,0,,1080,2460,True,23.2,410.1730658425303,2998.75,True,True
+104,realme,Realme 10s,12999,80.0,True,False,False,dimensity,8.0,2.4,5000.0,1,33.0,8.0,128.0,6.6,90,2,1.0,android,50.0,8.0,1,1024.0,1080,2408,True,19.2,399.8640724050703,1624.875,True,True
+105,oppo,OPPO F19 Pro Plus 5G,19990,82.0,True,False,False,dimensity,8.0,2.4,4310.0,1,50.0,8.0,128.0,6.43,60,4,1.0,android,48.0,16.0,1,256.0,1080,2400,True,19.2,409.3010052776606,2498.75,True,True
+106,xiaomi,Xiaomi 13 Pro 5G,58990,,True,True,True,snapdragon,8.0,3.2,4820.0,1,120.0,8.0,128.0,6.73,120,3,1.0,android,50.3,32.0,0,,1440,3200,True,25.6,521.4077194522747,7373.75,True,True
+107,vivo,Vivo V27 Pro,43999,87.0,True,False,False,dimensity,8.0,3.2,5000.0,1,120.0,12.0,256.0,6.73,144,3,1.0,android,108.0,32.0,0,,1080,2400,True,25.6,391.0557895892061,3666.5833333333335,True,True
+108,samsung,Samsung Galaxy S22 5G,49999,86.0,True,True,False,snapdragon,8.0,3.0,3700.0,1,25.0,8.0,128.0,6.1,120,3,1.0,android,50.0,10.0,0,,1080,2340,True,24.0,422.4930805556957,6249.875,True,True
+109,vivo,Vivo T1 44W (6GB RAM + 128GB),15999,79.0,False,False,False,snapdragon,8.0,2.4,5000.0,1,44.0,6.0,128.0,6.44,60,3,1.0,android,50.0,16.0,1,1024.0,1080,2408,True,19.2,409.7985835207242,2666.5,True,True
+110,oneplus,OnePlus 10R 5G (12GB RAM + 256GB),36999,87.0,True,True,False,dimensity,8.0,2.85,5000.0,1,80.0,12.0,256.0,6.7,120,3,1.0,android,50.0,16.0,0,,1080,2412,True,22.8,394.44076267485747,3083.25,True,True
+111,tecno,Tecno Phantom X2,39999,85.0,True,True,False,dimensity,8.0,3.05,5160.0,1,45.0,8.0,256.0,6.8,120,3,1.0,android,64.0,32.0,0,,1080,2400,True,24.4,387.03021528461136,4999.875,True,True
+112,apple,Apple iPhone 12,51999,74.0,True,True,False,bionic,6.0,3.1,,0,,4.0,64.0,6.1,60,2,1.0,ios,12.0,12.0,0,,1170,2532,True,18.6,457.2543463119592,12999.75,False,False
+113,xiaomi,Xiaomi Redmi K50i 5G,22999,82.0,True,False,True,dimensity,8.0,2.85,5080.0,1,67.0,6.0,128.0,6.6,144,3,1.0,android,64.0,16.0,0,,1080,2460,True,22.8,407.0656941316021,3833.1666666666665,True,True
+114,samsung,Samsung Galaxy A53 5G,31999,87.0,True,True,False,exynos,8.0,2.4,5000.0,1,25.0,6.0,128.0,6.5,120,4,1.0,android,64.0,32.0,1,1024.0,1080,2400,True,19.2,404.89314829774725,5333.166666666667,True,True
+115,xiaomi,Xiaomi Redmi A1,6171,,False,False,False,helio,4.0,2.0,5000.0,1,10.0,2.0,32.0,6.52,60,2,1.0,android,8.0,5.0,1,512.0,720,1600,True,8.0,269.1007631835743,3085.5,True,True
+116,oppo,OPPO Reno8 5G,29340,83.0,True,True,False,dimensity,8.0,3.0,4500.0,1,80.0,8.0,128.0,6.43,90,3,1.0,android,50.0,32.0,0,,1080,2400,True,24.0,409.3010052776606,3667.5,True,True
+117,samsung,Samsung Galaxy M53 5G (8GB RAM + 128GB),25289,87.0,True,False,False,dimensity,8.0,2.4,5000.0,1,25.0,8.0,128.0,6.7,120,4,1.0,android,108.0,32.0,1,1024.0,1080,2400,True,19.2,392.8067856619936,3161.125,True,True
+118,iqoo,iQOO Z6 Pro 5G,21788,78.0,True,False,False,snapdragon,8.0,2.4,4700.0,1,66.0,6.0,128.0,6.44,90,3,1.0,android,64.0,16.0,0,,1080,2404,True,19.2,409.23193495914916,3631.3333333333335,True,True
+119,tesla,Tesla Pi Phone,69999,83.0,True,True,False,,8.0,,5000.0,1,120.0,16.0,512.0,6.73,165,3,1.0,android,50.0,32.0,0,,1080,2448,True,,397.5706094135118,4374.9375,True,False
+120,samsung,Samsung Galaxy S23,70990,88.0,True,True,False,snapdragon,8.0,3.2,3900.0,1,25.0,8.0,128.0,6.1,120,3,1.0,android,50.0,12.0,0,,1080,2340,True,25.6,422.4930805556957,8873.75,True,True
+121,motorola,Motorola Edge 30 Pro 5G,34999,89.0,True,True,False,snapdragon,8.0,3.0,4800.0,1,68.0,8.0,128.0,6.7,144,3,1.0,android,50.0,60.0,0,,1080,2400,True,24.0,392.8067856619936,4374.875,True,True
+122,oneplus,OnePlus Nord 2T (12GB RAM + 256GB),33900,85.0,True,True,False,dimensity,8.0,3.0,4500.0,1,80.0,12.0,256.0,6.43,90,3,1.0,android,50.0,32.0,0,,1080,2400,True,24.0,409.3010052776606,2825.0,True,True
+123,google,Google Pixel 6A,29999,71.0,True,True,False,google,8.0,,4410.0,1,,6.0,128.0,6.14,60,2,1.0,android,12.2,8.0,0,,1080,2400,True,,428.63281171585623,4999.833333333333,True,False
+124,infinix,Infinix Note 12 Pro 5G,18999,84.0,True,False,False,dimensity,8.0,2.4,5000.0,1,33.0,8.0,128.0,6.7,60,3,1.0,android,108.0,16.0,1,2048.0,1080,2400,True,19.2,392.8067856619936,2374.875,True,True
+125,samsung,Samsung Galaxy M33 5G (8GB RAM + 128GB),19499,84.0,True,True,False,exynos,8.0,2.4,6000.0,1,25.0,8.0,128.0,6.6,120,4,1.0,android,50.0,8.0,1,1024.0,1080,2400,True,19.2,398.7584036265693,2437.375,True,True
+126,vivo,Vivo V23 5G,24994,83.0,True,False,False,dimensity,8.0,2.5,4200.0,1,44.0,8.0,128.0,6.44,90,3,2.0,android,64.0,50.0,0,,1080,2400,True,20.0,408.66544471045916,3124.25,True,True
+127,motorola,Motorola Moto G42,10999,78.0,False,True,False,snapdragon,8.0,2.4,5000.0,1,20.0,4.0,64.0,6.47,60,3,1.0,android,50.0,16.0,1,1024.0,1080,2400,True,19.2,406.7705508400861,2749.75,True,True
+128,oneplus,OnePlus Nord CE 2 Lite 5G (8GB RAM + 256GB),24999,85.0,True,False,False,snapdragon,8.0,2.2,5000.0,1,33.0,8.0,256.0,6.59,120,3,1.0,android,64.0,16.0,1,1024.0,1080,2412,True,17.6,401.0247511261829,3124.875,True,True
+129,samsung,Samsung Galaxy A33 5G,25999,82.0,True,True,False,exynos,8.0,2.4,5000.0,1,25.0,6.0,128.0,6.4,90,4,1.0,android,48.0,13.0,1,1024.0,1080,2400,True,19.2,411.2196037398995,4333.166666666667,True,True
+130,google,Google Pixel 7A,34990,69.0,True,True,False,google,8.0,,4410.0,1,,6.0,128.0,6.1,90,2,1.0,android,12.2,8.0,0,,1080,2400,True,,431.44351867792744,5831.666666666667,True,False
+131,xiaomi,Xiaomi Redmi 11 Prime 5G,13466,74.0,True,False,True,dimensity,8.0,2.2,5000.0,1,18.0,4.0,64.0,6.58,90,2,1.0,android,50.0,5.0,1,512.0,1080,2408,True,17.6,401.07946472241093,3366.5,True,True
+132,xiaomi,Xiaomi Redmi Note 10 Lite,9999,76.0,False,False,True,snapdragon,8.0,2.3,5020.0,1,18.0,4.0,64.0,6.67,60,4,1.0,android,48.0,16.0,1,512.0,1080,2400,True,18.4,394.57353282389164,2499.75,True,True
+133,motorola,Motorola Moto E40,7999,71.0,False,False,False,tiger,8.0,1.8,5000.0,0,,4.0,64.0,6.5,90,3,1.0,android,48.0,8.0,1,1024.0,720,1600,True,14.4,269.92876553183146,1999.75,False,True
+134,nothing,Nothing Phone 1 (8GB RAM + 256GB),28249,86.0,True,True,False,snapdragon,8.0,2.5,4500.0,1,33.0,8.0,256.0,6.55,120,2,1.0,android,50.0,16.0,0,,1080,2400,True,20.0,401.8023609061614,3531.125,True,True
+135,poco,Poco X4 Pro 5G (6GB RAM + 128GB),16499,82.0,True,False,True,snapdragon,8.0,2.2,5000.0,1,67.0,6.0,128.0,6.67,120,3,1.0,android,64.0,16.0,1,1024.0,1080,2400,True,17.6,394.57353282389164,2749.8333333333335,True,True
+136,xiaomi,Xiaomi Redmi Note 11 Pro Plus 5G (8GB RAM + 256GB),22999,87.0,True,False,True,snapdragon,8.0,2.2,5000.0,1,67.0,8.0,256.0,6.67,120,3,1.0,android,108.0,16.0,1,1024.0,1080,2400,True,17.6,394.57353282389164,2874.875,True,True
+137,apple,Apple iPhone 11 (128GB),46999,75.0,False,True,False,bionic,6.0,2.65,3110.0,0,,4.0,128.0,6.1,60,2,1.0,ios,12.0,12.0,0,,828,1792,True,15.899999999999999,323.613699324913,11749.75,False,True
+138,realme,Realme C35 (6GB RAM + 128GB),13999,74.0,False,False,False,tiger,8.0,1.8,5000.0,1,18.0,6.0,128.0,6.6,90,3,1.0,android,50.0,8.0,1,1024.0,1080,2408,True,14.4,399.8640724050703,2333.1666666666665,True,True
+139,oppo,OPPO K10,13490,78.0,False,False,False,snapdragon,8.0,2.4,5000.0,1,33.0,6.0,128.0,6.59,90,3,1.0,android,50.0,16.0,1,1024.0,1080,2412,True,19.2,401.0247511261829,2248.3333333333335,True,True
+140,iqoo,iQOO Neo 6 5G,28999,82.0,True,False,True,snapdragon,8.0,3.2,4700.0,1,80.0,8.0,128.0,6.62,120,3,1.0,android,64.0,16.0,0,,1080,2400,True,25.6,397.5536954585132,3624.875,True,True
+141,iqoo,iQOO Z6 5G,15499,78.0,True,False,False,snapdragon,8.0,2.2,5000.0,1,18.0,4.0,128.0,6.58,120,3,1.0,android,50.0,16.0,1,1024.0,1080,2408,True,17.6,401.07946472241093,3874.75,True,True
+142,oppo,OPPO Reno 9 Pro 5G,39999,86.0,True,True,False,dimensity,8.0,2.85,4500.0,1,67.0,16.0,256.0,6.7,120,2,1.0,android,50.0,32.0,0,,1080,2412,True,22.8,394.44076267485747,2499.9375,True,True
+143,poco,Poco M4 Pro 5G,12999,76.0,True,False,True,dimensity,8.0,2.4,5000.0,1,33.0,4.0,64.0,6.6,90,2,1.0,android,50.0,16.0,1,1024.0,1080,2400,True,19.2,398.7584036265693,3249.75,True,True
+144,jio,Jio Phone 3,4499,,False,False,False,,4.0,1.4,2800.0,0,,2.0,64.0,5.0,60,1,1.0,android,5.0,2.0,1,128.0,720,1280,True,5.6,293.7209560109731,2249.5,False,True
+145,oneplus,OnePlus Clover,14999,69.0,False,False,False,snapdragon,8.0,1.8,6000.0,1,18.0,4.0,64.0,6.52,60,3,1.0,android,13.0,8.0,1,,720,1560,True,14.4,263.5181790787059,3749.75,True,True
+146,samsung,Samsung Galaxy F04,8499,68.0,False,False,False,helio,8.0,2.3,5000.0,1,15.0,4.0,64.0,6.5,60,2,1.0,android,13.0,5.0,1,1024.0,720,1600,True,18.4,269.92876553183146,2124.75,True,True
+147,iqoo,iQOO 7,24990,83.0,True,True,False,snapdragon,8.0,3.2,4400.0,1,66.0,8.0,128.0,6.62,120,3,1.0,android,48.0,16.0,0,,1080,2400,True,25.6,397.5536954585132,3123.75,True,True
+148,samsung,Samsung Galaxy M34 5G,16999,84.0,True,True,False,exynos,8.0,2.4,6000.0,1,25.0,6.0,128.0,6.5,120,4,1.0,android,64.0,32.0,1,,1080,2400,True,19.2,404.89314829774725,2833.1666666666665,True,True
+149,xiaomi,Xiaomi Redmi 10,9589,71.0,False,False,False,snapdragon,8.0,2.4,6000.0,1,18.0,4.0,64.0,6.7,60,2,1.0,android,50.0,5.0,1,512.0,720,1600,True,19.2,261.871190441329,2397.25,True,True
+150,apple,Apple iPhone 12 Mini,40999,74.0,True,True,False,bionic,6.0,3.1,,0,,4.0,64.0,5.4,60,2,1.0,ios,12.0,12.0,0,,1080,2340,True,18.6,477.26070210921176,10249.75,False,False
+151,xiaomi,Xiaomi Redmi Note 12 (6GB RAM + 128GB),19988,79.0,True,False,True,snapdragon,8.0,2.0,5000.0,1,33.0,6.0,128.0,6.67,120,3,1.0,android,48.0,13.0,1,1024.0,1080,2400,True,16.0,394.57353282389164,3331.3333333333335,True,True
+152,motorola,Motorola Moto G52,11999,75.0,False,True,False,snapdragon,8.0,2.4,5000.0,1,33.0,4.0,64.0,6.6,90,3,1.0,android,50.0,16.0,1,,2460,1080,True,19.2,407.0656941316021,2999.75,True,True
+153,apple,Apple iPhone 15 Pro Max,142990,79.0,True,True,False,bionic,,,4352.0,1,25.0,8.0,256.0,6.68,120,3,1.0,ios,50.0,12.0,0,,1284,2778,True,,458.14106722399544,17873.75,True,False
+154,oppo,Oppo A98,30990,87.0,True,True,False,snapdragon,8.0,3.0,5000.0,1,67.0,8.0,128.0,6.7,120,2,1.0,android,108.0,16.0,1,1024.0,1080,2412,True,24.0,394.44076267485747,3873.75,True,True
+155,infinix,Infinix Zero 5G 2023,19499,85.0,True,False,False,dimensity,8.0,2.6,5000.0,1,33.0,8.0,256.0,6.78,120,3,1.0,android,50.0,16.0,1,256.0,1080,2460,True,20.8,396.2586403050993,2437.375,True,True
+156,realme,Realme C30,5299,,False,False,False,tiger,8.0,1.82,5000.0,0,,2.0,32.0,6.5,60,1,1.0,android,8.0,5.0,1,1024.0,720,1600,True,14.56,269.92876553183146,2649.5,False,True
+157,oppo,OPPO F21 Pro 5G,25969,82.0,True,False,False,snapdragon,8.0,2.2,4500.0,1,33.0,8.0,128.0,6.43,60,3,1.0,android,64.0,16.0,1,1024.0,1080,2400,True,17.6,409.3010052776606,3246.125,True,True
+158,realme,Realme 11 Pro,28999,82.0,True,False,False,snapdragon,8.0,3.0,5000.0,1,65.0,6.0,128.0,6.4,120,3,1.0,android,64.0,32.0,1,256.0,1080,2400,True,24.0,411.2196037398995,4833.166666666667,True,True
+159,oppo,Oppo Find N2 5G,94990,,True,True,False,snapdragon,8.0,3.2,4520.0,1,67.0,12.0,256.0,7.1,120,3,2.0,,50.0,32.0,0,,1792,1920,True,25.6,369.90710136217587,7915.833333333333,True,True
+160,realme,Realme 9 4G,14999,81.0,False,False,False,snapdragon,8.0,2.4,5000.0,1,33.0,6.0,128.0,6.4,90,3,1.0,android,108.0,16.0,1,256.0,1080,2400,True,19.2,411.2196037398995,2499.8333333333335,True,True
+161,cola,Cola Phone,14999,74.0,False,False,False,helio,8.0,2.2,5000.0,1,33.0,4.0,64.0,6.4,90,2,1.0,android,50.0,16.0,1,1024.0,1080,2400,True,17.6,411.2196037398995,3749.75,True,True
+162,apple,Apple iPhone 13 Pro Max,129900,84.0,True,True,False,bionic,6.0,3.22,4352.0,1,,6.0,128.0,6.7,120,3,1.0,ios,12.0,12.0,0,,1284,2778,True,19.32,456.7734819486999,21650.0,True,True
+163,oppo,Oppo Reno 10 Pro Plus,58990,88.0,True,True,False,snapdragon,8.0,3.2,4700.0,1,80.0,12.0,256.0,6.73,120,4,1.0,android,64.0,32.0,0,,1080,2412,True,25.6,392.6824829006753,4915.833333333333,True,True
+164,vivo,Vivo X90 5G,41990,88.0,True,True,True,dimensity,8.0,3.05,4810.0,1,120.0,8.0,128.0,6.78,120,3,1.0,android,50.0,32.0,0,,1260,2800,True,24.4,452.8672135581981,5248.75,True,True
+165,samsung,Samsung Galaxy F13,10999,74.0,False,True,False,exynos,8.0,2.0,6000.0,1,15.0,4.0,64.0,6.6,60,3,1.0,android,50.0,8.0,1,1024.0,2408,1080,True,16.0,399.8640724050703,2749.75,True,True
+166,xiaomi,Xiaomi Redmi Note 10S (6GB RAM + 128GB),11999,79.0,False,False,True,helio,8.0,2.05,5000.0,1,33.0,6.0,128.0,6.43,60,4,1.0,android,64.0,13.0,1,512.0,1080,2400,True,16.4,409.3010052776606,1999.8333333333333,True,True
+167,realme,Realme 10 (8GB RAM + 128GB),16999,79.0,False,False,False,helio,8.0,2.2,5000.0,1,33.0,8.0,128.0,6.4,90,2,1.0,android,50.0,16.0,1,1024.0,1080,2400,True,17.6,411.2196037398995,2124.875,True,True
+168,iqoo,iQOO 9 SE 5G,30990,83.0,True,True,False,snapdragon,8.0,2.84,4500.0,1,66.0,8.0,128.0,6.62,120,3,1.0,android,48.0,16.0,0,,1080,2400,True,22.72,397.5536954585132,3873.75,True,True
+169,infinix,Infinix Hot 20,17999,75.0,True,False,False,dimensity,8.0,2.4,5000.0,1,18.0,4.0,64.0,6.6,120,2,1.0,android,50.0,8.0,1,1024.0,1080,2408,True,19.2,399.8640724050703,4499.75,True,True
+170,letv,Letv Y1 Pro,5499,,False,False,False,tiger,4.0,2.0,4000.0,0,,4.0,32.0,6.54,60,2,1.0,android,8.0,5.0,0,,720,1560,True,8.0,262.7123130876395,1374.75,False,True
+171,xiaomi,Xiaomi Redmi Note 13 Pro Max 5G,20499,83.0,True,False,True,snapdragon,8.0,2.36,5200.0,1,67.0,6.0,128.0,6.67,120,4,1.0,android,108.0,32.0,1,512.0,1080,2460,True,18.88,402.79364037010095,3416.5,True,True
+172,realme,Realme Narzo 50 Pro 5G,20490,81.0,True,False,False,dimensity,8.0,2.5,5000.0,1,33.0,6.0,128.0,6.4,90,3,1.0,android,48.0,16.0,1,256.0,1080,2400,True,20.0,411.2196037398995,3415.0,True,True
+173,oppo,OPPO A74 5G,15490,77.0,True,False,False,snapdragon,8.0,2.0,5000.0,1,18.0,6.0,128.0,6.5,90,3,1.0,android,48.0,8.0,1,,1080,2400,True,16.0,404.89314829774725,2581.6666666666665,True,True
+174,apple,Apple iPhone 9,29990,61.0,False,True,False,bionic,6.0,2.65,2050.0,1,,3.0,64.0,4.7,60,1,1.0,ios,12.0,7.0,0,,750,1334,True,15.899999999999999,325.6122832234166,9996.666666666666,True,True
+175,iqoo,iQOO Z6 Lite (6GB RAM + 128GB),15499,79.0,True,False,False,snapdragon,8.0,2.0,5000.0,1,18.0,6.0,128.0,6.58,120,2,1.0,android,50.0,8.0,1,1024.0,1080,2408,True,16.0,401.07946472241093,2583.1666666666665,True,True
+176,xiaomi,Xiaomi Redmi Note 11SE,11999,80.0,False,False,True,helio,8.0,2.05,5000.0,1,33.0,6.0,64.0,6.43,60,4,1.0,android,64.0,13.0,1,512.0,1080,2400,True,16.4,409.3010052776606,1999.8333333333333,True,True
+177,realme,Realme Narzo 50,10999,74.0,False,False,False,helio,8.0,2.0,5000.0,1,33.0,4.0,64.0,6.6,120,3,1.0,android,50.0,16.0,1,256.0,1080,2412,True,16.0,400.4171378669008,2749.75,True,True
+178,vivo,Vivo Y75 5G,21990,82.0,True,False,False,dimensity,8.0,2.2,5000.0,1,18.0,8.0,128.0,6.58,60,3,1.0,android,50.0,16.0,1,,1080,2408,True,17.6,401.07946472241093,2748.75,True,True
+179,vivo,Vivo V25 (12GB RAM + 256GB),31999,85.0,True,False,False,dimensity,8.0,2.0,4500.0,1,44.0,12.0,256.0,6.44,90,3,1.0,android,64.0,50.0,1,1024.0,1080,2408,True,16.0,409.7985835207242,2666.5833333333335,True,True
+180,poco,POCO M4 Pro 4G,11999,77.0,False,False,True,helio,8.0,2.05,5000.0,1,33.0,6.0,64.0,6.43,90,3,1.0,android,64.0,16.0,1,1024.0,1080,2400,True,16.4,409.3010052776606,1999.8333333333333,True,True
+181,infinix,Infinix Zero Ultra,36999,89.0,True,False,False,dimensity,8.0,2.5,4500.0,1,180.0,8.0,256.0,6.8,120,3,1.0,android,200.0,32.0,1,,1080,2400,True,20.0,387.03021528461136,4624.875,True,True
+182,tecno,Tecno Spark Go 2023,6999,62.0,False,False,False,helio,4.0,2.0,5000.0,1,10.0,3.0,32.0,6.56,60,2,1.0,android,13.0,5.0,1,256.0,720,1600,True,8.0,267.45990487147935,2333.0,True,True
+183,motorola,Motorola Moto X40,39999,89.0,True,True,False,snapdragon,8.0,3.2,4600.0,1,125.0,8.0,128.0,6.7,165,3,1.0,android,50.0,60.0,0,,1080,2400,True,25.6,392.8067856619936,4999.875,True,True
+184,samsung,Samsung Galaxy F24 5G,14999,78.0,True,True,False,snapdragon,8.0,2.2,5000.0,1,25.0,4.0,128.0,6.6,120,3,1.0,android,50.0,8.0,1,1024.0,1080,2408,True,17.6,399.8640724050703,3749.75,True,True
+185,realme,Realme 10 5G,14499,79.0,True,False,False,dimensity,8.0,2.2,5000.0,1,33.0,8.0,128.0,6.6,90,3,1.0,android,50.0,8.0,1,1024.0,1080,2408,True,17.6,399.8640724050703,1812.375,True,True
+186,oneplus,OnePlus Nord 3 5G,27999,84.0,True,True,False,dimensity,8.0,3.1,4200.0,1,120.0,8.0,128.0,6.43,90,3,1.0,android,50.0,32.0,0,,1080,2400,True,24.8,409.3010052776606,3499.875,True,True
+187,motorola,Motorola Moto G82 (8GB RAM + 128GB),20499,86.0,True,True,False,snapdragon,8.0,2.2,5000.0,1,30.0,8.0,128.0,6.6,120,3,1.0,android,50.0,16.0,1,1024.0,1080,2400,True,17.6,398.7584036265693,2562.375,True,True
+188,ikall,iKall Z19 Pro,8099,60.0,False,False,False,,4.0,1.6,5000.0,0,,4.0,64.0,6.5,60,1,1.0,android,13.0,8.0,1,128.0,720,1600,True,6.4,269.92876553183146,2024.75,False,True
+189,leeco,LeEco S1 Pro,10999,65.0,False,False,False,tiger,4.0,1.8,5000.0,1,10.0,8.0,128.0,6.5,60,2,1.0,android,13.0,5.0,0,,720,1600,True,7.2,269.92876553183146,1374.875,True,True
+190,realme,Realme C2s,3499,63.0,False,False,False,helio,8.0,2.0,4000.0,0,,3.0,32.0,6.1,60,2,1.0,android,13.0,5.0,1,128.0,720,1560,True,16.0,281.6620537037971,1166.3333333333333,False,True
+191,duoqin,Duoqin F22 Pro,9990,,False,False,False,helio,8.0,2.0,2150.0,0,,4.0,64.0,3.54,60,1,1.0,android,8.0,2.0,1,,640,960,True,16.0,325.9255390249934,2497.5,False,True
+192,samsung,Samsung Galaxy M54 5G,34999,85.0,True,False,False,snapdragon,8.0,2.84,6000.0,1,25.0,6.0,128.0,6.67,90,3,1.0,android,64.0,32.0,1,1024.0,1080,2412,True,22.72,396.2148590587024,5833.166666666667,True,True
+193,nokia,Nokia N73 5G,46999,,True,False,False,snapdragon,8.0,3.0,6000.0,1,65.0,12.0,256.0,6.9,120,1,1.0,android,200.0,32.0,1,,1400,3200,True,24.0,506.2101216397965,3916.5833333333335,True,True
+194,motorola,Motorola Edge 30 Fusion 5G,39999,88.0,True,True,False,snapdragon,8.0,2.9,4400.0,1,68.0,8.0,128.0,6.55,144,3,1.0,android,50.0,32.0,0,,1080,2400,True,23.2,401.8023609061614,4999.875,True,True
+195,realme,Realme C35,11828,70.0,False,False,False,tiger,8.0,1.8,5000.0,1,18.0,4.0,64.0,6.6,60,3,1.0,android,50.0,8.0,1,1024.0,1080,2408,True,14.4,399.8640724050703,2957.0,True,True
+196,oppo,OPPO Reno 8 Pro House of Dragon Edition,45999,86.0,True,True,False,dimensity,8.0,2.85,4500.0,1,80.0,12.0,256.0,6.7,120,3,1.0,android,50.0,32.0,0,,1080,2412,True,22.8,394.44076267485747,3833.25,True,True
+197,oneplus,OnePlus Nord CE 3 Lite 5G,18999,81.0,True,False,False,snapdragon,8.0,2.2,5000.0,1,33.0,6.0,128.0,6.59,120,3,1.0,android,50.0,16.0,1,1024.0,1080,2412,True,17.6,401.0247511261829,3166.5,True,True
+198,poco,Poco X4 Pro 5G (8GB RAM + 128GB),17999,84.0,True,False,True,snapdragon,8.0,2.2,5000.0,1,67.0,8.0,128.0,6.67,120,3,1.0,android,64.0,16.0,1,1024.0,1080,2400,True,17.6,394.57353282389164,2249.875,True,True
+199,samsung,Samsung Galaxy M04,8499,66.0,False,False,False,helio,8.0,2.3,5000.0,1,15.0,4.0,64.0,6.5,60,2,1.0,android,13.0,5.0,1,1024.0,720,1600,True,18.4,269.92876553183146,2124.75,True,True
+200,oppo,OPPO A77s,17999,76.0,False,False,False,snapdragon,8.0,2.4,5000.0,1,33.0,8.0,128.0,6.56,90,2,1.0,android,50.0,8.0,1,,720,1600,True,19.2,267.45990487147935,2249.875,True,True
+201,samsung,Samsung Galaxy A13,14450,75.0,False,False,False,,8.0,2.0,5000.0,1,25.0,4.0,64.0,6.6,60,4,1.0,android,50.0,8.0,1,1024.0,1080,2408,True,16.0,399.8640724050703,3612.5,True,True
+202,motorola,Motorola Edge 30 Ultra,54999,,True,True,False,snapdragon,8.0,3.2,4610.0,1,125.0,8.0,128.0,6.67,144,3,1.0,android,200.0,60.0,0,,1080,2400,True,25.6,394.57353282389164,6874.875,True,True
+203,xiaomi,Xiaomi 13 Ultra 5G,71999,,True,True,True,snapdragon,8.0,3.2,5000.0,1,120.0,12.0,256.0,6.6,120,4,1.0,android,108.0,32.0,0,,1440,3200,True,25.6,531.6778715020923,5999.916666666667,True,True
+204,motorola,Motorola Moto G52 (6GB RAM + 128GB),12999,79.0,False,True,False,snapdragon,8.0,2.4,5000.0,1,33.0,6.0,128.0,6.6,90,3,1.0,android,50.0,16.0,1,,2460,1080,True,19.2,407.0656941316021,2166.5,True,True
+205,poco,Poco M4 5G,11499,75.0,True,False,True,dimensity,8.0,2.2,5000.0,1,18.0,4.0,64.0,6.58,90,2,1.0,android,50.0,8.0,1,512.0,1080,2400,True,17.6,399.97043524853456,2874.75,True,True
+206,nothing,Nothing Phone 1 (12GB RAM + 256GB),35999,87.0,True,True,False,snapdragon,8.0,2.5,4500.0,1,33.0,12.0,256.0,6.55,120,2,1.0,android,50.0,16.0,0,,1080,2400,True,20.0,401.8023609061614,2999.9166666666665,True,True
+207,samsung,Samsung Galaxy A54 5G,34999,76.0,True,True,False,exynos,8.0,,5000.0,1,25.0,6.0,128.0,6.4,120,3,1.0,android,50.0,32.0,1,1024.0,1080,2400,True,,411.2196037398995,5833.166666666667,True,False
+208,tecno,Tecno Pova 4,11999,73.0,False,False,False,helio,8.0,2.2,6000.0,1,18.0,8.0,128.0,6.82,90,2,1.0,android,50.0,8.0,1,512.0,720,1600,True,17.6,257.2634862106898,1499.875,True,True
+209,xiaomi,Xiaomi Redmi Note 12 Pro (8GB RAM + 256GB),27994,82.0,True,False,True,dimensity,8.0,2.6,5000.0,1,67.0,8.0,256.0,6.67,120,3,1.0,android,50.0,16.0,0,,1080,2400,True,20.8,394.57353282389164,3499.25,True,True
+210,apple,Apple iPhone 14 Pro Max (256GB),139990,77.0,True,True,False,bionic,6.0,,4323.0,1,,6.0,256.0,6.7,120,3,1.0,ios,48.0,12.0,0,,1290,2796,True,,459.5879875379156,23331.666666666668,True,False
+211,vivo,Vivo V25 Pro (12GB RAM + 256GB),39999,86.0,True,False,False,dimensity,8.0,3.0,4830.0,1,66.0,12.0,256.0,6.56,120,3,1.0,android,64.0,32.0,0,,1080,2376,True,24.0,397.85639181347983,3333.25,True,True
+212,realme,Realme 9 5G (6GB RAM + 128GB),15499,79.0,True,False,False,dimensity,8.0,2.4,5000.0,1,18.0,6.0,128.0,6.5,90,3,1.0,android,48.0,16.0,1,1024.0,1080,2400,True,19.2,404.89314829774725,2583.1666666666665,True,True
+213,realme,Realme 9 Pro 5G,18999,80.0,True,False,False,snapdragon,8.0,2.2,5000.0,1,33.0,6.0,128.0,6.6,120,3,1.0,android,64.0,16.0,1,256.0,1080,2412,True,17.6,400.4171378669008,3166.5,True,True
+214,lava,Lava Blaze 5G,10999,73.0,True,False,False,dimensity,8.0,2.2,5000.0,0,,4.0,128.0,6.5,90,3,1.0,android,50.0,8.0,1,1024.0,1600,720,True,17.6,269.92876553183146,2749.75,False,True
+215,honor,Honor X9a,27999,81.0,True,True,True,snapdragon,8.0,2.2,5100.0,1,40.0,8.0,256.0,6.67,120,3,1.0,android,64.0,16.0,0,,1080,2400,True,17.6,394.57353282389164,3499.875,True,True
+216,google,Google Pixel 7 Pro 5G,81999,,True,True,False,google,8.0,2.85,5000.0,1,30.0,12.0,128.0,6.7,120,3,1.0,android,50.0,10.8,0,,1440,3120,True,22.8,512.8771724158693,6833.25,True,True
+217,tecno,Tecno Pova 3,9999,74.0,False,False,False,helio,8.0,2.0,7000.0,1,33.0,4.0,64.0,6.95,90,3,1.0,android,50.0,8.0,1,256.0,1080,2460,True,16.0,386.5659829163415,2499.75,True,True
+218,vivo,Vivo V23 Pro 5G,31994,85.0,True,False,False,dimensity,8.0,3.0,4300.0,1,44.0,8.0,128.0,6.56,90,3,2.0,android,108.0,50.0,0,,1080,2376,True,24.0,397.85639181347983,3999.25,True,True
+219,samsung,Samsung Galaxy A04e,9299,65.0,False,False,False,helio,8.0,2.3,5000.0,0,,3.0,32.0,6.5,60,2,1.0,android,13.0,5.0,1,1024.0,720,1600,True,18.4,269.92876553183146,3099.6666666666665,False,True
+220,xiaomi,Xiaomi Redmi K60,29990,84.0,True,True,True,snapdragon,8.0,3.2,5500.0,1,67.0,8.0,128.0,6.67,120,3,1.0,android,64.0,16.0,0,,1440,3200,True,25.6,526.0980437651888,3748.75,True,True
+221,realme,Realme 9 Pro Plus 5G,25900,78.0,True,False,False,dimensity,8.0,2.5,4500.0,1,60.0,6.0,128.0,6.4,90,3,1.0,android,50.0,16.0,0,,1080,2400,True,20.0,411.2196037398995,4316.666666666667,True,True
+222,realme,Realme 9i 5G (6GB RAM + 128GB),16999,78.0,True,False,False,dimensity,8.0,2.4,5000.0,1,18.0,6.0,128.0,6.6,90,3,1.0,android,50.0,8.0,1,1024.0,1080,2408,True,19.2,399.8640724050703,2833.1666666666665,True,True
+223,motorola,Motorola Edge 30 5G (8GB RAM + 128GB),24999,85.0,True,True,False,snapdragon,8.0,2.5,4020.0,1,33.0,8.0,128.0,6.5,144,3,1.0,android,50.0,32.0,0,,1080,2400,True,20.0,404.89314829774725,3124.875,True,True
+224,xiaomi,Xiaomi Redmi Note 11 (6GB RAM + 64GB),12188,79.0,False,False,True,snapdragon,8.0,2.4,5000.0,1,33.0,6.0,64.0,6.43,90,4,1.0,android,50.0,13.0,1,512.0,1080,2400,True,19.2,409.3010052776606,2031.3333333333333,True,True
+225,vivo,Vivo Y02,8999,,False,False,False,helio,8.0,,5000.0,1,10.0,3.0,32.0,6.51,60,1,1.0,android,8.0,5.0,1,1024.0,720,1600,True,,269.5141284111989,2999.6666666666665,True,False
+226,poco,POCO C31 (4GB RAM + 64GB),7499,68.0,False,False,False,helio,8.0,2.3,5000.0,0,,4.0,64.0,6.53,60,3,1.0,android,13.0,5.0,1,512.0,720,1600,True,18.4,268.68866400565156,1874.75,False,True
+227,realme,Realme Narzo 50 5G,17999,79.0,True,False,False,dimensity,8.0,2.4,5000.0,1,33.0,6.0,128.0,6.6,90,3,1.0,android,48.0,16.0,1,1024.0,1080,2400,True,19.2,398.7584036265693,2999.8333333333335,True,True
+228,realme,Realme GT Neo 3T,24999,79.0,True,False,False,snapdragon,8.0,3.2,5000.0,1,80.0,6.0,128.0,6.62,120,3,1.0,android,64.0,16.0,0,,1080,2400,True,25.6,397.5536954585132,4166.5,True,True
+229,oppo,OPPO Reno 8 Pro 5G,45999,86.0,True,True,False,dimensity,8.0,2.85,4500.0,1,80.0,12.0,256.0,6.7,120,3,1.0,android,50.0,32.0,0,,1080,2412,True,22.8,394.44076267485747,3833.25,True,True
+230,oneplus,OnePlus 10 Pro 5G (12GB RAM + 256GB),65499,,True,True,False,snapdragon,8.0,3.0,5000.0,1,80.0,12.0,256.0,6.7,120,3,1.0,android,50.0,32.0,0,,1440,3216,True,24.0,525.9210168998101,5458.25,True,True
+231,iqoo,iQOO 11 Pro 5G,58990,89.0,True,True,True,snapdragon,8.0,3.2,4700.0,1,200.0,8.0,256.0,6.78,144,3,1.0,android,50.0,16.0,0,,1440,3200,True,25.6,517.5625297807978,7373.75,True,True
+232,vivo,Vivo T1x 4G,11999,74.0,False,False,False,snapdragon,8.0,2.4,5000.0,1,18.0,4.0,64.0,6.58,90,2,1.0,android,50.0,8.0,1,,1080,2408,True,19.2,401.07946472241093,2999.75,True,True
+233,xiaomi,Xiaomi Redmi 10 Power,11999,77.0,False,False,True,snapdragon,8.0,2.4,6000.0,1,18.0,8.0,128.0,6.7,60,2,1.0,android,50.0,5.0,1,,720,1650,True,19.2,268.6940272598955,1499.875,True,True
+234,oppo,OPPO A58,18990,76.0,True,False,False,dimensity,8.0,2.2,5000.0,1,33.0,6.0,128.0,6.56,90,2,1.0,android,50.0,8.0,1,1024.0,720,1612,True,17.6,269.1291008656963,3165.0,True,True
+235,vivo,Vivo T1 44W,14499,77.0,False,False,False,snapdragon,8.0,2.4,5000.0,1,44.0,4.0,128.0,6.44,60,3,1.0,android,50.0,16.0,1,1024.0,1080,2408,True,19.2,409.7985835207242,3624.75,True,True
+236,xiaomi,Xiaomi Mix Fold 2 5G,106990,,True,True,True,snapdragon,8.0,3.2,4500.0,1,67.0,12.0,256.0,8.02,120,3,1.0,android,50.0,20.0,0,,1914,2160,True,25.6,359.8503740648379,8915.833333333334,True,True
+237,vivo,Vivo Y16 (3GB RAM + 64GB),10499,66.0,False,False,False,helio,8.0,2.3,5000.0,1,10.0,3.0,64.0,6.51,60,2,1.0,android,13.0,5.0,1,,720,1600,True,18.4,269.5141284111989,3499.6666666666665,True,True
+238,oppo,OPPO Reno 8 Z,26990,86.0,True,True,False,snapdragon,8.0,2.2,4500.0,1,33.0,8.0,256.0,6.43,60,3,1.0,android,64.0,16.0,1,1024.0,1080,2400,True,17.6,409.3010052776606,3373.75,True,True
+239,vivo,Vivo Y75 4G,19990,82.0,False,False,False,helio,8.0,2.05,4050.0,1,44.0,8.0,128.0,6.44,60,3,1.0,android,50.0,44.0,1,1024.0,1080,2400,True,16.4,408.66544471045916,2498.75,True,True
+240,xiaomi,Xiaomi Redmi Note 12 Explorer,24999,89.0,True,True,True,dimensity,8.0,2.6,4300.0,1,120.0,8.0,256.0,6.67,120,3,1.0,android,200.0,16.0,1,512.0,1080,2400,True,20.8,394.57353282389164,3124.875,True,True
+241,oppo,OPPO A57 4G (4GB RAM + 64 GB),13969,69.0,False,False,False,helio,8.0,2.3,5000.0,1,33.0,4.0,64.0,6.56,60,2,1.0,android,13.0,8.0,1,,720,1612,True,18.4,269.1291008656963,3492.25,True,True
+242,samsung,Samsung Galaxy A75 5G,44999,83.0,True,True,False,snapdragon,8.0,,5000.0,1,67.0,8.0,128.0,6.7,120,4,1.0,android,108.0,32.0,1,1024.0,1080,2412,True,,394.44076267485747,5624.875,True,False
+243,vivo,Vivo T1 Pro 5G (8GB RAM + 128GB),24999,84.0,True,False,False,snapdragon,8.0,2.4,4700.0,1,66.0,8.0,128.0,6.44,90,3,1.0,android,64.0,16.0,1,1024.0,1080,2404,True,19.2,409.23193495914916,3124.875,True,True
+244,google,Google Pixel 7 5G,53100,86.0,True,True,False,google,8.0,2.85,4355.0,1,30.0,8.0,128.0,6.3,90,2,1.0,android,50.0,10.8,0,,1080,2400,True,22.8,417.7468990373583,6637.5,True,True
+245,xiaomi,Xiaomi Redmi Note 11T 5G (6GB RAM + 128GB),16999,81.0,True,False,True,dimensity,8.0,2.4,5000.0,1,33.0,6.0,128.0,6.6,90,2,1.0,android,50.0,16.0,1,1024.0,1080,2400,True,19.2,398.7584036265693,2833.1666666666665,True,True
+246,oppo,OPPO F21s Pro 4G,21899,82.0,False,False,False,snapdragon,8.0,2.4,4500.0,1,33.0,8.0,128.0,6.43,90,3,1.0,android,64.0,32.0,1,512.0,1080,2400,True,19.2,409.3010052776606,2737.375,True,True
+247,apple,Apple iPhone 14 (256GB),75999,82.0,True,True,False,bionic,6.0,3.22,3279.0,1,,6.0,256.0,6.1,60,2,1.0,ios,12.0,12.0,0,,1170,2532,True,19.32,457.2543463119592,12666.5,True,True
+248,motorola,Motorola Moto G73,25999,85.0,True,True,False,dimensity,8.0,2.2,5000.0,1,30.0,8.0,256.0,6.5,120,2,1.0,android,50.0,16.0,1,,1080,2400,True,17.6,404.89314829774725,3249.875,True,True
+249,nubia,Nubia Red Magic 8 Pro 5G,46990,84.0,True,True,False,snapdragon,8.0,3.2,6000.0,1,80.0,8.0,128.0,6.8,120,3,1.0,android,50.0,16.0,0,,1116,2480,True,25.6,399.931222460765,5873.75,True,True
+250,motorola,Motorola Moto G31,9999,75.0,False,False,False,helio,8.0,2.0,5000.0,1,20.0,4.0,64.0,6.47,60,3,1.0,android,50.0,13.0,1,1024.0,1080,2400,True,16.0,406.7705508400861,2499.75,True,True
+251,tecno,Tecno Phantom X2 Pro,49999,89.0,True,True,False,dimensity,8.0,3.05,5160.0,1,45.0,12.0,256.0,6.8,120,3,1.0,android,50.0,32.0,0,,1080,2400,True,24.4,387.03021528461136,4166.583333333333,True,True
+252,infinix,Infinix Zero 20,17999,87.0,False,True,False,helio,8.0,2.2,4500.0,1,45.0,8.0,128.0,6.7,90,3,1.0,android,108.0,60.0,1,2048.0,1080,2400,True,17.6,392.8067856619936,2249.875,True,True
+253,iqoo,iQOO Z6 5G (6GB RAM + 128GB),16940,80.0,True,False,False,snapdragon,8.0,2.2,5000.0,1,18.0,6.0,128.0,6.58,120,3,1.0,android,50.0,16.0,1,1024.0,1080,2408,True,17.6,401.07946472241093,2823.3333333333335,True,True
+254,xiaomi,Xiaomi Redmi Note 11 Pro 5G,17990,81.0,True,False,True,snapdragon,8.0,2.2,5000.0,1,67.0,6.0,64.0,6.67,120,3,1.0,android,108.0,16.0,1,,1080,2400,True,17.6,394.57353282389164,2998.3333333333335,True,True
+255,oppo,OPPO A1 Pro,20990,84.0,True,True,False,snapdragon,8.0,2.2,4800.0,1,67.0,8.0,128.0,6.7,120,2,1.0,android,108.0,16.0,1,1024.0,1080,2412,True,17.6,394.44076267485747,2623.75,True,True
+256,samsung,Samsung Galaxy S22 FE 5G,51999,79.0,True,True,False,exynos,8.0,,4200.0,1,33.0,8.0,128.0,6.4,120,3,1.0,android,12.0,32.0,0,,1080,2400,True,,411.2196037398995,6499.875,True,False
+257,samsung,Samsung Galaxy S22 Plus 5G,64449,87.0,True,True,False,snapdragon,8.0,3.0,4500.0,1,45.0,8.0,128.0,6.6,120,3,1.0,android,50.0,10.0,0,,1080,2340,True,24.0,390.48602899844605,8056.125,True,True
+258,vivo,Vivo U3x,8990,71.0,True,False,False,snapdragon,8.0,2.0,5000.0,1,18.0,6.0,64.0,6.58,90,2,1.0,android,13.0,8.0,0,,1080,2408,True,16.0,401.07946472241093,1498.3333333333333,True,True
+259,motorola,Motorola Moto G23,19999,77.0,False,True,False,helio,8.0,2.0,5000.0,1,30.0,4.0,128.0,6.5,90,3,1.0,android,50.0,16.0,1,512.0,720,1600,True,16.0,269.92876553183146,4999.75,True,True
+260,poco,Poco M4 5G (6GB RAM + 128GB),13499,79.0,True,False,True,dimensity,8.0,2.2,5000.0,1,18.0,6.0,128.0,6.58,90,2,1.0,android,50.0,8.0,1,512.0,1080,2400,True,17.6,399.97043524853456,2249.8333333333335,True,True
+261,tecno,Tecno Pova 5G,15499,78.0,True,False,False,dimensity,8.0,2.4,6000.0,1,18.0,8.0,128.0,6.9,120,3,1.0,android,50.0,16.0,1,512.0,1080,2460,True,19.2,389.3671856910976,1937.375,True,True
+262,poco,POCO C31,6499,65.0,False,False,False,helio,8.0,2.3,5000.0,0,,3.0,32.0,6.53,60,3,1.0,android,13.0,5.0,1,512.0,720,1600,True,18.4,268.68866400565156,2166.3333333333335,False,True
+263,apple,Apple iPhone XR2,71999,60.0,False,True,False,bionic,,,3060.0,1,,4.0,64.0,6.1,60,2,1.0,ios,12.0,7.0,0,,828,1792,True,,323.613699324913,17999.75,True,False
+264,samsung,Samsung Galaxy A53 (8GB RAM + 256GB),36499,89.0,True,True,False,exynos,8.0,2.4,5000.0,1,25.0,8.0,256.0,6.5,120,4,1.0,android,64.0,32.0,1,1024.0,1080,2400,True,19.2,404.89314829774725,4562.375,True,True
+265,infinix,Infinix Note 12 5G,15999,78.0,True,False,False,dimensity,8.0,2.4,5000.0,1,33.0,6.0,64.0,6.7,60,3,1.0,android,50.0,16.0,1,2048.0,1080,2400,True,19.2,392.8067856619936,2666.5,True,True
+266,oppo,OPPO Reno7 Pro 5G,31994,87.0,True,True,False,dimensity,8.0,3.0,4500.0,1,65.0,12.0,256.0,6.55,90,3,1.0,android,50.0,32.0,1,,1080,2400,True,24.0,401.8023609061614,2666.1666666666665,True,True
+267,oneplus,OnePlus Ace 2,34999,84.0,True,True,False,snapdragon,8.0,3.2,5000.0,1,100.0,8.0,128.0,6.7,120,3,1.0,android,50.0,16.0,0,,1080,2412,True,25.6,394.44076267485747,4374.875,True,True
+268,redmi,Redmi Note 11 Pro 2023,18999,81.0,False,False,True,snapdragon,8.0,2.3,5000.0,1,67.0,6.0,128.0,6.67,120,4,1.0,android,108.0,16.0,1,1024.0,1080,2400,True,18.4,394.57353282389164,3166.5,True,True
+269,nothing,Nothing Phone 2,39990,88.0,True,True,False,snapdragon,8.0,3.2,4700.0,1,66.0,8.0,128.0,6.67,120,3,1.0,android,50.0,32.0,0,,1080,2400,True,25.6,394.57353282389164,4998.75,True,True
+270,samsung,Samsung Galaxy A32 (8GB RAM + 128GB),16499,82.0,False,False,False,helio,8.0,2.0,5000.0,1,15.0,8.0,128.0,6.4,90,4,1.0,android,64.0,20.0,1,1024.0,1080,2400,True,16.0,411.2196037398995,2062.375,True,True
+271,google,Google Pixel 6 Pro,54300,89.0,True,True,False,google,8.0,2.8,5003.0,1,30.0,12.0,128.0,6.71,120,3,1.0,android,50.0,11.1,0,,1440,3120,True,22.4,512.1128249159947,4525.0,True,True
+272,infinix,Infinix Note 12i (2022),9999,73.0,False,False,False,helio,8.0,2.0,5000.0,1,33.0,4.0,64.0,6.7,60,3,1.0,android,50.0,8.0,1,512.0,1080,2400,True,16.0,392.8067856619936,2499.75,True,True
+273,xiaomi,Xiaomi Redmi 11 Prime 5G (6GB RAM + 128GB),15990,77.0,True,False,True,dimensity,8.0,2.2,5000.0,1,18.0,6.0,128.0,6.58,90,2,1.0,android,50.0,5.0,1,512.0,1080,2408,True,17.6,401.07946472241093,2665.0,True,True
+274,xiaomi,Xiaomi Redmi Note 11 Pro Plus 5G (8GB RAM + 128GB),22700,86.0,True,False,True,snapdragon,8.0,2.2,5000.0,1,67.0,8.0,128.0,6.67,120,3,1.0,android,108.0,16.0,1,1024.0,1080,2400,True,17.6,394.57353282389164,2837.5,True,True
+275,xiaomi,Xiaomi 12 Pro 5G,50990,89.0,True,True,True,snapdragon,8.0,3.0,4600.0,1,120.0,8.0,256.0,6.73,120,3,1.0,android,50.0,32.0,0,,1440,3200,True,24.0,521.4077194522747,6373.75,True,True
+276,apple,Apple iPhone 13 Mini,64900,79.0,True,True,False,bionic,6.0,3.22,2438.0,1,,4.0,128.0,5.4,60,2,1.0,ios,12.0,12.0,0,,1080,2340,True,19.32,477.26070210921176,16225.0,True,True
+277,tecno,Tecno Pova 3 (6GB RAM + 128GB),13799,77.0,False,False,False,helio,8.0,2.0,7000.0,1,33.0,6.0,128.0,6.9,90,3,1.0,android,50.0,8.0,1,256.0,1080,2460,True,16.0,389.3671856910976,2299.8333333333335,True,True
+278,realme,Realme C31 (4GB RAM + 64GB),8999,65.0,False,False,False,tiger,8.0,1.82,5000.0,0,,4.0,64.0,6.52,60,3,1.0,android,13.0,5.0,1,1024.0,720,1600,True,14.56,269.1007631835743,2249.75,False,True
+279,asus,Asus ROG Phone 6 Pro 5G,89999,88.0,True,True,False,snapdragon,8.0,3.2,6000.0,1,65.0,18.0,512.0,6.78,165,3,1.0,android,50.0,12.0,0,,1080,2448,True,25.6,394.6386727659196,4999.944444444444,True,True
+280,vivo,Vivo V23e 5G,21994,84.0,True,False,False,dimensity,8.0,2.4,4050.0,1,44.0,8.0,128.0,6.44,60,3,1.0,android,50.0,44.0,1,,1080,2400,True,19.2,408.66544471045916,2749.25,True,True
+281,apple,Apple iPhone 14 Mini,69990,70.0,False,True,False,bionic,,,3500.0,1,,6.0,128.0,5.42,60,2,1.0,ios,12.0,12.0,0,,1080,2340,True,,475.4995925073328,11665.0,True,False
+282,xiaomi,Xiaomi Redmi Note 10T 5G,12999,75.0,True,False,True,dimensity,8.0,2.2,5000.0,1,18.0,4.0,64.0,6.5,90,3,1.0,android,48.0,8.0,1,1024.0,1080,2400,True,17.6,404.89314829774725,3249.75,True,True
+283,iqoo,iQOO Neo 7 SE 5G,24990,83.0,True,True,False,dimensity,8.0,3.1,5000.0,1,120.0,8.0,128.0,6.78,120,3,1.0,android,64.0,16.0,0,,1080,2400,True,24.8,388.1718973355984,3123.75,True,True
+284,samsung,Samsung Galaxy A23 (8GB RAM + 128GB),19990,82.0,False,False,False,snapdragon,8.0,2.4,5000.0,1,25.0,8.0,128.0,6.6,60,4,1.0,android,50.0,8.0,1,1024.0,1080,2408,True,19.2,399.8640724050703,2498.75,True,True
+285,xiaomi,Xiaomi Redmi Note 12 Pro (8GB RAM + 128GB),26999,82.0,True,False,True,dimensity,8.0,2.6,5000.0,1,67.0,8.0,128.0,6.67,120,3,1.0,android,50.0,16.0,0,,1080,2400,True,20.8,394.57353282389164,3374.875,True,True
+286,xiaomi,Xiaomi Redmi Note 12 Turbo,19999,81.0,True,True,True,snapdragon,8.0,2.4,5000.0,1,67.0,8.0,128.0,6.67,120,3,1.0,android,50.0,16.0,0,,1080,2400,True,19.2,394.57353282389164,2499.875,True,True
+287,infinix,Infinix Note 12 Pro,16900,83.0,False,False,False,helio,8.0,2.2,5000.0,1,33.0,8.0,256.0,6.7,60,3,1.0,android,108.0,16.0,1,2048.0,1080,2400,True,17.6,392.8067856619936,2112.5,True,True
+288,infinix,Infinix Hot 20 (6GB RAM+ 128GB),19999,78.0,True,False,False,dimensity,8.0,2.4,5000.0,1,18.0,6.0,128.0,6.6,120,2,1.0,android,50.0,8.0,1,1024.0,1080,2408,True,19.2,399.8640724050703,3333.1666666666665,True,True
+289,apple,Apple iPhone 14 Pro Max (1TB),182999,78.0,True,True,False,bionic,6.0,,4323.0,1,,6.0,1024.0,6.7,120,3,1.0,ios,48.0,12.0,0,,1290,2796,True,,459.5879875379156,30499.833333333332,True,False
+290,samsung,Samsung Galaxy M13,12999,75.0,False,False,False,exynos,8.0,2.0,6000.0,1,15.0,6.0,128.0,6.6,60,3,1.0,android,50.0,8.0,1,1024.0,1080,2400,True,16.0,398.7584036265693,2166.5,True,True
+291,poco,Poco M4 Pro 5G (8GB RAM + 128GB),15999,82.0,True,False,True,dimensity,8.0,2.4,5000.0,1,33.0,8.0,128.0,6.6,90,2,1.0,android,50.0,16.0,1,1024.0,1080,2400,True,19.2,398.7584036265693,1999.875,True,True
+292,xiaomi,Xiaomi Redmi Note 10S (8GB RAM + 128GB),13999,82.0,False,False,True,helio,8.0,2.05,5000.0,1,33.0,8.0,128.0,6.43,60,4,1.0,android,64.0,13.0,1,512.0,1080,2400,True,16.4,409.3010052776606,1749.875,True,True
+293,realme,Realme C11 2021 (4GB RAM + 64GB),7749,61.0,False,False,False,sc9863a,8.0,1.6,5000.0,0,,4.0,64.0,6.52,60,1,1.0,android,8.0,5.0,1,,720,1600,True,12.8,269.1007631835743,1937.25,False,True
+294,samsung,Samsung Galaxy A23 5G (8GB RAM + 128GB),24999,81.0,True,False,False,snapdragon,8.0,2.2,5000.0,1,25.0,8.0,128.0,6.6,120,4,1.0,android,50.0,8.0,1,1024.0,1080,2408,True,17.6,399.8640724050703,3124.875,True,True
+295,motorola,Motorola Edge 30 Ultra (12GB RAM + 256GB),59999,,True,True,False,snapdragon,8.0,3.2,4610.0,1,125.0,12.0,256.0,6.67,144,3,1.0,android,200.0,60.0,0,,1080,2400,True,25.6,394.57353282389164,4999.916666666667,True,True
+296,oppo,OPPO F21s Pro,25895,82.0,True,False,False,snapdragon,8.0,2.2,4500.0,1,33.0,8.0,128.0,6.43,60,3,1.0,android,64.0,16.0,1,512.0,1080,2400,True,17.6,409.3010052776606,3236.875,True,True
+297,xiaomi,Xiaomi 13 5G,46990,89.0,True,True,True,snapdragon,8.0,3.2,4500.0,1,67.0,8.0,128.0,6.36,120,3,1.0,android,50.0,32.0,0,,1080,2400,True,25.6,413.80589055587376,5873.75,True,True
+298,xiaomi,Xiaomi Redmi 10A,7499,64.0,False,False,False,helio,8.0,2.0,5000.0,0,,3.0,32.0,6.53,60,1,1.0,android,13.0,5.0,1,512.0,720,1600,True,16.0,268.68866400565156,2499.6666666666665,False,True
+299,vivo,Vivo Y01A,7790,60.0,False,False,False,helio,8.0,2.3,5000.0,1,10.0,2.0,32.0,6.51,60,1,1.0,android,8.0,5.0,1,,720,1600,True,18.4,269.5141284111989,3895.0,True,True
+300,xiaomi,Xiaomi Redmi K50i (8GB RAM + 256GB),25999,85.0,True,False,True,dimensity,8.0,2.85,5080.0,1,67.0,8.0,256.0,6.6,144,3,1.0,android,64.0,16.0,0,,1080,2460,True,22.8,407.0656941316021,3249.875,True,True
+301,realme,Realme C30 (3GB RAM + 32GB),6299,60.0,False,False,False,tiger,8.0,1.82,5000.0,0,,3.0,32.0,6.5,60,1,1.0,android,8.0,5.0,1,1024.0,720,1600,True,14.56,269.92876553183146,2099.6666666666665,False,True
+302,motorola,Motorola Moto G51 5G,12999,77.0,True,True,False,snapdragon,8.0,2.2,5000.0,0,,4.0,64.0,6.8,120,3,1.0,android,50.0,13.0,1,512.0,1080,2400,True,17.6,387.03021528461136,3249.75,False,True
+303,xiaomi,Xiaomi Redmi 10 (6GB RAM + 128GB),11999,75.0,False,False,False,snapdragon,8.0,2.4,6000.0,1,18.0,6.0,128.0,6.7,60,2,1.0,android,50.0,5.0,1,512.0,720,1600,True,19.2,261.871190441329,1999.8333333333333,True,True
+304,xiaomi,Xiaomi Mi 11 Lite NE 5G,21890,83.0,True,True,True,snapdragon,8.0,2.4,4250.0,1,33.0,6.0,128.0,6.55,90,3,1.0,android,64.0,20.0,1,,1080,2400,True,19.2,401.8023609061614,3648.3333333333335,True,True
+305,samsung,Samsung Galaxy Z Flip 3,69999,84.0,True,True,False,snapdragon,8.0,2.84,3300.0,1,15.0,8.0,128.0,6.7,120,2,1.0,,12.0,10.0,0,,1080,2640,True,22.72,425.72648324793,8749.875,True,True
+306,apple,Apple iPhone 12 (128GB),55999,75.0,True,True,False,bionic,6.0,3.1,,0,,4.0,128.0,6.1,60,2,1.0,ios,12.0,12.0,0,,1170,2532,True,18.6,457.2543463119592,13999.75,False,False
+307,oneplus,OnePlus 10T (16GB RAM + 256GB),55999,87.0,True,True,False,snapdragon,8.0,3.2,4800.0,1,150.0,16.0,256.0,6.7,120,3,1.0,android,50.0,16.0,0,,1080,2412,True,25.6,394.44076267485747,3499.9375,True,True
+308,samsung,Samsung Galaxy A13 (4GB RAM + 128GB),14999,75.0,False,False,False,,8.0,2.0,5000.0,1,25.0,4.0,128.0,6.6,60,4,1.0,android,50.0,8.0,1,1024.0,1080,2408,True,16.0,399.8640724050703,3749.75,True,True
+309,oppo,OPPO Reno7 5G,25994,85.0,True,True,False,dimensity,8.0,2.0,4500.0,1,65.0,8.0,256.0,6.43,90,3,1.0,android,64.0,32.0,1,1024.0,1080,2400,True,16.0,409.3010052776606,3249.25,True,True
+310,oneplus,OnePlus 9RT 5G,42999,85.0,True,True,False,snapdragon,8.0,2.84,4500.0,1,,8.0,128.0,6.62,120,3,1.0,android,50.0,16.0,0,,1080,2400,True,22.72,397.5536954585132,5374.875,True,True
+311,samsung,Samsung Galaxy A53 5G (8GB RAM + 128GB),33499,89.0,True,True,False,exynos,8.0,2.4,5000.0,1,25.0,8.0,128.0,6.5,120,4,1.0,android,64.0,32.0,1,1024.0,1080,2400,True,19.2,404.89314829774725,4187.375,True,True
+312,samsung,Samsung Galaxy S22 Ultra 5G (12GB RAM + 512GB),118999,,True,True,False,snapdragon,8.0,3.0,5000.0,1,45.0,12.0,512.0,6.8,120,4,1.0,android,108.0,40.0,0,,1440,3080,True,24.0,500.0,9916.583333333334,True,True
+313,motorola,Motorola Moto G71 5G,16999,80.0,True,True,False,snapdragon,8.0,2.2,5000.0,1,33.0,6.0,128.0,6.4,60,3,1.0,android,50.0,16.0,0,,1080,2400,True,17.6,411.2196037398995,2833.1666666666665,True,True
+314,itel,itel S16 Pro,6990,,False,False,False,,4.0,1.3,4000.0,0,,2.0,32.0,6.6,60,3,1.0,android,8.0,8.0,1,32.0,1600,720,True,5.2,265.83893575104617,3495.0,False,True
+315,vivo,Vivo Y100,29990,82.0,True,False,False,dimensity,8.0,2.4,5000.0,1,66.0,8.0,128.0,6.0,120,3,2.0,android,50.0,50.0,0,,1080,2400,True,19.2,438.6342439892262,3748.75,True,True
+316,samsung,Samsung Galaxy M13 5G (4GB RAM + 64GB),12944,71.0,True,False,False,dimensity,8.0,2.2,5000.0,1,15.0,4.0,64.0,6.5,90,2,1.0,android,50.0,5.0,1,1024.0,720,1600,True,17.6,269.92876553183146,3236.0,True,True
+317,poco,POCO X5 GT,29990,84.0,True,True,True,dimensity,8.0,3.2,5000.0,1,80.0,8.0,128.0,6.7,144,3,1.0,android,64.0,32.0,0,,1080,2400,True,25.6,392.8067856619936,3748.75,True,True
+318,honor,Honor X9 5G,16999,80.0,True,True,False,snapdragon,8.0,2.2,4800.0,1,66.0,8.0,128.0,6.81,60,3,1.0,android,48.0,16.0,0,,1080,2388,True,17.6,384.8556581659022,2124.875,True,True
+319,iqoo,iQOO 11 (16GB RAM + 256GB),64999,89.0,True,True,False,snapdragon,8.0,3.2,5000.0,1,120.0,16.0,256.0,6.78,144,3,1.0,android,50.0,16.0,0,,1440,3200,True,25.6,517.5625297807978,4062.4375,True,True
+320,samsung,Samsung Galaxy Z Fold 4,154998,,True,True,False,snapdragon,8.0,3.2,4400.0,1,25.0,12.0,256.0,7.6,120,3,2.0,android,50.0,10.0,0,,1812,2176,True,25.6,372.58734498086375,12916.5,True,False
+321,royole,Royole FlexPai 2,109999,87.0,True,False,False,snapdragon,8.0,2.84,4450.0,0,,8.0,128.0,7.8,60,3,1.0,,64.0,32.0,0,,1440,1920,True,22.72,307.6923076923077,13749.875,False,True
+322,apple,Apple iPhone 14 Plus (256GB),84999,83.0,True,True,False,bionic,6.0,3.22,4325.0,1,,6.0,256.0,6.7,60,2,1.0,ios,12.0,12.0,0,,1284,2778,True,19.32,456.7734819486999,14166.5,True,True
+323,samsung,Samsung Galaxy A33 5G (8GB RAM + 128GB),27499,85.0,True,True,False,exynos,8.0,2.4,5000.0,1,25.0,8.0,128.0,6.4,90,4,1.0,android,48.0,13.0,1,1024.0,1080,2400,True,19.2,411.2196037398995,3437.375,True,True
+324,tecno,Tecno Spark 9,8999,69.0,False,False,False,helio,8.0,2.3,5000.0,0,,6.0,128.0,6.6,90,2,1.0,android,13.0,8.0,1,256.0,720,1600,True,18.4,265.83893575104617,1499.8333333333333,False,True
+325,google,Google Pixel 6,40480,84.0,True,True,False,google,8.0,2.8,4614.0,1,30.0,8.0,128.0,6.4,90,2,1.0,android,50.0,8.0,0,,1080,2400,True,22.4,411.2196037398995,5060.0,True,True
+326,xiaomi,Xiaomi Redmi Note 10 Pro (6GB RAM + 128GB),17999,81.0,False,False,True,snapdragon,8.0,2.3,5020.0,1,33.0,6.0,128.0,6.67,120,4,1.0,android,64.0,16.0,1,512.0,1080,2400,True,18.4,394.57353282389164,2999.8333333333335,True,True
+327,samsung,Samsung Galaxy S21 Ultra,105999,,True,True,False,exynos,8.0,2.9,5000.0,1,25.0,12.0,256.0,6.8,120,4,1.0,android,108.0,40.0,0,,1440,3200,True,23.2,516.0402870461485,8833.25,True,True
+328,infinix,Infinix Hot 20 Play,8999,67.0,False,False,False,helio,8.0,2.3,6000.0,1,18.0,4.0,64.0,6.82,90,2,1.0,android,13.0,8.0,1,256.0,720,1640,True,18.4,262.6230284720013,2249.75,True,True
+329,vivo,Vivo T1x (6GB RAM + 128GB),14999,77.0,False,False,False,snapdragon,8.0,2.4,5000.0,1,18.0,6.0,128.0,6.58,90,2,1.0,android,50.0,8.0,1,,1080,2408,True,19.2,401.07946472241093,2499.8333333333335,True,True
+330,oppo,OPPO F23 Pro,19990,82.0,True,False,False,snapdragon,8.0,2.2,4500.0,1,33.0,8.0,128.0,6.5,90,3,1.0,android,64.0,32.0,1,256.0,1080,2400,True,17.6,404.89314829774725,2498.75,True,True
+331,iqoo,iQOO Z6 Pro 5G (8GB RAM + 128GB),23399,80.0,True,False,False,snapdragon,8.0,2.4,4700.0,1,66.0,8.0,128.0,6.44,90,3,1.0,android,64.0,16.0,0,,1080,2404,True,19.2,409.23193495914916,2924.875,True,True
+332,samsung,Samsung Galaxy A73 5G (8GB RAM + 256GB),41990,,True,True,False,snapdragon,8.0,2.4,5000.0,1,25.0,8.0,256.0,6.7,120,4,1.0,android,108.0,32.0,1,1024.0,1080,2400,True,19.2,392.8067856619936,5248.75,True,True
+333,realme,Realme 9 5G SE (8GB RAM + 128GB),22998,82.0,True,False,False,snapdragon,8.0,2.4,5000.0,1,30.0,8.0,128.0,6.6,144,3,1.0,android,48.0,16.0,1,1024.0,1080,2412,True,19.2,400.4171378669008,2874.75,True,True
+334,poco,Poco F4 5G,25999,82.0,True,True,False,snapdragon,8.0,3.2,4500.0,1,67.0,6.0,128.0,6.67,120,3,1.0,android,64.0,20.0,0,,1080,2400,True,25.6,394.57353282389164,4333.166666666667,True,True
+335,infinix,Infinix Note 12,11700,74.0,False,False,False,helio,8.0,2.0,5000.0,1,33.0,4.0,64.0,6.7,60,3,1.0,android,50.0,16.0,1,512.0,2400,1080,True,16.0,392.8067856619936,2925.0,True,True
+336,samsung,Samsung Galaxy A03 Core,6499,,False,False,False,unisoc,4.0,1.6,5000.0,0,,2.0,32.0,6.5,60,1,1.0,android,8.0,5.0,1,1024.0,720,1600,True,6.4,269.92876553183146,3249.5,False,True
+337,motorola,Motorola Moto G60,15999,84.0,False,True,False,snapdragon,8.0,2.3,6000.0,1,20.0,6.0,128.0,6.78,120,3,1.0,android,108.0,32.0,1,1024.0,1080,2460,True,18.4,396.2586403050993,2666.5,True,True
+338,oneplus,OnePlus 9 Pro,64800,89.0,True,True,False,snapdragon,8.0,2.84,4500.0,1,65.0,8.0,128.0,6.7,120,4,1.0,android,48.0,16.0,0,,1440,3216,True,22.72,525.9210168998101,8100.0,True,True
+339,xiaomi,Xiaomi Redmi Note 11S,14590,80.0,False,False,True,helio,8.0,2.05,5000.0,1,33.0,6.0,64.0,6.43,90,4,1.0,android,108.0,16.0,1,512.0,1080,2400,True,16.4,409.3010052776606,2431.6666666666665,True,True
+340,xiaomi,Xiaomi Redmi 9 Activ,7499,68.0,False,False,False,helio,8.0,2.3,5000.0,0,,4.0,64.0,6.53,60,2,1.0,android,13.0,5.0,1,512.0,720,1600,True,18.4,268.68866400565156,1874.75,False,True
+341,tecno,Tecno Camon 19 Pro 5G,21999,82.0,True,True,False,dimensity,8.0,2.4,5000.0,1,33.0,8.0,128.0,6.8,120,3,1.0,android,64.0,16.0,0,,1080,2460,True,19.2,395.09317371596666,2749.875,True,True
+342,samsung,Samsung Galaxy A04,11999,71.0,False,False,False,helio,8.0,2.3,5000.0,1,,4.0,64.0,6.5,60,2,1.0,android,50.0,5.0,1,1024.0,720,1600,True,18.4,269.92876553183146,2999.75,True,True
+343,poco,POCO M4 Pro 4G (6GB RAM + 128GB),12999,79.0,False,False,True,helio,8.0,2.05,5000.0,1,33.0,6.0,128.0,6.43,90,3,1.0,android,64.0,16.0,1,1024.0,1080,2400,True,16.4,409.3010052776606,2166.5,True,True
+344,oneplus,OnePlus Nord N20 5G,20990,81.0,True,True,False,snapdragon,8.0,2.2,4500.0,1,33.0,6.0,128.0,6.43,60,3,1.0,android,64.0,16.0,1,,1080,2400,True,17.6,409.3010052776606,3498.3333333333335,True,True
+345,apple,Apple iPhone 13 (256GB),72999,79.0,True,True,False,bionic,6.0,3.22,3240.0,1,,4.0,256.0,6.1,60,2,1.0,ios,12.0,12.0,0,,1170,2532,True,19.32,457.2543463119592,18249.75,True,True
+346,oppo,Oppo Find X6 Pro,77990,,True,True,False,snapdragon,8.0,3.2,4700.0,1,120.0,12.0,256.0,6.78,120,3,1.0,android,50.0,32.0,0,,1080,2400,True,25.6,388.1718973355984,6499.166666666667,True,True
+347,vivo,Vivo X90 Pro 5G,56999,,True,True,True,dimensity,8.0,3.05,4870.0,1,120.0,8.0,256.0,6.78,120,3,1.0,android,50.3,32.0,0,,1260,2800,True,24.4,452.8672135581981,7124.875,True,True
+348,motorola,Motorola Moto G53,21999,79.0,True,True,False,snapdragon,8.0,2.2,5000.0,1,10.0,4.0,128.0,6.5,120,2,1.0,android,50.0,16.0,1,1024.0,720,1600,True,17.6,269.92876553183146,5499.75,True,True
+349,motorola,Motorola Moto G22,9499,75.0,False,False,False,helio,8.0,2.3,5000.0,1,20.0,4.0,64.0,6.53,90,4,1.0,android,50.0,16.0,1,1024.0,720,1600,True,18.4,268.68866400565156,2374.75,True,True
+350,xiaomi,Xiaomi Redmi 9i Sport,7499,66.0,False,False,False,helio,8.0,2.0,5000.0,1,10.0,4.0,64.0,6.53,60,1,1.0,android,13.0,5.0,1,512.0,720,1600,True,16.0,268.68866400565156,1874.75,True,True
+351,jio,Jio JioPhone Next,4649,,False,False,False,snapdragon,4.0,1.3,3500.0,0,,2.0,32.0,5.45,60,1,1.0,android,13.0,8.0,1,512.0,720,1440,True,5.2,295.40714565134834,2324.5,False,True
+352,vivo,Vivo Y93,18000,62.0,False,False,False,helio,8.0,2.0,4030.0,0,,4.0,32.0,6.2,60,2,1.0,android,13.0,8.0,1,256.0,1520,720,True,16.0,271.27478763391787,4500.0,False,True
+353,xiaomi,Xiaomi Redmi K60 Pro,38999,85.0,True,True,True,snapdragon,8.0,3.2,5000.0,1,120.0,8.0,128.0,6.67,120,3,1.0,android,54.0,16.0,0,,1440,3200,True,25.6,526.0980437651888,4874.875,True,True
+354,realme,Realme C30s,7145,,False,False,False,unisoc,8.0,1.6,5000.0,1,10.0,2.0,32.0,6.5,60,1,1.0,android,8.0,5.0,1,1024.0,720,1600,True,12.8,269.92876553183146,3572.5,True,True
+355,vivo,Vivo Y22s,14990,77.0,False,False,False,snapdragon,8.0,2.4,5000.0,1,18.0,8.0,128.0,6.55,90,2,1.0,android,50.0,8.0,1,1024.0,1612,720,True,19.2,269.5399849891553,1873.75,True,True
+356,oppo,OPPO A77,15499,70.0,False,False,False,helio,8.0,2.3,5000.0,1,33.0,4.0,64.0,6.56,60,2,1.0,android,50.0,8.0,1,,720,1600,True,18.4,267.45990487147935,3874.75,True,True
+357,xiaomi,Xiaomi Redmi 10A Sport,9999,69.0,False,False,True,helio,8.0,2.0,5000.0,0,,6.0,128.0,6.53,60,1,1.0,android,13.0,5.0,1,512.0,720,1600,True,16.0,268.68866400565156,1666.5,False,True
+358,poco,Poco F4 (12GB RAM + 256GB),29999,86.0,True,True,False,snapdragon,8.0,3.2,4500.0,1,67.0,12.0,256.0,6.67,120,3,1.0,android,64.0,20.0,0,,1080,2400,True,25.6,394.57353282389164,2499.9166666666665,True,True
+359,realme,Realme 9 4G (8GB RAM + 128GB),15999,84.0,False,False,False,snapdragon,8.0,2.4,5000.0,1,33.0,8.0,128.0,6.4,90,3,1.0,android,108.0,16.0,1,256.0,1080,2400,True,19.2,411.2196037398995,1999.875,True,True
+360,xiaomi,Xiaomi 12T Pro 5G,59990,89.0,True,True,True,snapdragon,8.0,3.2,5000.0,1,120.0,8.0,128.0,6.67,120,3,1.0,android,200.0,20.0,0,,1220,2712,True,25.6,445.8434858692056,7498.75,True,True
+361,iqoo,iQOO 9 5G,34990,84.0,True,False,False,snapdragon,8.0,2.9,4350.0,1,120.0,8.0,128.0,6.56,120,3,1.0,android,48.0,16.0,0,,1080,2376,True,23.2,397.85639181347983,4373.75,True,True
+362,apple,Apple iPhone 12 Mini (128GB),45999,75.0,True,True,False,bionic,6.0,3.1,,0,,4.0,128.0,5.4,60,2,1.0,ios,12.0,12.0,0,,1080,2340,True,18.6,477.26070210921176,11499.75,False,False
+363,samsung,Samsung Galaxy S24 Ultra,119990,85.0,True,False,False,snapdragon,8.0,,5100.0,1,45.0,12.0,256.0,6.83,144,4,1.0,android,200.0,60.0,0,,1200,2860,True,,454.10658866703244,9999.166666666666,True,False
+364,oppo,OPPO Find N Flip,89990,88.0,True,True,False,dimensity,8.0,3.05,4300.0,1,44.0,8.0,128.0,6.8,120,2,1.0,,50.0,32.0,0,,1200,2400,True,24.4,394.6002313234923,11248.75,True,True
+365,oneplus,OnePlus 10T (12GB RAM + 256GB),50999,87.0,True,True,False,snapdragon,8.0,3.2,4800.0,1,150.0,12.0,256.0,6.7,120,3,1.0,android,50.0,16.0,0,,1080,2412,True,25.6,394.44076267485747,4249.916666666667,True,True
+366,tecno,Tecno Spark 9 (4GB RAM + 64GB),7999,65.0,False,False,False,helio,8.0,2.3,5000.0,0,,4.0,64.0,6.6,90,2,1.0,android,13.0,8.0,1,256.0,720,1600,True,18.4,265.83893575104617,1999.75,False,True
+367,samsung,Samsung Galaxy S21 FE 5G (8GB RAM + 256GB),43999,88.0,True,True,False,exynos,8.0,2.9,4500.0,1,25.0,8.0,256.0,6.4,120,3,1.0,android,12.0,32.0,0,,1080,2340,True,23.2,402.68871740464743,5499.875,True,True
+368,xiaomi,Xiaomi Redmi Note 11T 5G (8GB RAM + 128GB),18499,83.0,True,False,True,dimensity,8.0,2.4,5000.0,1,33.0,8.0,128.0,6.6,90,2,1.0,android,50.0,16.0,1,1024.0,1080,2400,True,19.2,398.7584036265693,2312.375,True,True
+369,sony,Sony Xperia Pro-I,134999,,True,True,False,snapdragon,8.0,2.84,4500.0,1,30.0,12.0,512.0,6.5,120,3,1.0,android,12.0,8.0,1,1024.0,1644,3840,True,22.72,642.6339291259881,11249.916666666666,True,True
+370,vivo,Vivo V21 Pro,32999,85.0,True,False,False,snapdragon,8.0,2.4,4300.0,1,33.0,8.0,128.0,6.44,60,4,2.0,android,64.0,44.0,0,,1080,2400,True,19.2,408.66544471045916,4124.875,True,True
+371,poco,Poco X3,13499,80.0,False,False,True,snapdragon,8.0,2.3,6000.0,1,33.0,6.0,64.0,6.67,120,4,1.0,android,64.0,20.0,1,512.0,1080,2400,True,18.4,394.57353282389164,2249.8333333333335,True,True
+372,samsung,Samsung Galaxy S20 FE,35489,86.0,False,True,False,exynos,8.0,2.73,4500.0,1,25.0,8.0,128.0,6.5,120,3,1.0,android,12.0,32.0,1,1024.0,1080,2400,True,21.84,404.89314829774725,4436.125,True,True
+373,google,Google Pixel 4,20120,78.0,False,True,False,snapdragon,8.0,2.8,2800.0,1,,6.0,64.0,5.7,60,2,2.0,android,16.0,8.0,0,,1080,2280,True,22.4,442.60623245533975,3353.3333333333335,True,True
+374,samsung,Samsung Galaxy S10 Plus,42999,81.0,False,True,False,exynos,8.0,2.7,4100.0,1,15.0,8.0,128.0,6.4,60,3,2.0,android,16.0,10.0,1,512.0,1440,3040,True,21.6,525.5949010407159,5374.875,True,True
+375,realme,Realme 11 Pro Plus,24999,78.0,True,False,False,dimensity,8.0,2.2,4200.0,1,66.0,6.0,128.0,6.4,90,3,1.0,android,50.0,16.0,0,,1080,2400,True,17.6,411.2196037398995,4166.5,True,True
+376,oppo,OPPO F21 Pro 4G,20999,82.0,False,False,False,snapdragon,8.0,2.4,4500.0,1,33.0,8.0,128.0,6.5,90,3,1.0,android,64.0,32.0,1,256.0,1080,2400,True,19.2,404.89314829774725,2624.875,True,True
+377,realme,Realme GT 2 5G,28994,84.0,True,True,False,snapdragon,8.0,2.84,5000.0,1,65.0,8.0,128.0,6.62,120,3,1.0,android,50.0,16.0,0,,1080,2400,True,22.72,397.5536954585132,3624.25,True,True
+378,samsung,Samsung Galaxy S21,48900,88.0,True,True,False,exynos,8.0,2.9,4000.0,1,25.0,8.0,128.0,6.2,120,3,1.0,android,64.0,10.0,0,,1080,2400,True,23.2,424.48475224763826,6112.5,True,True
+379,samsung,Samsung Galaxy A71,22494,86.0,False,False,False,snapdragon,8.0,2.2,4500.0,1,25.0,8.0,128.0,6.7,60,4,1.0,android,64.0,32.0,1,1024.0,1080,2400,True,17.6,392.8067856619936,2811.75,True,True
+380,vivo,Vivo Y02s,8990,61.0,False,False,False,helio,8.0,2.3,5000.0,1,10.0,3.0,32.0,6.51,60,1,1.0,android,8.0,5.0,1,,720,1600,True,18.4,269.5141284111989,2996.6666666666665,True,True
+381,letv,Letv Y2 Pro,6999,,False,False,False,unisoc,8.0,,4000.0,0,,4.0,32.0,6.5,60,3,1.0,android,13.0,8.0,0,,720,1560,True,,264.3290042451019,1749.75,False,False
+382,tecno,Tecno Spark 8C (4GB RAM + 64GB),8890,63.0,False,False,False,unisoc,8.0,2.0,5000.0,0,,4.0,64.0,6.6,90,2,1.0,android,13.0,8.0,1,256.0,720,1612,True,16.0,267.49801540590414,2222.5,False,True
+383,iqoo,iQOO Z6 5G (8GB RAM + 128GB),18498,82.0,True,False,False,snapdragon,8.0,2.2,5000.0,1,18.0,8.0,128.0,6.58,120,3,1.0,android,50.0,16.0,1,1024.0,1080,2408,True,17.6,401.07946472241093,2312.25,True,True
+384,vivo,Vivo T1 Pro,23999,81.0,True,False,False,snapdragon,8.0,2.4,4700.0,1,66.0,6.0,128.0,6.44,90,3,1.0,android,64.0,16.0,1,1024.0,1080,2404,True,19.2,409.23193495914916,3999.8333333333335,True,True
+385,realme,Realme 9 Pro Plus 5G (8GB RAM + 128GB),22994,81.0,True,False,False,dimensity,8.0,2.5,4500.0,1,60.0,8.0,128.0,6.4,90,3,1.0,android,50.0,16.0,0,,1080,2400,True,20.0,411.2196037398995,2874.25,True,True
+386,samsung,Samsung Galaxy A04s,12990,71.0,False,False,False,exynos,8.0,2.0,5000.0,1,15.0,4.0,64.0,6.5,90,3,1.0,android,50.0,5.0,1,1024.0,720,1600,True,16.0,269.92876553183146,3247.5,True,True
+387,realme,Realme 9i (6GB RAM + 128GB),14999,78.0,False,False,False,snapdragon,8.0,2.4,5000.0,1,33.0,6.0,128.0,6.6,90,3,1.0,android,50.0,16.0,1,1024.0,1080,2412,True,19.2,400.4171378669008,2499.8333333333335,True,True
+388,realme,Realme 8 5G (8GB RAM + 128GB),18499,80.0,True,False,False,dimensity,8.0,2.2,5000.0,1,18.0,8.0,128.0,6.5,90,3,1.0,android,48.0,16.0,1,1024.0,1080,2400,True,17.6,404.89314829774725,2312.375,True,True
+389,oppo,OPPO F19,14990,78.0,False,False,False,snapdragon,8.0,2.0,5000.0,1,33.0,6.0,128.0,6.4,60,3,1.0,android,48.0,16.0,1,256.0,1080,2400,True,16.0,411.2196037398995,2498.3333333333335,True,True
+390,oppo,OPPO Find N2 Flip,70990,88.0,True,True,False,dimensity,8.0,3.2,4300.0,1,44.0,8.0,256.0,6.8,120,2,1.0,,50.0,32.0,0,,1080,2520,True,25.6,403.187987957501,8873.75,True,True
+391,samsung,Samsung Galaxy M32 Prime Edition,12120,75.0,False,False,False,helio,8.0,2.0,6000.0,1,15.0,4.0,64.0,6.4,90,4,1.0,android,64.0,20.0,1,1024.0,1080,2400,True,16.0,411.2196037398995,3030.0,True,True
+392,oukitel,Oukitel WP19,29990,84.0,False,True,False,helio,8.0,2.0,21000.0,1,33.0,8.0,256.0,6.78,60,3,1.0,android,64.0,16.0,1,,1080,2400,True,16.0,388.1718973355984,3748.75,True,False
+393,realme,Realme 9 Pro 5G (8GB RAM + 128GB),20999,82.0,True,False,False,snapdragon,8.0,2.2,5000.0,1,33.0,8.0,128.0,6.6,120,3,1.0,android,64.0,16.0,1,256.0,1080,2412,True,17.6,400.4171378669008,2624.875,True,True
+394,xiaomi,Xiaomi Redmi Note 10 Lite (6GB RAM + 128GB),11999,80.0,False,False,True,snapdragon,8.0,2.3,5020.0,1,18.0,6.0,128.0,6.67,60,4,1.0,android,48.0,16.0,1,512.0,1080,2400,True,18.4,394.57353282389164,1999.8333333333333,True,True
+395,samsung,Samsung Galaxy A13 5G,17990,73.0,True,True,False,dimensity,8.0,2.2,5000.0,1,15.0,4.0,64.0,6.5,90,3,1.0,android,50.0,5.0,1,,720,1600,True,17.6,269.92876553183146,4497.5,True,True
+396,xiaomi,Xiaomi Redmi Note 11 5G,14990,77.0,True,False,True,dimensity,8.0,2.4,5000.0,1,33.0,4.0,128.0,6.6,90,2,1.0,android,50.0,16.0,1,512.0,1080,2400,True,19.2,398.7584036265693,3747.5,True,True
+397,itel,itel P36,6490,,False,False,False,spreadtrum,4.0,1.3,5000.0,0,,1.0,16.0,6.5,60,2,1.0,android,8.0,8.0,0,,1600,720,True,5.2,269.92876553183146,6490.0,False,True
+398,realme,Realme GT Neo 5,34999,83.0,True,True,False,snapdragon,8.0,3.2,4600.0,1,240.0,8.0,128.0,6.7,120,3,1.0,android,50.0,16.0,0,,1080,2412,True,25.6,394.44076267485747,4374.875,True,True
+399,apple,Apple iPhone 15 Ultra,149900,79.0,True,True,False,bionic,8.0,,4700.0,1,,8.0,128.0,6.73,120,3,1.0,ios,48.0,12.0,0,,1290,2796,True,,457.5393040867807,18737.5,True,False
+400,poco,Poco C50,6499,,False,False,False,helio,4.0,2.0,5000.0,1,10.0,2.0,32.0,6.52,60,2,1.0,android,8.0,5.0,1,512.0,720,1600,True,8.0,269.1007631835743,3249.5,True,True
+401,samsung,Samsung Galaxy Note 30 Ultra 5G,104999,,True,True,False,snapdragon,8.0,3.2,4500.0,1,67.0,12.0,256.0,6.71,120,3,1.0,android,200.0,10.0,1,1024.0,1440,3214,True,25.6,524.8652069923219,8749.916666666666,True,True
+402,realme,Realme 9i (4GB RAM + 128GB),13999,75.0,False,False,False,snapdragon,8.0,2.4,5000.0,1,33.0,4.0,128.0,6.6,90,3,1.0,android,50.0,16.0,1,1024.0,1080,2412,True,19.2,400.4171378669008,3499.75,True,True
+403,xiaomi,Xiaomi Redmi Note 11T 5G,16999,79.0,True,False,True,dimensity,8.0,2.4,5000.0,1,33.0,6.0,64.0,6.6,90,2,1.0,android,50.0,16.0,1,1024.0,1080,2400,True,19.2,398.7584036265693,2833.1666666666665,True,True
+404,vivo,Vivo X80 Pro 5G,79999,,True,True,False,snapdragon,8.0,3.0,4700.0,1,80.0,12.0,256.0,6.78,120,4,1.0,android,50.0,32.0,0,,1440,3200,True,24.0,517.5625297807978,6666.583333333333,True,True
+405,oppo,OPPO Reno 6 Pro 5G,36760,87.0,True,True,False,dimensity,8.0,3.0,4500.0,1,65.0,12.0,256.0,6.55,90,4,1.0,android,64.0,32.0,0,,1080,2400,True,24.0,401.8023609061614,3063.3333333333335,True,True
+406,xiaomi,Xiaomi Mi 11i 5G,23499,81.0,True,False,True,dimensity,8.0,2.5,5160.0,1,67.0,6.0,128.0,6.67,120,3,1.0,android,108.0,16.0,1,1024.0,2400,1080,True,20.0,394.57353282389164,3916.5,True,True
+407,asus,Asus ROG Phone 7,75990,87.0,True,True,False,snapdragon,8.0,3.2,6000.0,1,120.0,18.0,256.0,6.8,165,3,1.0,android,64.0,32.0,0,,1080,2448,True,25.6,393.4779707871963,4221.666666666667,True,True
+408,oppo,Oppo A77 5G,21990,76.0,True,False,False,snapdragon,8.0,2.4,5000.0,1,33.0,6.0,128.0,6.56,90,2,1.0,android,48.0,8.0,1,,720,1600,True,19.2,267.45990487147935,3665.0,True,True
+409,realme,Realme 9 5G SE,18999,80.0,True,False,False,snapdragon,8.0,2.4,5000.0,1,30.0,6.0,128.0,6.6,144,3,1.0,android,48.0,16.0,1,1024.0,1080,2412,True,19.2,400.4171378669008,3166.5,True,True
+410,samsung,Samsung Galaxy A03,7249,66.0,False,False,False,unisoc,8.0,1.6,5000.0,1,15.0,3.0,32.0,6.5,60,2,1.0,android,48.0,5.0,1,1024.0,720,1560,True,12.8,264.3290042451019,2416.3333333333335,True,True
+411,oneplus,OnePlus Nord N200,16990,75.0,True,True,False,snapdragon,8.0,2.0,5000.0,1,18.0,4.0,64.0,6.49,90,3,1.0,android,13.0,16.0,1,,1080,2400,True,16.0,405.5170206371891,4247.5,True,True
+412,xiaomi,Xiaomi Mi 11X,23890,80.0,True,False,True,snapdragon,8.0,3.2,4520.0,1,33.0,6.0,128.0,6.67,120,3,1.0,android,48.0,20.0,0,,1080,2400,True,25.6,394.57353282389164,3981.6666666666665,True,True
+413,oppo,OPPO Reno 6,26380,83.0,True,True,False,dimensity,8.0,2.0,4300.0,1,65.0,8.0,128.0,6.43,90,3,1.0,android,64.0,32.0,0,,1080,2400,True,16.0,409.3010052776606,3297.5,True,True
+414,realme,Realme X50 Pro 5G (12GB RAM + 256GB),27999,87.0,True,True,False,snapdragon,8.0,2.84,4200.0,1,65.0,12.0,256.0,6.44,90,4,2.0,android,64.0,32.0,0,,1080,2400,True,22.72,408.66544471045916,2333.25,True,True
+415,xiaomi,Xiaomi Redmi 10A (6GB RAM + 128GB),10850,70.0,False,False,False,helio,8.0,2.0,5000.0,0,,6.0,128.0,6.53,60,1,1.0,android,13.0,5.0,1,512.0,720,1600,True,16.0,268.68866400565156,1808.3333333333333,False,True
+416,redmi,Redmi Note 12 Pro Speed Edition,19999,81.0,True,True,True,snapdragon,8.0,2.4,5000.0,1,67.0,6.0,128.0,6.67,120,3,1.0,android,108.0,16.0,0,,1080,2400,True,19.2,394.57353282389164,3333.1666666666665,True,True
+417,apple,Apple iPhone 14 Pro (256GB),129990,76.0,True,True,False,bionic,6.0,,3200.0,1,,6.0,256.0,6.1,120,3,1.0,ios,48.0,12.0,0,,1179,2556,True,,461.4448931470025,21665.0,True,False
+418,motorola,Motorola Moto G72,19990,81.0,True,True,False,snapdragon,8.0,2.2,5000.0,1,33.0,6.0,128.0,6.5,120,3,1.0,android,108.0,16.0,0,,1080,2400,True,17.6,404.89314829774725,3331.6666666666665,True,True
+419,motorola,Motorola Moto X30 Pro,41990,,True,True,False,snapdragon,8.0,3.2,4450.0,1,125.0,8.0,128.0,6.67,144,3,1.0,android,200.0,60.0,0,,1080,2400,True,25.6,394.57353282389164,5248.75,True,True
+420,xiaomi,Xiaomi 12S Ultra,69990,,True,True,True,snapdragon,8.0,3.2,4860.0,1,67.0,8.0,256.0,6.73,120,3,1.0,android,50.0,32.0,0,,1440,3200,True,25.6,521.4077194522747,8748.75,True,True
+421,honor,Honor 70 5G,39990,88.0,True,True,False,snapdragon,8.0,2.5,4800.0,1,66.0,12.0,512.0,6.67,120,3,1.0,android,54.0,32.0,0,,1080,2400,True,20.0,394.57353282389164,3332.5,True,True
+422,oneplus,OnePlus 10 Pro 5G (12GB RAM + 512GB),74999,,True,True,False,snapdragon,8.0,3.0,5000.0,1,80.0,12.0,512.0,6.7,120,3,1.0,android,50.0,32.0,0,,1440,3216,True,24.0,525.9210168998101,6249.916666666667,True,True
+423,vivo,Vivo V23 Pro 5G (12GB RAM + 256GB),36994,87.0,True,False,False,dimensity,8.0,3.0,4300.0,1,44.0,12.0,256.0,6.56,90,3,2.0,android,108.0,50.0,0,,1080,2376,True,24.0,397.85639181347983,3082.8333333333335,True,True
+424,oppo,OPPO A55 4G (6GB RAM + 128GB),14700,76.0,False,False,False,helio,8.0,2.3,5000.0,1,18.0,6.0,128.0,6.51,60,3,1.0,android,50.0,16.0,1,256.0,720,1600,True,18.4,269.5141284111989,2450.0,True,True
+425,xiaomi,Xiaomi Mi 11T Pro 5G,34990,86.0,True,True,True,snapdragon,8.0,2.84,5000.0,1,120.0,8.0,128.0,6.67,120,3,1.0,android,108.0,16.0,0,,1080,2400,True,22.72,394.57353282389164,4373.75,True,True
+426,nokia,Nokia X50 5G,34999,76.0,True,False,False,snapdragon,,,6000.0,1,33.0,6.0,64.0,6.81,60,4,1.0,android,108.0,32.0,1,,1080,2400,True,,386.46188897729184,5833.166666666667,True,False
+427,xiaomi,Xiaomi Redmi Note 10,13990,75.0,False,False,True,snapdragon,8.0,2.2,5000.0,1,33.0,4.0,64.0,6.43,60,4,1.0,android,48.0,13.0,1,512.0,1080,2400,True,17.6,409.3010052776606,3497.5,True,True
+428,vertu,Vertu Signature Touch,650000,62.0,False,True,False,snapdragon,8.0,1.5,2275.0,0,,2.0,64.0,4.7,60,1,1.0,android,13.0,2.1,0,,1080,1920,True,12.0,468.70365320899964,325000.0,False,False
+429,samsung,Samsung Galaxy M32 Prime Edition (6GB RAM + 128GB),14859,79.0,False,False,False,helio,8.0,2.0,6000.0,1,15.0,6.0,128.0,6.4,90,4,1.0,android,64.0,20.0,1,1024.0,1080,2400,True,16.0,411.2196037398995,2476.5,True,True
+430,tecno,Tecno Camon 19 Pro Mondrian Edition,17999,84.0,False,True,False,helio,8.0,2.05,5000.0,1,33.0,8.0,128.0,6.8,120,3,1.0,android,64.0,32.0,1,512.0,1080,2460,True,16.4,395.09317371596666,2249.875,True,True
+431,poco,Poco F5,34990,85.0,True,True,False,snapdragon,8.0,3.2,4700.0,1,67.0,8.0,128.0,6.7,120,3,1.0,android,64.0,32.0,0,,1080,2400,True,25.6,392.8067856619936,4373.75,True,True
+432,blu,BLU F91 5G,14990,85.0,True,True,False,dimensity,8.0,2.4,5000.0,1,,8.0,128.0,6.8,60,4,1.0,android,48.0,16.0,1,,1080,2460,True,19.2,395.09317371596666,1873.75,True,True
+433,oppo,OPPO A16e,8999,65.0,False,False,False,helio,8.0,2.0,4230.0,0,,3.0,32.0,6.52,60,1,1.0,android,13.0,5.0,1,1024.0,720,1600,True,16.0,269.1007631835743,2999.6666666666665,False,True
+434,motorola,Motorola Moto E32,8999,71.0,False,False,False,helio,8.0,2.3,5000.0,1,10.0,4.0,64.0,6.5,90,2,1.0,android,50.0,8.0,1,1024.0,720,1600,True,18.4,269.92876553183146,2249.75,True,True
+435,xiaomi,Xiaomi Redmi Note 11S (8GB RAM + 128GB),15824,84.0,False,False,True,helio,8.0,2.05,5000.0,1,33.0,8.0,128.0,6.43,90,4,1.0,android,108.0,16.0,1,512.0,1080,2400,True,16.4,409.3010052776606,1978.0,True,True
+436,apple,Apple iPhone SE 3 2022,43900,,True,True,False,bionic,6.0,3.22,,0,,4.0,64.0,4.7,60,1,1.0,ios,12.0,7.0,0,,750,1334,True,19.32,325.6122832234166,10975.0,False,False
+437,samsung,Samsung Galaxy A52 (8GB RAM + 128GB),22494,86.0,False,False,False,snapdragon,8.0,2.3,4500.0,1,25.0,8.0,128.0,6.5,90,4,1.0,android,64.0,32.0,1,1024.0,1080,2400,True,18.4,404.89314829774725,2811.75,True,True
+438,poco,Poco X3 Pro,19650,82.0,False,False,True,snapdragon,8.0,2.96,5160.0,1,33.0,6.0,128.0,6.67,120,4,1.0,android,48.0,20.0,1,,1080,2400,True,23.68,394.57353282389164,3275.0,True,True
+439,xiaomi,Xiaomi Redmi 9A,6999,61.0,False,False,False,helio,8.0,2.0,5000.0,0,,2.0,32.0,6.53,60,1,1.0,android,13.0,5.0,1,512.0,720,1600,True,16.0,268.68866400565156,3499.5,False,True
+440,samsung,Samsung Galaxy A32,16499,80.0,False,False,False,helio,8.0,2.0,5000.0,1,15.0,6.0,128.0,6.4,90,4,1.0,android,64.0,20.0,1,1024.0,1080,2400,True,16.0,411.2196037398995,2749.8333333333335,True,True
+441,motorola,Motorola Moto G13,15999,75.0,False,True,False,helio,8.0,2.0,5000.0,1,10.0,4.0,128.0,6.5,90,3,1.0,android,50.0,8.0,1,512.0,720,1600,True,16.0,269.92876553183146,3999.75,True,True
+442,asus,Asus ROG Phone 6 Batman Edition,72999,88.0,True,True,False,dimensity,8.0,3.2,6000.0,1,65.0,16.0,256.0,6.78,165,3,1.0,android,50.0,12.0,0,,1080,2448,True,25.6,394.6386727659196,4562.4375,True,True
+443,xiaomi,Xiaomi Redmi Note 12 Pro Plus (6GB RAM + 128GB),26999,84.0,True,False,True,dimensity,8.0,2.6,4980.0,1,120.0,6.0,128.0,6.67,120,3,1.0,android,200.0,16.0,0,,1080,2400,True,20.8,394.57353282389164,4499.833333333333,True,True
+444,infinix,Infinix Smart 6 HD,6999,,False,False,False,helio,4.0,2.0,5000.0,0,,2.0,32.0,6.6,60,2,1.0,android,8.0,5.0,1,512.0,720,1600,True,8.0,265.83893575104617,3499.5,False,True
+445,apple,Apple iPhone 15 Pro,130990,75.0,True,True,False,bionic,,,,0,,8.0,128.0,6.06,120,3,1.0,ios,50.0,12.0,0,,1170,2532,True,,460.27252681566847,16373.75,False,False
+446,realme,Realme C35 (4GB RAM + 128GB),12787,71.0,False,False,False,tiger,8.0,1.8,5000.0,1,18.0,4.0,128.0,6.6,90,3,1.0,android,50.0,8.0,1,1024.0,1080,2408,True,14.4,399.8640724050703,3196.75,True,True
+447,infinix,Infinix Hot 12,9999,72.0,False,False,False,helio,8.0,2.3,6000.0,1,18.0,4.0,64.0,6.82,90,3,1.0,android,50.0,8.0,1,512.0,720,1640,True,18.4,262.6230284720013,2499.75,True,True
+448,vivo,Vivo X80 5G,54999,86.0,True,False,False,dimensity,8.0,3.05,4500.0,1,80.0,8.0,128.0,6.78,120,3,1.0,android,50.0,32.0,0,,1080,2400,True,24.4,388.1718973355984,6874.875,True,True
+449,vivo,Vivo Y53s,15490,79.0,False,False,False,helio,8.0,2.0,5000.0,1,19.0,8.0,128.0,6.58,60,3,1.0,android,64.0,16.0,1,1024.0,1080,2408,True,16.0,401.07946472241093,1936.25,True,True
+450,tecno,Tecno Phantom X,25999,84.0,False,False,False,helio,8.0,2.05,4700.0,1,33.0,8.0,256.0,6.7,90,3,2.0,android,50.0,48.0,0,,1080,2340,True,16.4,384.65787931190204,3249.875,True,True
+451,samsung,Samsung Galaxy M04 (4GB RAM + 128GB),9499,68.0,False,False,False,helio,8.0,2.3,5000.0,1,15.0,4.0,128.0,6.5,60,2,1.0,android,13.0,5.0,1,1024.0,720,1600,True,18.4,269.92876553183146,2374.75,True,True
+452,redmi,Redmi 12C,7999,70.0,False,False,False,helio,8.0,2.0,5000.0,0,,4.0,64.0,6.71,60,2,1.0,android,50.0,5.0,1,512.0,720,1650,True,16.0,268.2935890672578,1999.75,False,True
+453,asus,Asus ZenFone 9,63990,86.0,True,True,False,snapdragon,8.0,3.2,4300.0,1,30.0,8.0,128.0,5.9,120,2,1.0,android,50.0,12.0,0,,1080,2400,True,25.6,446.068722700908,7998.75,True,True
+454,sony,Sony Xperia L5 5G,15990,73.0,False,True,False,helio,8.0,2.3,4000.0,1,,4.0,64.0,6.2,60,3,1.0,android,13.0,8.0,1,512.0,720,1680,True,18.4,294.80412022699,3997.5,True,True
+455,iqoo,iQOO 9 SE 5G (12GB RAM + 256GB),34949,85.0,True,True,False,snapdragon,8.0,2.84,4500.0,1,66.0,12.0,256.0,6.62,120,3,1.0,android,48.0,16.0,0,,1080,2400,True,22.72,397.5536954585132,2912.4166666666665,True,True
+456,tecno,Tecno Spark 8 Pro,8799,72.0,False,False,False,helio,8.0,2.0,5000.0,1,33.0,4.0,64.0,6.8,60,3,1.0,android,48.0,8.0,1,,1080,2460,True,16.0,395.09317371596666,2199.75,True,True
+457,xiaomi,Xiaomi Redmi 10 Prime,12390,74.0,False,False,True,helio,8.0,2.0,6000.0,1,18.0,4.0,64.0,6.5,90,4,1.0,android,50.0,8.0,1,512.0,1080,2400,True,16.0,404.89314829774725,3097.5,True,True
+458,samsung,Samsung Galaxy F22,11499,73.0,False,False,False,helio,8.0,2.0,6000.0,0,,4.0,64.0,6.4,90,4,1.0,android,48.0,13.0,1,1024.0,720,1600,True,16.0,274.14640249326635,2874.75,False,True
+459,xiaomi,Xiaomi Mi Mix Alpha,199990,,True,False,False,snapdragon,8.0,2.96,4050.0,1,40.0,12.0,512.0,7.92,60,3,,android,108.0,,0,,2088,2250,True,23.68,387.5716409381679,16665.833333333332,True,False
+460,oppo,OPPO Reno 10 Pro,42990,86.0,True,True,False,dimensity,8.0,3.05,5000.0,1,120.0,16.0,256.0,6.73,120,2,1.0,android,50.0,32.0,0,,1080,2412,True,24.4,392.6824829006753,2686.875,True,True
+461,nubia,Nubia Z50,34999,82.0,True,True,False,snapdragon,8.0,3.2,5000.0,1,80.0,8.0,128.0,6.67,144,3,1.0,android,64.0,16.0,0,,1080,2400,True,25.6,394.57353282389164,4374.875,True,True
+462,samsung,Samsung Galaxy F13 (4GB RAM + 128GB),11999,75.0,False,True,False,exynos,8.0,2.0,6000.0,1,15.0,4.0,128.0,6.6,60,3,1.0,android,50.0,8.0,1,1024.0,2408,1080,True,16.0,399.8640724050703,2999.75,True,True
+463,nokia,Nokia G11 Plus,10499,70.0,False,False,False,unisoc,8.0,1.6,5000.0,1,10.0,4.0,64.0,6.52,90,2,1.0,android,50.0,8.0,1,512.0,720,1600,True,12.8,269.1007631835743,2624.75,True,True
+464,infinix,Infinix Hot 12 Play,8910,66.0,False,False,False,tiger,8.0,1.82,6000.0,1,18.0,4.0,64.0,6.82,90,2,1.0,android,13.0,8.0,1,256.0,1640,720,True,14.56,262.6230284720013,2227.5,True,True
+465,vivo,Vivo T2 5G,24990,85.0,True,False,False,snapdragon,8.0,3.2,4700.0,1,80.0,8.0,128.0,6.62,120,3,1.0,android,64.0,16.0,1,1024.0,1080,2400,True,25.6,397.5536954585132,3123.75,True,True
+466,oppo,OPPO Reno7 Z 5G,17999,84.0,True,True,False,snapdragon,8.0,2.2,4500.0,1,33.0,8.0,128.0,6.43,60,3,1.0,android,64.0,16.0,1,,1080,2400,True,17.6,409.3010052776606,2249.875,True,True
+467,xiaomi,Xiaomi Mi 11 Lite NE 5G (8GB RAM + 128GB),22999,86.0,True,True,True,snapdragon,8.0,2.4,4250.0,1,33.0,8.0,128.0,6.55,90,3,1.0,android,64.0,20.0,1,,1080,2400,True,19.2,401.8023609061614,2874.875,True,True
+468,realme,Realme Narzo 50i,6490,,False,False,False,unisoc,8.0,1.6,5000.0,0,,2.0,32.0,6.5,60,1,1.0,android,8.0,5.0,1,256.0,720,1600,True,12.8,269.92876553183146,3245.0,False,True
+469,infinix,Infinix Zero X Pro,21990,85.0,True,False,False,helio,8.0,2.05,4500.0,1,45.0,8.0,128.0,6.67,120,3,1.0,android,108.0,16.0,1,512.0,1080,2400,True,16.4,394.57353282389164,2748.75,True,True
+470,samsung,Samsung Galaxy M32,12364,76.0,False,False,False,helio,8.0,2.0,6000.0,1,15.0,4.0,64.0,6.4,90,4,1.0,android,64.0,20.0,1,1024.0,1080,2400,True,16.0,411.2196037398995,3091.0,True,True
+471,samsung,Samsung Galaxy A82 5G,39990,86.0,True,True,False,snapdragon,8.0,2.96,4500.0,1,25.0,6.0,128.0,6.71,120,3,1.0,android,64.0,10.0,1,1024.0,1440,3200,True,23.68,522.9618408217301,6665.0,True,True
+472,xiaomi,Xiaomi Poco F1,11999,77.0,False,False,False,snapdragon,8.0,2.8,4000.0,1,,6.0,64.0,6.18,60,2,1.0,android,12.0,20.0,1,256.0,1080,2246,True,22.4,403.26390633779283,1999.8333333333333,True,True
+473,vivo,Vivo Y25,7499,,False,False,False,helio,4.0,1.3,1900.0,0,,1.0,16.0,4.5,60,1,1.0,android,5.0,2.0,1,128.0,480,854,True,5.2,217.70021294442822,7499.0,False,True
+474,lyf,Lyf Earth 1,3990,60.0,False,False,False,snapdragon,8.0,1.5,3500.0,0,,3.0,32.0,5.5,60,2,1.0,android,13.0,5.0,1,64.0,1080,1920,True,12.0,400.52857637859967,1330.0,False,True
+475,motorola,Motorola Moto E13,10499,65.0,False,False,False,tiger,8.0,2.0,5000.0,1,10.0,2.0,64.0,6.5,60,1,1.0,android,13.0,5.0,1,1024.0,720,1600,True,16.0,269.92876553183146,5249.5,True,True
+476,tecno,Tecno Pop 6 Pro,6299,,False,False,False,helio,4.0,2.0,5000.0,0,,2.0,32.0,6.56,60,2,1.0,android,8.0,5.0,1,1024.0,720,1600,True,8.0,267.45990487147935,3149.5,False,True
+477,itel,Itel A24 Pro,5990,,False,False,False,unisoc,4.0,1.4,3020.0,0,,2.0,32.0,5.0,60,1,1.0,android,2.0,0.3,1,,854,480,True,5.6,195.93019164998537,2995.0,False,True
+478,vivo,Vivo X Fold Plus,113990,,True,True,False,snapdragon,8.0,3.2,4730.0,1,80.0,12.0,256.0,8.03,120,4,2.0,android,50.0,16.0,0,,1916,2160,True,25.6,359.56747090184024,9499.166666666666,True,True
+479,huawei,Huawei Mate 50 RS Porsche Design,239999,81.0,False,True,True,snapdragon,8.0,3.2,4700.0,1,66.0,12.0,512.0,6.74,120,3,1.0,other,50.0,13.0,1,256.0,1212,2616,True,25.6,427.7631018421589,19999.916666666668,True,False
+480,samsung,Samsung Galaxy F63,21999,84.0,True,True,False,dimensity,8.0,2.0,7000.0,1,33.0,6.0,128.0,6.7,60,4,1.0,android,64.0,32.0,1,1024.0,1080,2400,True,16.0,392.8067856619936,3666.5,True,True
+481,iqoo,iQOO Z6 4G (6GB RAM + 128GB),15999,80.0,False,False,False,snapdragon,8.0,2.4,5000.0,1,44.0,6.0,128.0,6.44,120,3,1.0,android,50.0,16.0,1,1024.0,1080,2400,True,19.2,408.66544471045916,2666.5,True,True
+482,sony,Sony Xperia 5 II,69990,86.0,True,True,False,snapdragon,8.0,2.84,4000.0,1,21.0,8.0,128.0,6.1,120,3,1.0,android,12.0,8.0,1,,1080,2520,True,22.72,449.455461985411,8748.75,True,True
+483,vivo,Vivo Y3 (4GB RAM + 128GB),12990,71.0,False,False,False,helio,8.0,2.3,5000.0,1,,4.0,128.0,6.35,60,3,1.0,android,13.0,16.0,1,256.0,720,1544,True,18.4,268.287302636844,3247.5,True,True
+484,sony,Sony Xperia 1 IV (12GB RAM + 512GB),92980,,True,True,False,snapdragon,8.0,3.0,5000.0,1,30.0,12.0,512.0,6.5,120,4,1.0,android,12.0,12.0,1,,1644,3840,True,24.0,642.6339291259881,7748.333333333333,True,True
+485,tecno,Tecno Pova 4 Pro,15999,74.0,False,False,False,helio,8.0,2.2,6000.0,1,45.0,8.0,256.0,6.66,90,2,1.0,android,50.0,8.0,1,1024.0,720,1600,True,17.6,263.4439903839196,1999.875,True,True
+486,huawei,Huawei Nova 10 SE,23999,84.0,False,True,False,snapdragon,8.0,2.4,4500.0,1,66.0,8.0,256.0,6.67,90,3,1.0,android,108.0,16.0,1,,1080,2160,True,19.2,362.0619813642838,2999.875,True,True
+487,vivo,Vivo T1x (4GB RAM + 128GB),12999,75.0,False,False,False,snapdragon,8.0,2.4,5000.0,1,18.0,4.0,128.0,6.58,90,2,1.0,android,50.0,8.0,1,,1080,2408,True,19.2,401.07946472241093,3249.75,True,True
+488,nubia,Nubia Red Magic 7S Pro,60990,86.0,True,True,False,snapdragon,8.0,3.2,5000.0,1,135.0,12.0,256.0,6.8,120,3,1.0,android,64.0,8.0,0,,1080,2400,True,25.6,387.03021528461136,5082.5,True,True
+489,motorola,Motorola Moto E32s (4GB RAM + 64GB),8859,67.0,False,False,False,helio,8.0,1.8,5000.0,1,18.0,4.0,64.0,6.5,90,3,1.0,android,16.0,8.0,1,,720,1600,True,14.4,269.92876553183146,2214.75,True,True
+490,iqoo,iQOO Neo 6 5G (12GB RAM + 256GB),33749,84.0,True,False,True,snapdragon,8.0,3.2,4700.0,1,80.0,12.0,256.0,6.62,120,3,1.0,android,64.0,16.0,0,,1080,2400,True,25.6,397.5536954585132,2812.4166666666665,True,True
+491,samsung,Samsung Galaxy A15,15990,63.0,False,False,False,,8.0,,5000.0,1,,6.0,64.0,6.5,60,3,1.0,android,48.0,8.0,1,1024.0,720,1600,True,,269.92876553183146,2665.0,True,False
+492,poco,POCO X4 GT 5G,24990,84.0,True,True,True,dimensity,8.0,2.85,5080.0,1,67.0,8.0,128.0,6.6,144,3,1.0,android,64.0,16.0,0,,1080,2460,True,22.8,407.0656941316021,3123.75,True,True
+493,realme,Realme Narzo 50 5G (4GB RAM + 128GB),14999,76.0,True,False,False,dimensity,8.0,2.4,5000.0,1,33.0,4.0,128.0,6.6,90,3,1.0,android,48.0,16.0,1,1024.0,1080,2400,True,19.2,398.7584036265693,3749.75,True,True
+494,vivo,Vivo Y77 5G,17990,76.0,True,False,False,dimensity,8.0,2.2,4500.0,1,80.0,6.0,128.0,6.64,120,2,1.0,android,50.0,8.0,1,1024.0,1080,2388,True,17.6,394.70889037798105,2998.3333333333335,True,True
+495,honor,Honor 60 SE 5G,24990,75.0,True,False,False,dimensity,8.0,2.0,4300.0,1,66.0,8.0,128.0,6.67,120,3,1.0,android,64.0,16.0,0,,1080,2340,True,16.0,386.38797472110105,3123.75,True,True
+496,xiaomi,Xiaomi Redmi 11 Prime,11600,74.0,False,False,True,helio,8.0,2.2,5000.0,1,18.0,4.0,64.0,6.58,90,3,1.0,android,50.0,8.0,1,512.0,1080,2400,True,17.6,399.97043524853456,2900.0,True,True
+497,realme,Realme C31,8299,62.0,False,False,False,tiger,8.0,1.82,5000.0,0,,3.0,32.0,6.52,60,3,1.0,android,13.0,5.0,1,1024.0,720,1600,True,14.56,269.1007631835743,2766.3333333333335,False,True
+498,motorola,Motorola Moto G31 (6GB RAM+ 128GB),11999,78.0,False,False,False,helio,8.0,2.0,5000.0,1,20.0,6.0,128.0,6.47,60,3,1.0,android,50.0,13.0,1,1024.0,1080,2400,True,16.0,406.7705508400861,1999.8333333333333,True,True
+499,samsung,Samsung Galaxy Z Flip 4 5G,89999,88.0,True,True,False,snapdragon,8.0,3.2,3700.0,1,25.0,8.0,128.0,6.7,120,2,1.0,,12.0,10.0,0,,1080,2640,True,25.6,425.72648324793,11249.875,True,True
+500,oneplus,OnePlus 6 (8GB RAM + 128GB),27999,77.0,False,True,False,snapdragon,8.0,2.8,3300.0,0,,8.0,128.0,6.28,60,2,1.0,android,20.0,16.0,0,,1080,2280,True,22.4,401.7285867827128,3499.875,False,True
+501,google,Google Pixel 2 XL,15990,69.0,False,True,False,snapdragon,8.0,2.35,3520.0,1,,4.0,128.0,6.0,60,1,1.0,android,12.2,8.0,0,,1440,2880,True,18.8,536.6563145999495,3997.5,True,True
+502,xiaomi,Xiaomi Redmi A1 Plus,7289,60.0,False,False,False,helio,4.0,2.0,5000.0,1,10.0,2.0,32.0,6.52,60,2,1.0,android,8.0,5.0,1,512.0,720,1600,True,8.0,269.1007631835743,3644.5,True,True
+503,honor,Honor 70 5G (8GB RAM + 256GB),30990,86.0,True,True,False,snapdragon,8.0,2.5,4800.0,1,66.0,8.0,256.0,6.67,120,3,1.0,android,54.0,32.0,0,,1080,2400,True,20.0,394.57353282389164,3873.75,True,True
+504,realme,Realme Narzo 50 (6GB RAM + 128GB),15499,77.0,False,False,False,helio,8.0,2.0,5000.0,1,33.0,6.0,128.0,6.6,120,3,1.0,android,50.0,16.0,1,256.0,1080,2412,True,16.0,400.4171378669008,2583.1666666666665,True,True
+505,vivo,Vivo Y15s,8499,66.0,False,False,False,helio,8.0,2.3,5000.0,0,,3.0,32.0,6.51,60,2,1.0,android,13.0,8.0,1,1024.0,720,1600,True,18.4,269.5141284111989,2833.0,False,True
+506,samsung,Samsung Galaxy M32 (6GB RAM + 128GB),14490,80.0,False,False,False,helio,8.0,2.0,6000.0,1,15.0,6.0,128.0,6.4,90,4,1.0,android,64.0,20.0,1,1024.0,1080,2400,True,16.0,411.2196037398995,2415.0,True,True
+507,samsung,Samsung Galaxy F42 5G,15490,80.0,True,False,False,dimensity,8.0,2.2,5000.0,1,15.0,6.0,128.0,6.6,90,3,1.0,android,64.0,8.0,1,1024.0,1080,2408,True,17.6,399.8640724050703,2581.6666666666665,True,True
+508,realme,Realme Q5 5G,14990,78.0,True,False,False,snapdragon,8.0,2.2,5000.0,1,60.0,6.0,128.0,6.6,120,3,1.0,android,50.0,16.0,1,,1080,2412,True,17.6,400.4171378669008,2498.3333333333335,True,True
+509,poco,POCO M3 Pro 5G,15999,75.0,True,False,True,dimensity,8.0,2.2,5000.0,1,18.0,4.0,64.0,6.5,90,3,1.0,android,48.0,8.0,1,1024.0,1080,2400,True,17.6,404.89314829774725,3999.75,True,True
+510,google,Google Pixel 5,36000,82.0,True,True,False,snapdragon,8.0,2.4,4080.0,1,18.0,8.0,128.0,6.0,90,2,1.0,android,16.0,8.0,0,,1080,2340,True,19.2,429.5346318982906,4500.0,True,True
+511,oneplus,OnePlus 12 Pro,69999,,True,True,False,snapdragon,8.0,3.2,4800.0,1,150.0,12.0,256.0,6.73,144,3,1.0,android,108.0,32.0,0,,1440,3412,True,25.6,550.2857773010236,5833.25,True,True
+512,xiaomi,Xiaomi Redmi Note 12 Discovery Edition,26990,86.0,True,True,True,dimensity,8.0,2.6,4300.0,1,210.0,8.0,256.0,6.67,120,3,1.0,android,200.0,16.0,0,,1080,2400,True,20.8,394.57353282389164,3373.75,True,True
+513,samsung,Samsung Galaxy M13 (4GB RAM + 64GB),10630,71.0,False,False,False,exynos,8.0,2.0,6000.0,1,15.0,4.0,64.0,6.6,60,3,1.0,android,50.0,8.0,1,1024.0,1080,2400,True,16.0,398.7584036265693,2657.5,True,True
+514,oppo,Oppo Reno 8 Pro (8GB RAM + 256GB),42990,85.0,True,True,False,dimensity,8.0,2.85,4500.0,1,80.0,8.0,256.0,6.7,120,3,1.0,android,50.0,32.0,0,,1080,2412,True,22.8,394.44076267485747,5373.75,True,True
+515,vivo,Vivo Y78 5G,24990,77.0,True,False,False,dimensity,8.0,3.0,4500.0,1,,8.0,128.0,6.58,90,3,1.0,android,50.0,16.0,0,,1080,2400,True,24.0,399.97043524853456,3123.75,True,True
+516,iqoo,iQOO Z6 4G,14489,77.0,False,False,False,snapdragon,8.0,2.4,5000.0,1,44.0,4.0,128.0,6.44,120,3,1.0,android,50.0,16.0,1,1024.0,1080,2400,True,19.2,408.66544471045916,3622.25,True,True
+517,oppo,OPPO A76,16490,73.0,False,False,False,snapdragon,8.0,2.4,5000.0,1,33.0,6.0,128.0,6.56,90,2,1.0,android,13.0,8.0,1,,720,1612,True,19.2,269.1291008656963,2748.3333333333335,True,True
+518,realme,Realme 9 Pro Plus 5G (8GB RAM + 256GB),24494,82.0,True,False,False,dimensity,8.0,2.5,4500.0,1,60.0,8.0,256.0,6.4,90,3,1.0,android,50.0,16.0,0,,1080,2400,True,20.0,411.2196037398995,3061.75,True,True
+519,vivo,Vivo Y01,7999,61.0,False,False,False,helio,8.0,2.3,5000.0,0,,2.0,32.0,6.51,60,1,1.0,android,8.0,5.0,1,1024.0,720,1600,True,18.4,269.5141284111989,3999.5,False,True
+520,motorola,Motorola Moto Edge S30 5G,23990,85.0,True,False,False,snapdragon,8.0,2.9,5000.0,1,33.0,6.0,128.0,6.8,144,3,1.0,android,108.0,16.0,0,,1080,2460,True,23.2,395.09317371596666,3998.3333333333335,True,True
+521,realme,Realme GT 2 Pro 5G,49959,89.0,True,True,False,snapdragon,8.0,3.0,5000.0,1,65.0,8.0,128.0,6.7,120,3,1.0,android,50.0,32.0,0,,1440,3216,True,24.0,525.9210168998101,6244.875,True,True
+522,apple,Apple iPhone 13 Pro (256GB),129900,83.0,True,True,False,bionic,6.0,3.22,3095.0,1,,6.0,256.0,6.1,120,3,1.0,ios,12.0,12.0,0,,1170,2532,True,19.32,457.2543463119592,21650.0,True,True
+523,vivo,Vivo Y73 2021,19990,80.0,False,False,False,helio,8.0,2.05,4000.0,1,33.0,8.0,128.0,6.44,60,3,1.0,android,64.0,16.0,1,,1080,2400,True,16.4,408.66544471045916,2498.75,True,True
+524,samsung,Samsung Galaxy F14,14990,67.0,False,True,False,,8.0,,5000.0,1,25.0,4.0,64.0,6.62,60,3,1.0,android,50.0,16.0,1,1024.0,2408,1080,True,,398.6560238479553,3747.5,True,False
+525,vivo,Vivo V20,23269,85.0,False,False,False,snapdragon,8.0,2.3,4000.0,1,33.0,8.0,128.0,6.44,60,3,1.0,android,64.0,44.0,1,1024.0,1080,2400,True,18.4,408.66544471045916,2908.625,True,True
+526,xiaomi,Xiaomi Redmi Note 9 Pro,13999,75.0,False,False,True,snapdragon,8.0,2.3,5020.0,1,18.0,4.0,64.0,6.67,60,4,1.0,android,48.0,16.0,1,512.0,1080,2400,True,18.4,394.57353282389164,3499.75,True,True
+527,oneplus,OnePlus 10R Prime Edition,35389,85.0,True,True,False,dimensity,8.0,2.85,5000.0,1,80.0,8.0,128.0,6.7,120,3,1.0,android,50.0,16.0,0,,1080,2412,True,22.8,394.44076267485747,4423.625,True,True
+528,google,Google Pixel 6 Pro (12GB RAM + 256GB),79700,,True,True,False,google,8.0,2.8,5003.0,1,30.0,12.0,256.0,6.71,120,3,1.0,android,50.0,11.1,0,,1440,3120,True,22.4,512.1128249159947,6641.666666666667,True,True
+529,nokia,Nokia C31,9499,62.0,False,False,False,unisoc,8.0,1.6,5050.0,1,10.0,3.0,32.0,6.74,60,3,1.0,android,13.0,5.0,1,256.0,720,1600,True,12.8,260.31705874731523,3166.3333333333335,True,True
+530,infinix,Infinix Hot 12 Pro (8GB RAM+ 128GB),12340,76.0,False,False,False,tiger,8.0,2.0,5000.0,1,18.0,8.0,128.0,6.6,90,2,1.0,android,50.0,8.0,1,256.0,720,1612,True,16.0,267.49801540590414,1542.5,True,True
+531,poco,Poco M5,10799,74.0,False,False,True,helio,8.0,2.2,5000.0,1,18.0,4.0,64.0,6.58,90,3,1.0,android,50.0,8.0,1,512.0,1080,2400,True,17.6,399.97043524853456,2699.75,True,True
+532,xiaomi,Xiaomi Redmi 10C (4GB RAM + 128GB),14990,73.0,False,False,False,snapdragon,8.0,2.4,6000.0,1,18.0,4.0,128.0,6.7,60,2,1.0,android,50.0,5.0,1,512.0,720,1600,True,19.2,261.871190441329,3747.5,True,True
+533,zte,ZTE Axon 40 Ultra 5G,61990,89.0,True,True,False,snapdragon,8.0,3.0,5000.0,1,65.0,8.0,128.0,6.8,120,3,1.0,android,64.0,16.0,0,,1116,2480,True,24.0,399.931222460765,7748.75,True,True
+534,xiaomi,Xiaomi 12 Pro 5G (12GB RAM + 256GB),51880,,True,True,True,snapdragon,8.0,3.0,4600.0,1,120.0,12.0,256.0,6.73,120,3,1.0,android,50.0,32.0,0,,1440,3200,True,24.0,521.4077194522747,4323.333333333333,True,True
+535,oppo,OPPO K10 (8GB RAM + 128GB),16990,80.0,False,False,False,snapdragon,8.0,2.4,5000.0,1,33.0,8.0,128.0,6.59,90,3,1.0,android,50.0,16.0,1,1024.0,1080,2412,True,19.2,401.0247511261829,2123.75,True,True
+536,huawei,Huawei Nova 9 SE,19990,84.0,False,True,False,snapdragon,8.0,2.4,4000.0,1,66.0,8.0,128.0,6.78,90,4,1.0,android,108.0,16.0,1,,1080,2388,True,19.2,386.5585593082292,2498.75,True,True
+537,samsung,Samsung Galaxy S22 5G (8GB RAM + 256GB),57999,87.0,True,True,False,snapdragon,8.0,3.0,3700.0,1,25.0,8.0,256.0,6.1,120,3,1.0,android,50.0,10.0,0,,1080,2340,True,24.0,422.4930805556957,7249.875,True,True
+538,lenovo,Lenovo Legion Y90,46990,87.0,True,True,False,snapdragon,8.0,3.0,5600.0,1,68.0,12.0,256.0,6.92,144,2,1.0,android,64.0,16.0,0,,1080,2460,True,24.0,388.2418470041291,3915.8333333333335,True,True
+539,vivo,Vivo Y55 5G,20990,77.0,True,True,False,dimensity,8.0,2.2,5000.0,1,18.0,4.0,128.0,6.58,60,3,1.0,android,50.0,8.0,1,,1080,2408,True,17.6,401.07946472241093,5247.5,True,True
+540,nokia,Nokia X100 5G,17990,82.0,True,True,False,snapdragon,8.0,2.0,4470.0,1,18.0,6.0,128.0,6.67,60,4,1.0,android,48.0,16.0,1,1024.0,1080,2400,True,16.0,394.57353282389164,2998.3333333333335,True,True
+541,realme,Realme 8s 5G (8GB RAM + 128GB),17499,82.0,True,False,False,dimensity,8.0,2.4,5000.0,1,33.0,8.0,128.0,6.5,90,3,1.0,android,64.0,16.0,1,1024.0,1080,2400,True,19.2,404.89314829774725,2187.375,True,True
+542,realme,Realme 8s 5G,17999,80.0,True,False,False,dimensity,8.0,2.4,5000.0,1,33.0,6.0,128.0,6.5,90,3,1.0,android,64.0,16.0,1,1024.0,1080,2400,True,19.2,404.89314829774725,2999.8333333333335,True,True
+543,nokia,Nokia X60 Pro 5G,49990,,True,False,False,snapdragon,8.0,3.2,6000.0,1,44.0,8.0,128.0,6.51,144,4,1.0,android,200.0,32.0,1,,1080,2408,True,25.6,405.39214713878096,6248.75,True,True
+544,poco,Poco X5,14999,74.0,True,False,True,snapdragon,8.0,2.2,5000.0,1,33.0,4.0,128.0,6.67,120,3,1.0,android,48.0,8.0,0,,1080,2400,True,17.6,394.57353282389164,3749.75,True,True
+545,xiaomi,Xiaomi Redmi Note 10 Pro Max (6GB RAM + 128GB),19980,82.0,False,False,True,snapdragon,8.0,2.3,5020.0,1,33.0,6.0,128.0,6.67,120,4,1.0,android,108.0,16.0,1,512.0,1080,2400,True,18.4,394.57353282389164,3330.0,True,True
+546,iqoo,iQOO 7 (12GB RAM + 256GB),35990,85.0,True,True,False,snapdragon,8.0,3.2,4400.0,1,66.0,12.0,256.0,6.62,120,3,1.0,android,48.0,16.0,0,,1080,2400,True,25.6,397.5536954585132,2999.1666666666665,True,True
+547,realme,Realme 8,15999,78.0,False,False,False,helio,8.0,2.0,5000.0,1,30.0,4.0,128.0,6.4,60,4,1.0,android,64.0,16.0,1,256.0,1080,2400,True,16.0,411.2196037398995,3999.75,True,True
+548,samsung,Samsung Galaxy S20,41999,88.0,False,True,False,exynos,8.0,2.73,4000.0,1,25.0,8.0,128.0,6.2,120,3,1.0,android,64.0,10.0,1,1024.0,1440,3200,True,21.84,565.9796696635176,5249.875,True,True
+549,xiaomi,Xiaomi Redmi K60E,25999,83.0,True,True,True,dimensity,8.0,3.1,5500.0,1,67.0,8.0,128.0,6.67,120,3,1.0,android,48.0,20.0,0,,1440,3200,True,24.8,526.0980437651888,3249.875,True,True
+550,motorola,Motorola Moto E32s,7990,65.0,False,False,False,helio,8.0,1.8,5000.0,1,18.0,3.0,32.0,6.5,90,3,1.0,android,16.0,8.0,1,1024.0,720,1600,True,14.4,269.92876553183146,2663.3333333333335,True,True
+551,oneplus,OnePlus Nord 3T 5G,29990,84.0,True,True,False,dimensity,8.0,3.0,4500.0,1,80.0,8.0,128.0,6.43,90,3,1.0,android,50.0,32.0,0,,1080,2400,True,24.0,409.3010052776606,3748.75,True,True
+552,oppo,OPPO F23 Pro Plus 5G,27990,83.0,True,False,False,snapdragon,8.0,2.36,4500.0,1,65.0,8.0,128.0,6.43,90,4,1.0,android,50.0,16.0,1,256.0,1080,2460,True,18.88,417.82792865763196,3498.75,True,True
+553,poco,Poco F5 Pro,29999,84.0,True,True,True,snapdragon,8.0,3.2,5500.0,1,67.0,8.0,128.0,6.67,120,3,1.0,android,64.0,16.0,0,,1440,3200,True,25.6,526.0980437651888,3749.875,True,True
+554,oppo,OPPO A16e (4GB RAM + 64GB),8999,68.0,False,False,False,helio,8.0,2.0,4230.0,0,,4.0,64.0,6.52,60,1,1.0,android,13.0,5.0,1,1024.0,720,1600,True,16.0,269.1007631835743,2249.75,False,True
+555,poco,POCO M4 Pro 4G (8GB RAM + 128GB),13999,81.0,False,False,True,helio,8.0,2.05,5000.0,1,33.0,8.0,128.0,6.43,90,3,1.0,android,64.0,16.0,1,1024.0,1080,2400,True,16.4,409.3010052776606,1749.875,True,True
+556,realme,Realme Narzo 50A,11499,71.0,False,False,False,helio,8.0,2.0,6000.0,1,18.0,4.0,64.0,6.5,60,3,1.0,android,50.0,8.0,1,256.0,720,1600,True,16.0,269.92876553183146,2874.75,True,True
+557,asus,Asus ROG Phone 5s 5G,39999,87.0,True,True,False,snapdragon,8.0,2.9,6000.0,1,65.0,8.0,128.0,6.78,144,3,1.0,android,64.0,24.0,0,,1080,2448,True,23.2,394.6386727659196,4999.875,True,True
+558,realme,Realme GT Master Edition 5G,27999,84.0,True,True,False,snapdragon,8.0,2.4,4300.0,1,65.0,8.0,128.0,6.43,120,3,1.0,android,64.0,32.0,0,,1080,2400,True,19.2,409.3010052776606,3499.875,True,True
+559,samsung,Samsung Galaxy A32 5G,24499,79.0,True,True,False,dimensity,8.0,2.0,5000.0,1,15.0,6.0,128.0,6.5,90,4,1.0,android,48.0,13.0,1,1024.0,720,1600,True,16.0,269.92876553183146,4083.1666666666665,True,True
+560,nubia,Nubia Red Magic 8 Pro Plus,60999,86.0,True,True,False,snapdragon,8.0,3.2,5000.0,1,165.0,12.0,256.0,6.8,120,3,1.0,android,50.0,16.0,0,,1116,2480,True,25.6,399.931222460765,5083.25,True,True
+561,samsung,Samsung Galaxy Z Fold 3,110999,89.0,True,True,False,snapdragon,8.0,2.84,4400.0,1,25.0,12.0,256.0,7.6,120,3,2.0,android,12.0,10.0,0,,1768,2208,True,22.72,372.1867699015519,9249.916666666666,True,True
+562,lg,LG Wing 5G,54999,89.0,True,True,False,snapdragon,8.0,2.4,4000.0,1,,8.0,128.0,6.8,60,3,1.0,,64.0,32.0,0,,1080,2460,True,19.2,395.09317371596666,6874.875,True,True
+563,xiaomi,Xiaomi Redmi Note 9 Pro Max,16490,80.0,False,False,True,snapdragon,8.0,2.3,5020.0,1,33.0,6.0,64.0,6.67,60,4,1.0,android,64.0,32.0,1,512.0,1080,2400,True,18.4,394.57353282389164,2748.3333333333335,True,True
+564,samsung,Samsung Galaxy A52,24990,83.0,False,False,False,snapdragon,8.0,2.3,4500.0,1,25.0,6.0,128.0,6.5,90,4,1.0,android,64.0,32.0,1,1024.0,1080,2400,True,18.4,404.89314829774725,4165.0,True,True
+565,vivo,Vivo Y71,25000,,False,False,False,snapdragon,4.0,1.4,3360.0,0,,3.0,16.0,6.0,60,1,1.0,android,13.0,5.0,1,,720,1440,True,5.6,268.32815729997475,8333.333333333334,False,True
+566,samsung,Samsung Galaxy A04e (3GB RAM + 64GB),9950,66.0,False,False,False,helio,8.0,2.3,5000.0,0,,3.0,64.0,6.5,60,2,1.0,android,13.0,5.0,1,1024.0,720,1600,True,18.4,269.92876553183146,3316.6666666666665,False,True
+567,oppo,Oppo A56s,12999,75.0,True,False,False,dimensity,8.0,2.4,5000.0,0,,8.0,128.0,6.56,60,2,1.0,android,13.0,8.0,1,,720,1612,True,19.2,269.1291008656963,1624.875,False,True
+568,oppo,Oppo Reno 8T 4G,19999,83.0,False,True,False,helio,8.0,2.2,5000.0,1,66.0,8.0,256.0,6.67,120,3,1.0,android,50.0,16.0,1,1024.0,1080,2400,True,17.6,394.57353282389164,2499.875,True,True
+569,oppo,OPPO Reno 10,32999,84.0,True,True,False,snapdragon,8.0,2.5,5000.0,1,120.0,8.0,256.0,6.73,120,3,1.0,android,50.0,32.0,0,,1080,2412,True,20.0,392.6824829006753,4124.875,True,True
+570,nokia,Nokia G60,28498,81.0,True,True,False,snapdragon,8.0,2.2,4500.0,1,20.0,6.0,128.0,6.58,120,3,1.0,android,50.0,8.0,1,,1080,2400,True,17.6,399.97043524853456,4749.666666666667,True,True
+571,oppo,OPPO A77 (4GB RAM + 128 GB),15998,71.0,False,False,False,helio,8.0,2.3,5000.0,1,33.0,4.0,128.0,6.56,60,2,1.0,android,50.0,8.0,1,,720,1600,True,18.4,267.45990487147935,3999.5,True,True
+572,motorola,Motorola Edge 40 Pro 5G,59990,89.0,True,True,False,snapdragon,8.0,3.2,4800.0,1,125.0,8.0,128.0,6.7,165,3,1.0,android,50.0,60.0,0,,1080,2460,True,25.6,400.9900867565035,7498.75,True,True
+573,oppo,Oppo K10x 5G,16990,78.0,True,False,False,snapdragon,8.0,2.2,5000.0,1,67.0,6.0,128.0,6.59,120,3,1.0,android,64.0,16.0,0,,1080,2412,True,17.6,401.0247511261829,2831.6666666666665,True,True
+574,iqoo,iQOO Z6 Pro 5G (12GB RAM + 256GB),27999,82.0,True,False,False,snapdragon,8.0,2.4,4700.0,1,66.0,12.0,256.0,6.44,90,3,1.0,android,64.0,16.0,0,,1080,2404,True,19.2,409.23193495914916,2333.25,True,True
+575,nokia,Nokia G21 (6GB RAM + 128GB),13499,75.0,False,False,False,unisoc,8.0,1.6,5050.0,1,18.0,6.0,128.0,6.5,90,3,1.0,android,50.0,8.0,1,512.0,720,1600,True,12.8,269.92876553183146,2249.8333333333335,True,True
+576,samsung,Samsung Galaxy A13 (6GB RAM + 128GB),16499,78.0,False,False,False,,8.0,2.0,5000.0,1,25.0,6.0,128.0,6.6,60,4,1.0,android,50.0,8.0,1,1024.0,1080,2408,True,16.0,399.8640724050703,2749.8333333333335,True,True
+577,oppo,OPPO A16K (4GB RAM + 64GB),10999,66.0,False,False,False,helio,8.0,2.3,4230.0,0,,4.0,64.0,6.52,60,1,1.0,android,13.0,5.0,1,256.0,720,1600,True,18.4,269.1007631835743,2749.75,False,True
+578,xiaomi,Xiaomi Redmi 10C,13990,71.0,False,False,False,snapdragon,8.0,2.4,6000.0,1,18.0,4.0,64.0,6.7,60,2,1.0,android,50.0,5.0,1,512.0,720,1600,True,19.2,261.871190441329,3497.5,True,True
+579,tecno,Tecno Spark 9 Pro,9999,74.0,False,False,False,helio,8.0,2.0,5000.0,1,18.0,4.0,64.0,6.6,90,3,1.0,android,48.0,32.0,1,,1080,2460,True,16.0,407.0656941316021,2499.75,True,True
+580,realme,Realme GT Neo 3 5G,31994,83.0,True,True,False,dimensity,8.0,2.85,5000.0,1,80.0,8.0,128.0,6.7,120,3,1.0,android,50.0,16.0,0,,1080,2412,True,22.8,394.44076267485747,3999.25,True,True
+581,xiaomi,Xiaomi 11i HyperCharge 5G,24820,83.0,True,False,True,dimensity,8.0,2.5,4500.0,1,120.0,6.0,128.0,6.67,120,3,1.0,android,108.0,16.0,1,1024.0,2400,1080,True,20.0,394.57353282389164,4136.666666666667,True,True
+582,iqoo,iQOO Neo 6 SE 5G,22990,83.0,True,False,False,snapdragon,8.0,3.2,4700.0,1,80.0,8.0,128.0,6.62,120,3,1.0,android,64.0,16.0,0,,1080,2400,True,25.6,397.5536954585132,2873.75,True,True
+583,iqoo,iQOO 9 Pro 5G,59990,88.0,True,True,False,snapdragon,8.0,3.0,4700.0,1,120.0,8.0,256.0,6.78,120,3,1.0,android,50.0,16.0,0,,1440,3200,True,24.0,517.5625297807978,7498.75,True,True
+584,realme,Realme Narzo 50i (4GB RAM + 64GB),8999,62.0,False,False,False,unisoc,8.0,1.6,5000.0,0,,4.0,64.0,6.5,60,1,1.0,android,8.0,5.0,1,256.0,720,1600,True,12.8,269.92876553183146,2249.75,False,True
+585,xiaomi,Xiaomi Redmi 9 Activ (6GB RAM + 128GB),10499,72.0,False,False,False,helio,8.0,2.3,5000.0,0,,6.0,128.0,6.53,60,2,1.0,android,13.0,5.0,1,512.0,720,1600,True,18.4,268.68866400565156,1749.8333333333333,False,True
+586,jio,Jio JioPhone Next (3GB RAM + 32GB),7499,,False,False,False,snapdragon,4.0,1.3,3000.0,0,,3.0,32.0,5.5,60,1,1.0,android,13.0,8.0,1,,720,1440,True,5.2,292.721626145427,2499.6666666666665,False,True
+587,xiaomi,Xiaomi Redmi Note 8 2021,9990,75.0,False,False,True,helio,8.0,2.0,4000.0,1,18.0,4.0,64.0,6.3,60,4,1.0,android,48.0,13.0,1,,1080,2340,True,16.0,409.08060180789585,2497.5,True,True
+588,xiaomi,Xiaomi Redmi Note 10 5G,12490,76.0,True,False,True,dimensity,8.0,2.2,5000.0,1,18.0,4.0,128.0,6.5,90,3,1.0,android,48.0,8.0,1,512.0,1080,2400,True,17.6,404.89314829774725,3122.5,True,True
+589,vivo,Vivo Y20G,13990,69.0,False,False,False,helio,8.0,2.0,5000.0,1,18.0,4.0,64.0,6.51,60,3,1.0,android,13.0,8.0,1,256.0,720,1600,True,16.0,269.5141284111989,3497.5,True,True
+590,samsung,Samsung Galaxy A22 5G,17990,79.0,True,False,False,dimensity,8.0,2.2,5000.0,1,15.0,6.0,128.0,6.6,90,3,1.0,android,48.0,8.0,1,1024.0,1080,2408,True,17.6,399.8640724050703,2998.3333333333335,True,True
+591,vivo,Vivo V21,24999,83.0,False,False,False,dimensity,8.0,2.4,4000.0,1,33.0,8.0,128.0,6.44,90,3,1.0,android,64.0,44.0,1,,1080,2400,True,19.2,408.66544471045916,3124.875,True,True
+592,realme,Realme 7 Pro (8GB RAM + 128GB),21999,85.0,False,False,False,snapdragon,8.0,2.3,4500.0,1,65.0,8.0,128.0,6.4,60,4,1.0,android,64.0,32.0,1,256.0,1080,2400,True,18.4,411.2196037398995,2749.875,True,True
+593,oneplus,OnePlus Nord Lite,19999,77.0,False,False,False,snapdragon,8.0,2.0,4300.0,1,30.0,8.0,128.0,6.55,90,3,1.0,android,48.0,16.0,0,,1080,2400,True,16.0,401.8023609061614,2499.875,True,True
+594,samsung,Samsung Galaxy S20 Ultra 5G,99999,,True,True,False,exynos,8.0,2.73,5000.0,1,45.0,12.0,128.0,6.9,60,4,1.0,android,108.0,40.0,1,1024.0,1440,3200,True,21.84,508.56144230634914,8333.25,True,True
+595,apple,Apple iPhone 11 Pro Max,109900,77.0,False,True,False,bionic,6.0,2.65,3500.0,1,18.0,4.0,64.0,6.5,60,3,1.0,ios,12.0,12.0,0,,1242,2688,True,15.899999999999999,455.54851520353134,27475.0,True,True
+596,apple,Apple iPhone 7s,52990,,False,False,False,fusion,4.0,2.37,2230.0,0,,3.0,32.0,4.7,60,1,1.0,ios,13.0,7.0,0,,750,1334,True,9.48,325.6122832234166,17663.333333333332,False,True
+597,sony,Sony Xperia Ace IV,19990,80.0,False,True,False,snapdragon,8.0,2.0,5000.0,1,33.0,8.0,128.0,6.5,120,2,1.0,android,50.0,16.0,1,1024.0,1080,2400,True,16.0,404.89314829774725,2498.75,True,True
+598,samsung,Samsung Galaxy A04e (4GB RAM + 128GB),11499,69.0,False,False,False,helio,8.0,2.3,5000.0,0,,4.0,128.0,6.5,60,2,1.0,android,13.0,5.0,1,1024.0,720,1600,True,18.4,269.92876553183146,2874.75,False,True
+599,xiaomi,Xiaomi Redmi Note 12 4G,13999,75.0,False,False,True,helio,8.0,2.2,5000.0,1,33.0,4.0,64.0,6.67,120,3,1.0,android,48.0,13.0,1,1024.0,1080,2400,True,17.6,394.57353282389164,3499.75,True,True
+600,oukitel,Oukitel WP21,22990,82.0,False,False,False,helio,8.0,2.2,9800.0,1,66.0,12.0,256.0,6.78,120,3,1.0,,64.0,,0,,1080,2400,True,17.6,388.1718973355984,1915.8333333333333,True,True
+601,vivo,Vivo V28,28990,84.0,True,False,False,snapdragon,8.0,2.2,5000.0,1,80.0,8.0,256.0,6.7,120,3,1.0,android,108.0,32.0,1,,1080,2400,True,17.6,392.8067856619936,3623.75,True,True
+602,poco,Poco F4 5G (8GB RAM + 128GB),27999,85.0,True,True,False,snapdragon,8.0,3.2,4500.0,1,67.0,8.0,128.0,6.67,120,3,1.0,android,64.0,20.0,0,,1080,2400,True,25.6,394.57353282389164,3499.875,True,True
+603,xiaomi,Xiaomi Redmi Note 11T Pro 5G,19990,82.0,True,True,True,dimensity,8.0,2.85,5080.0,1,67.0,6.0,128.0,6.6,144,3,1.0,android,64.0,16.0,1,1024.0,1080,2460,True,22.8,407.0656941316021,3331.6666666666665,True,True
+604,realme,Realme Narzo 50 Pro 5G (8GB RAM + 128GB),22999,83.0,True,False,False,dimensity,8.0,2.5,5000.0,1,33.0,8.0,128.0,6.4,90,3,1.0,android,48.0,16.0,1,1024.0,1080,2400,True,20.0,411.2196037398995,2874.875,True,True
+605,vivo,Vivo T1 44W (8GB RAM + 128GB),17999,82.0,False,False,False,snapdragon,8.0,2.4,5000.0,1,44.0,8.0,128.0,6.44,60,3,1.0,android,50.0,16.0,1,1024.0,1080,2408,True,19.2,409.7985835207242,2249.875,True,True
+606,xiaomi,Xiaomi Redmi Note 11S (6GB RAM + 128GB),15499,81.0,False,False,True,helio,8.0,2.05,5000.0,1,33.0,6.0,128.0,6.43,90,4,1.0,android,108.0,16.0,1,512.0,1080,2400,True,16.4,409.3010052776606,2583.1666666666665,True,True
+607,lava,Lava Agni 5G,17990,84.0,True,False,False,dimensity,8.0,2.4,5000.0,1,30.0,8.0,128.0,6.78,90,4,1.0,android,64.0,16.0,1,1024.0,1080,2460,True,19.2,396.2586403050993,2248.75,True,True
+608,realme,Realme 8i (6GB RAM + 128GB),13999,77.0,False,False,False,helio,8.0,2.05,5000.0,1,18.0,6.0,128.0,6.6,120,3,1.0,android,50.0,16.0,1,256.0,1080,2412,True,16.4,400.4171378669008,2333.1666666666665,True,True
+609,oppo,OPPO A55 4G,13499,73.0,False,False,False,helio,8.0,2.3,5000.0,1,18.0,4.0,64.0,6.51,60,3,1.0,android,50.0,16.0,1,256.0,720,1600,True,18.4,269.5141284111989,3374.75,True,True
+610,poco,POCO M3 Pro 5G (6GB RAM + 128GB),14799,79.0,True,False,True,dimensity,8.0,2.2,5000.0,1,18.0,6.0,128.0,6.5,90,3,1.0,android,48.0,8.0,1,1024.0,1080,2400,True,17.6,404.89314829774725,2466.5,True,True
+611,realme,Realme C21Y,6999,62.0,False,False,False,unisoc,8.0,1.8,5000.0,0,,3.0,32.0,6.5,60,3,1.0,android,13.0,5.0,1,256.0,720,1600,True,14.4,269.92876553183146,2333.0,False,True
+612,oppo,OPPO A16,11999,69.0,False,False,False,helio,8.0,2.3,5000.0,0,,4.0,64.0,6.52,60,3,1.0,android,13.0,8.0,1,,720,1600,True,18.4,269.1007631835743,2999.75,False,True
+613,vivo,Vivo V21 5G,23994,85.0,True,False,False,dimensity,8.0,2.4,4000.0,1,33.0,8.0,128.0,6.44,90,3,1.0,android,64.0,44.0,1,,1080,2400,True,19.2,408.66544471045916,2999.25,True,True
+614,apple,Apple iPhone 12 Pro (512GB),139900,80.0,True,True,False,bionic,6.0,3.1,,0,,6.0,512.0,6.1,60,3,1.0,ios,12.0,12.0,0,,1170,2532,True,18.6,457.2543463119592,23316.666666666668,False,False
+615,sony,Sony Xperia 1 II,69999,89.0,True,True,False,snapdragon,8.0,2.84,4000.0,1,21.0,8.0,256.0,6.5,60,4,1.0,android,12.0,8.0,1,,1644,3840,True,22.72,642.6339291259881,8749.875,True,True
+616,motorola,Motorola Edge Plus,57999,89.0,True,True,False,snapdragon,8.0,2.84,5000.0,1,18.0,12.0,256.0,6.7,90,3,1.0,android,108.0,25.0,0,,1080,2340,True,22.72,384.65787931190204,4833.25,True,True
+617,samsung,Samsung Galaxy Note 20,86000,87.0,False,True,False,exynos,8.0,2.73,4300.0,1,25.0,8.0,256.0,6.7,60,3,1.0,android,64.0,10.0,0,,1080,2400,True,21.84,392.8067856619936,10750.0,True,True
+618,samsung,Samsung Galaxy A12,11999,71.0,False,False,False,helio,8.0,2.3,5000.0,1,15.0,4.0,64.0,6.5,60,4,1.0,android,48.0,8.0,1,,720,1560,True,18.4,264.3290042451019,2999.75,True,True
+619,xiaomi,Xiaomi Redmi Note 12 Pro 4G,14999,77.0,False,True,True,snapdragon,8.0,2.3,5000.0,1,67.0,6.0,128.0,6.67,120,3,1.0,android,50.0,16.0,0,,1080,2400,True,18.4,394.57353282389164,2499.8333333333335,True,True
+620,realme,Realme GT Neo 3T (8GB RAM + 128GB),26499,81.0,True,False,False,snapdragon,8.0,3.2,5000.0,1,80.0,8.0,128.0,6.62,120,3,1.0,android,64.0,16.0,0,,1080,2400,True,25.6,397.5536954585132,3312.375,True,True
+621,realme,Realme C30s (4GB RAM + 64GB),8990,62.0,False,False,False,unisoc,8.0,1.6,5000.0,1,10.0,4.0,64.0,6.5,60,1,1.0,android,8.0,5.0,1,1024.0,720,1600,True,12.8,269.92876553183146,2247.5,True,True
+622,apple,Apple iPhone 14 (512GB),95999,82.0,True,True,False,bionic,6.0,3.22,3279.0,1,,6.0,512.0,6.1,60,2,1.0,ios,12.0,12.0,0,,1170,2532,True,19.32,457.2543463119592,15999.833333333334,True,True
+623,iqoo,iQOO 9T 5G,47990,85.0,True,True,True,snapdragon,8.0,3.2,4700.0,1,120.0,8.0,128.0,6.78,120,3,1.0,android,50.0,16.0,0,,1080,2400,True,25.6,388.1718973355984,5998.75,True,True
+624,tecno,Tecno Camon 19 Pro,17990,81.0,False,False,False,helio,8.0,2.05,5000.0,1,33.0,8.0,128.0,6.8,120,3,1.0,android,64.0,32.0,0,,1080,2460,True,16.4,395.09317371596666,2248.75,True,True
+625,oneplus,OnePlus Nord 2 Lite 5G,22999,83.0,True,True,False,snapdragon,8.0,2.2,5000.0,1,33.0,8.0,128.0,6.59,120,3,1.0,android,64.0,16.0,1,,1080,2412,True,17.6,401.0247511261829,2874.875,True,True
+626,samsung,Samsung Galaxy S22 Ultra 5G (8GB RAM + 128GB),99990,,True,True,False,snapdragon,8.0,3.0,5000.0,1,45.0,8.0,128.0,6.8,120,4,1.0,android,108.0,40.0,0,,1440,3080,True,24.0,500.0,12498.75,True,True
+627,poco,POCO F4 GT 5G,39999,86.0,True,True,True,snapdragon,8.0,3.0,4700.0,1,120.0,8.0,128.0,6.67,120,3,1.0,android,64.0,20.0,0,,1080,2400,True,24.0,394.57353282389164,4999.875,True,True
+628,xiaomi,Xiaomi 11T Pro 5G (12GB RAM + 256GB),38999,88.0,True,True,True,snapdragon,8.0,2.84,5000.0,1,120.0,12.0,256.0,6.67,120,3,1.0,android,108.0,16.0,0,,1080,2400,True,22.72,394.57353282389164,3249.9166666666665,True,True
+629,vivo,Vivo Y10,12490,63.0,False,False,False,helio,8.0,2.3,5000.0,0,,4.0,128.0,6.51,60,2,1.0,android,13.0,8.0,0,,720,1600,True,18.4,269.5141284111989,3122.5,False,True
+630,samsung,Samsung Galaxy A83 5G,39990,86.0,True,True,False,snapdragon,8.0,3.2,4500.0,1,25.0,6.0,128.0,6.71,120,3,1.0,android,64.0,10.0,1,1024.0,1440,3200,True,25.6,522.9618408217301,6665.0,True,True
+631,vivo,Vivo Y33s,16685,80.0,False,False,False,helio,8.0,2.0,5000.0,1,18.0,8.0,128.0,6.58,60,3,1.0,android,50.0,16.0,1,1024.0,1080,2408,True,16.0,401.07946472241093,2085.625,True,True
+632,huawei,Huawei Mate 40 Pro 4G,69990,,False,True,True,kirin,8.0,3.13,4400.0,1,66.0,8.0,128.0,6.76,90,3,2.0,other,50.0,13.0,1,256.0,1344,2772,True,25.04,455.7154286848961,8748.75,True,True
+633,micromax,Micromax IN 2B,6999,66.0,False,False,False,unisoc,8.0,1.8,5000.0,0,,4.0,64.0,6.52,60,2,1.0,android,13.0,5.0,1,256.0,720,1600,True,14.4,269.1007631835743,1749.75,False,True
+634,asus,Asus ROG Phone 6,71999,86.0,True,True,False,snapdragon,8.0,3.2,6000.0,1,65.0,12.0,256.0,6.78,165,3,1.0,android,50.0,12.0,0,,1080,2448,True,25.6,394.6386727659196,5999.916666666667,True,True
+635,realme,Realme X7 Max,26999,84.0,True,True,False,dimensity,8.0,3.0,4500.0,1,50.0,8.0,128.0,6.43,120,3,1.0,android,64.0,16.0,0,,1080,2400,True,24.0,409.3010052776606,3374.875,True,True
+636,realme,Realme 8 5G,16499,75.0,True,False,False,dimensity,8.0,2.2,5000.0,1,18.0,4.0,128.0,6.5,90,3,1.0,android,48.0,16.0,1,1024.0,1080,2400,True,17.6,404.89314829774725,4124.75,True,True
+637,oppo,OPPO A55 5G,17990,74.0,True,False,False,dimensity,8.0,2.2,5000.0,0,,6.0,128.0,6.5,60,3,1.0,android,13.0,8.0,1,,720,1600,True,17.6,269.92876553183146,2998.3333333333335,False,True
+638,xiaomi,Xiaomi Redmi 9,8999,68.0,False,False,False,helio,8.0,2.3,5000.0,0,,4.0,64.0,6.53,60,2,1.0,android,13.0,5.0,1,512.0,720,1600,True,18.4,268.68866400565156,2249.75,False,True
+639,apple,Apple iPhone SE 2020,39900,63.0,False,True,False,bionic,6.0,2.65,1821.0,1,18.0,3.0,64.0,4.7,60,1,1.0,ios,12.0,7.0,0,,750,1334,True,15.899999999999999,325.6122832234166,13300.0,True,True
+640,letv,Letv Y1 Pro Plus,5999,60.0,False,False,False,tiger,4.0,1.8,4000.0,1,10.0,6.0,64.0,6.5,60,2,1.0,android,8.0,5.0,0,,720,1560,True,7.2,264.3290042451019,999.8333333333334,True,True
+641,oneplus,OnePlus Nord 5,34999,76.0,True,True,False,dimensity,8.0,,5000.0,1,120.0,8.0,128.0,6.57,120,3,1.0,android,64.0,32.0,0,,1080,2400,True,,400.5792182550011,4374.875,True,False
+642,vivo,Vivo Y73T,16990,77.0,True,False,False,dimensity,8.0,2.0,6000.0,1,44.0,8.0,128.0,6.58,60,2,1.0,android,50.0,8.0,0,,1080,2408,True,16.0,401.07946472241093,2123.75,True,True
+643,oppo,OPPO Reno 9 Z,22990,84.0,True,True,False,snapdragon,8.0,2.2,4800.0,1,33.0,8.0,128.0,6.58,120,3,1.0,android,50.0,32.0,1,,1080,2400,True,17.6,399.97043524853456,2873.75,True,True
+644,vivo,Vivo V25e,19990,84.0,False,False,False,helio,8.0,2.2,4500.0,1,44.0,8.0,256.0,6.44,90,3,1.0,android,64.0,32.0,1,,1080,2400,True,17.6,408.66544471045916,2498.75,True,True
+645,infinix,Infinix Hot 12 Pro,10850,74.0,False,False,False,tiger,8.0,2.0,5000.0,1,18.0,6.0,64.0,6.6,90,2,1.0,android,50.0,8.0,1,256.0,720,1612,True,16.0,267.49801540590414,1808.3333333333333,True,True
+646,realme,Realme Narzo 50 5G (4GB RAM + 64GB),13499,75.0,True,False,False,dimensity,8.0,2.4,5000.0,1,33.0,4.0,64.0,6.6,90,3,1.0,android,48.0,16.0,1,1024.0,1080,2400,True,19.2,398.7584036265693,3374.75,True,True
+647,itel,itel Vision 3,6699,61.0,False,False,False,unisoc,8.0,1.6,5000.0,1,18.0,3.0,64.0,6.6,60,2,1.0,android,8.0,5.0,1,128.0,1612,720,True,12.8,267.49801540590414,2233.0,True,True
+648,oppo,OPPO A96 4G,17999,80.0,False,False,False,snapdragon,8.0,2.4,5000.0,1,33.0,8.0,128.0,6.59,90,2,1.0,android,50.0,16.0,1,,1080,2412,True,19.2,401.0247511261829,2249.875,True,True
+649,xiaomi,Xiaomi Redmi Note 11E 5G,13990,69.0,True,False,True,dimensity,8.0,2.2,5000.0,1,18.0,4.0,128.0,6.58,90,2,1.0,android,50.0,5.0,0,,1080,2408,True,17.6,401.07946472241093,3497.5,True,True
+650,honor,Honor Magic 4 Pro Plus 5G,94990,,True,True,False,snapdragon,8.0,3.0,4600.0,1,120.0,12.0,512.0,6.76,120,4,2.0,android,50.0,13.0,0,,1344,2772,True,24.0,455.7154286848961,7915.833333333333,True,True
+651,tecno,Tecno Spark 9T,8968,72.0,False,False,False,helio,8.0,2.3,5000.0,1,18.0,4.0,64.0,6.6,60,3,1.0,android,50.0,8.0,1,,1080,2408,True,18.4,399.8640724050703,2242.0,True,True
+652,infinix,Infinix Smart 6,7320,60.0,False,False,False,helio,4.0,2.0,5000.0,0,,2.0,64.0,6.6,60,2,1.0,android,8.0,5.0,1,512.0,720,1600,True,8.0,265.83893575104617,3660.0,False,True
+653,realme,Realme C25Y (4GB RAM + 64GB),8999,69.0,False,False,False,tiger,8.0,1.8,5000.0,1,18.0,4.0,64.0,6.5,60,3,1.0,android,50.0,8.0,1,256.0,1600,720,True,14.4,269.92876553183146,2249.75,True,True
+654,samsung,Samsung Galaxy A12 (6GB RAM + 128GB),13999,75.0,False,False,False,helio,8.0,2.3,5000.0,1,15.0,6.0,128.0,6.5,60,4,1.0,android,48.0,8.0,1,,720,1560,True,18.4,264.3290042451019,2333.1666666666665,True,True
+655,tecno,Tecno Camon 19,14746,79.0,False,True,False,helio,8.0,2.0,5000.0,1,18.0,6.0,128.0,6.8,60,3,1.0,android,64.0,16.0,1,512.0,1080,2460,True,16.0,395.09317371596666,2457.6666666666665,True,True
+656,xiaomi,Xiaomi Redmi Note 10 Pro 5G,16999,83.0,True,True,True,dimensity,8.0,2.6,5000.0,1,67.0,6.0,128.0,6.6,120,3,1.0,android,64.0,16.0,1,,1080,2400,True,20.8,398.7584036265693,2833.1666666666665,True,True
+657,xiaomi,Xiaomi Mi 11X 5G (8GB RAM + 128GB),25990,83.0,True,False,True,snapdragon,8.0,3.2,4520.0,1,33.0,8.0,128.0,6.67,120,3,1.0,android,48.0,20.0,0,,1080,2400,True,25.6,394.57353282389164,3248.75,True,True
+658,xiaomi,Xiaomi Redmi Note 10 (6GB RAM + 128GB),16499,78.0,False,False,True,snapdragon,8.0,2.2,5000.0,1,33.0,6.0,128.0,6.43,60,4,1.0,android,48.0,13.0,1,512.0,1080,2400,True,17.6,409.3010052776606,2749.8333333333335,True,True
+659,xiaomi,Xiaomi Redmi Note 10 Pro Max,19999,81.0,False,False,True,snapdragon,8.0,2.3,5020.0,1,33.0,6.0,64.0,6.67,120,4,1.0,android,108.0,16.0,1,512.0,1080,2400,True,18.4,394.57353282389164,3333.1666666666665,True,True
+660,xiaomi,Xiaomi Mi 10T 5G,23500,80.0,True,True,False,snapdragon,8.0,2.84,5000.0,1,33.0,6.0,128.0,6.67,144,3,1.0,android,64.0,20.0,0,,2400,1080,True,22.72,394.57353282389164,3916.6666666666665,True,True
+661,lg,LG Velvet 5G,54999,85.0,True,True,False,snapdragon,8.0,2.4,4300.0,1,25.0,6.0,128.0,6.8,60,3,1.0,android,48.0,16.0,1,,1080,2460,True,19.2,395.09317371596666,9166.5,True,True
+662,motorola,Motorola One Fusion Plus,19499,80.0,False,False,False,snapdragon,8.0,2.2,5000.0,1,18.0,6.0,128.0,6.5,60,4,1.0,android,64.0,16.0,1,1024.0,1080,2340,True,17.6,396.4935063676529,3249.8333333333335,True,True
+663,lg,LG V60 ThinQ,79990,,True,True,False,snapdragon,8.0,2.84,5000.0,1,,8.0,128.0,6.8,60,3,1.0,,64.0,10.0,0,,1080,2460,True,22.72,395.09317371596666,9998.75,True,True
+664,samsung,Samsung Galaxy Note 10 Lite,39999,83.0,False,True,False,exynos,8.0,2.7,4500.0,1,25.0,6.0,128.0,6.7,60,3,1.0,android,12.0,32.0,1,1024.0,1080,2400,True,21.6,392.8067856619936,6666.5,True,True
+665,samsung,Samsung Galaxy Note 10 Plus 5G,92999,89.0,True,True,True,exynos,8.0,2.7,4300.0,1,,12.0,256.0,6.8,60,4,1.0,android,12.0,10.0,1,512.0,1440,3040,True,21.6,494.6775539206738,7749.916666666667,True,True
+666,iqoo,iQOO Neo 7 Racing Edition,32990,84.0,True,True,True,snapdragon,8.0,3.2,5000.0,1,120.0,8.0,256.0,6.78,120,3,1.0,android,50.0,16.0,0,,1080,2400,True,25.6,388.1718973355984,4123.75,True,True
+667,samsung,Samsung Galaxy A04s (4GB RAM + 128GB),14499,72.0,False,False,False,exynos,8.0,2.0,5000.0,1,15.0,4.0,128.0,6.5,90,3,1.0,android,50.0,5.0,1,1024.0,720,1600,True,16.0,269.92876553183146,3624.75,True,True
+668,vivo,Vivo Y35 5G,13999,70.0,True,False,False,dimensity,8.0,2.2,5000.0,1,15.0,4.0,128.0,6.51,60,2,1.0,android,13.0,5.0,1,1024.0,720,1600,True,17.6,269.5141284111989,3499.75,True,True
+669,vivo,Vivo Y02 (2GB RAM + 32GB),7999,,False,False,False,helio,8.0,,5000.0,1,10.0,2.0,32.0,6.51,60,1,1.0,android,8.0,5.0,1,1024.0,720,1600,True,,269.5141284111989,3999.5,True,False
+670,itel,itel Vision 3 (2GB RAM + 32GB),5785,,False,False,False,unisoc,8.0,1.6,5000.0,1,18.0,2.0,32.0,6.6,60,2,1.0,android,8.0,5.0,1,128.0,1612,720,True,12.8,267.49801540590414,2892.5,True,True
+671,xiaomi,Xiaomi Redmi Note 11R,12990,73.0,True,False,True,dimensity,8.0,2.2,5000.0,1,18.0,4.0,128.0,6.58,90,2,1.0,android,13.0,5.0,1,512.0,1080,2400,True,17.6,399.97043524853456,3247.5,True,True
+672,poco,Poco M6 Pro,19990,84.0,True,False,True,dimensity,8.0,2.5,5100.0,1,120.0,8.0,128.0,6.73,120,3,1.0,android,108.0,32.0,1,1024.0,1080,2400,True,20.0,391.0557895892061,2498.75,True,True
+673,oppo,OPPO A97 5G,23990,79.0,True,False,False,dimensity,8.0,2.4,5000.0,1,33.0,12.0,256.0,6.56,90,2,1.0,android,48.0,8.0,1,1024.0,1080,2400,True,19.2,401.18985730721914,1999.1666666666667,True,True
+674,samsung,Samsung Galaxy A24,17999,77.0,False,False,False,exynos,8.0,1.8,4000.0,1,15.0,6.0,64.0,6.4,60,3,1.0,android,48.0,16.0,1,1024.0,1080,2408,True,14.4,412.35982466772873,2999.8333333333335,True,True
+675,infinix,Infinix Note 13 Pro,16999,80.0,False,False,False,helio,8.0,2.2,5000.0,1,120.0,6.0,128.0,6.91,60,4,1.0,android,108.0,16.0,1,256.0,1080,2460,True,17.6,388.80370206491654,2833.1666666666665,True,True
+676,honor,Honor Play 30,9999,68.0,True,False,False,snapdragon,8.0,2.2,5000.0,0,,4.0,128.0,6.5,60,1,1.0,android,13.0,5.0,1,,720,1600,True,17.6,269.92876553183146,2499.75,False,True
+677,infinix,Infinix Smart 6 Plus,8299,63.0,False,False,False,helio,8.0,2.0,5000.0,0,,3.0,64.0,6.82,60,2,1.0,android,8.0,5.0,1,512.0,720,1600,True,16.0,257.2634862106898,2766.3333333333335,False,True
+678,sony,Sony Xperia 5 IV 5G,82199,89.0,True,True,False,snapdragon,8.0,3.0,5000.0,1,30.0,8.0,256.0,6.1,120,3,1.0,android,12.0,12.0,1,,1080,2520,True,24.0,449.455461985411,10274.875,True,True
+679,nubia,Nubia Z40 Pro 5G,49990,84.0,True,True,False,snapdragon,8.0,3.0,5000.0,1,80.0,8.0,128.0,6.67,144,3,1.0,android,64.0,16.0,0,,1080,2400,True,24.0,394.57353282389164,6248.75,True,True
+680,nokia,Nokia G21,11999,71.0,False,False,False,unisoc,8.0,1.6,5050.0,1,18.0,4.0,64.0,6.5,90,3,1.0,android,50.0,8.0,1,512.0,720,1600,True,12.8,269.92876553183146,2999.75,True,True
+681,xiaomi,Xiaomi 12 Lite 5G,29990,82.0,True,True,False,snapdragon,8.0,2.4,4300.0,1,67.0,6.0,128.0,6.55,120,3,1.0,android,108.0,32.0,0,,1080,2400,True,19.2,401.8023609061614,4998.333333333333,True,True
+682,oppo,Oppo Find N 5G,92249,,True,True,False,snapdragon,8.0,2.84,4500.0,1,33.0,8.0,256.0,7.1,120,3,1.0,android,50.0,32.0,0,,1792,1920,True,22.72,369.90710136217587,11531.125,True,True
+683,apple,Apple iPhone 13 Pro Max (256GB),139900,84.0,True,True,False,bionic,6.0,3.22,4352.0,1,,6.0,256.0,6.7,120,3,1.0,ios,12.0,12.0,0,,1284,2778,True,19.32,456.7734819486999,23316.666666666668,True,True
+684,vivo,Vivo Y21s,14990,74.0,False,False,False,helio,8.0,2.0,5000.0,1,18.0,4.0,128.0,6.51,60,3,1.0,android,50.0,8.0,1,1024.0,720,1600,True,16.0,269.5141284111989,3747.5,True,True
+685,oppo,OPPO F19s,15988,79.0,False,False,False,snapdragon,8.0,2.0,5000.0,1,33.0,6.0,128.0,6.43,60,3,1.0,android,48.0,16.0,1,256.0,1080,2400,True,16.0,409.3010052776606,2664.6666666666665,True,True
+686,samsung,Samsung Galaxy M21 2021,11725,76.0,False,False,False,exynos,8.0,2.3,6000.0,1,15.0,4.0,64.0,6.4,60,3,1.0,android,48.0,20.0,1,512.0,1080,2340,True,18.4,402.68871740464743,2931.25,True,True
+687,oppo,OPPO F19 Pro,17994,80.0,False,False,False,helio,8.0,2.2,4310.0,1,30.0,8.0,128.0,6.43,60,4,1.0,android,48.0,16.0,1,256.0,1080,2400,True,17.6,409.3010052776606,2249.25,True,True
+688,oppo,OPPO X 2021,134999,86.0,False,False,False,snapdragon,8.0,2.84,4000.0,1,45.0,8.0,256.0,7.4,60,3,1.0,android,64.0,16.0,0,,1440,3200,True,22.72,474.1991826910553,16874.875,True,True
+689,oneplus,OnePlus Nord N10,25595,81.0,True,True,False,snapdragon,8.0,2.0,4300.0,1,30.0,6.0,128.0,6.49,90,4,1.0,android,64.0,16.0,1,512.0,1080,2400,True,16.0,405.5170206371891,4265.833333333333,True,True
+690,gionee,Gionee M12 Pro,7499,67.0,False,False,False,helio,8.0,1.99,4000.0,0,,6.0,128.0,6.2,60,1,1.0,android,16.0,13.0,1,256.0,720,1520,True,15.92,271.27478763391787,1249.8333333333333,False,True
+691,poco,Poco M2,10890,74.0,False,False,True,helio,8.0,2.0,5000.0,1,18.0,6.0,64.0,6.53,60,4,1.0,android,13.0,8.0,1,512.0,1080,2340,True,16.0,394.6719435512624,1815.0,True,True
+692,oppo,OPPO F17 Pro,18990,83.0,False,False,False,helio,8.0,2.2,4015.0,1,30.0,8.0,128.0,6.43,60,4,2.0,android,48.0,16.0,1,256.0,1080,2400,True,17.6,409.3010052776606,2373.75,True,True
+693,motorola,Motorola Moto G 5G,19990,82.0,True,True,False,snapdragon,8.0,2.2,5000.0,1,20.0,6.0,128.0,6.67,60,3,1.0,android,48.0,16.0,1,1024.0,1080,2400,True,17.6,394.57353282389164,3331.6666666666665,True,True
+694,samsung,Samsung Galaxy A50s,15990,80.0,False,True,False,exynos,8.0,2.3,4000.0,1,15.0,4.0,128.0,6.4,60,3,1.0,android,48.0,32.0,1,512.0,1080,2340,True,18.4,402.68871740464743,3997.5,True,True
+695,samsung,Samsung Galaxy Note 10 Plus,58999,89.0,False,True,False,exynos,8.0,2.73,4300.0,1,45.0,12.0,256.0,6.8,60,4,1.0,android,12.0,10.0,1,1024.0,1440,3040,True,21.84,494.6775539206738,4916.583333333333,True,True
+696,vivo,Vivo Y15,12500,71.0,False,False,False,helio,8.0,2.0,5000.0,0,,4.0,64.0,6.35,60,3,1.0,android,13.0,16.0,1,256.0,720,1544,True,16.0,268.287302636844,3125.0,False,True
+697,vivo,Vivo S1 Pro,29999,82.0,False,False,False,snapdragon,8.0,2.0,4500.0,1,18.0,8.0,128.0,6.38,60,4,1.0,android,48.0,32.0,1,256.0,1080,2340,True,16.0,403.9510644811511,3749.875,True,True
+698,vivo,Vivo T3 Pro,31990,86.0,True,False,False,snapdragon,8.0,2.7,4700.0,1,80.0,8.0,256.0,6.67,120,3,1.0,android,64.0,32.0,1,1024.0,1080,2408,True,21.6,395.66759788207855,3998.75,True,True
+699,vivo,Vivo V21s,29999,86.0,True,True,False,dimensity,8.0,2.4,4000.0,1,33.0,8.0,128.0,6.44,90,3,1.0,android,64.0,44.0,1,,1080,2400,True,19.2,408.66544471045916,3749.875,True,True
+700,asus,Asus ROG Phone 6D Ultimate,107990,,True,True,False,dimensity,8.0,3.2,6000.0,1,65.0,16.0,512.0,6.78,165,3,1.0,,50.0,12.0,0,,1080,2448,True,25.6,394.6386727659196,6749.375,True,True
+701,motorola,Motorola Moto Edge 30 Neo,31990,84.0,True,True,False,snapdragon,8.0,2.2,4020.0,1,68.0,8.0,128.0,6.28,120,2,1.0,android,64.0,32.0,0,,1080,2400,True,17.6,419.0773031744199,3998.75,True,True
+702,xiaomi,Xiaomi 12T,48990,87.0,True,True,True,dimensity,8.0,2.85,5000.0,1,120.0,8.0,128.0,6.67,120,3,1.0,android,108.0,20.0,0,,1220,2712,True,22.8,445.8434858692056,6123.75,True,True
+703,huawei,Huawei Mate 50 Pro 5G,99990,85.0,True,True,False,kirin,8.0,3.13,4500.0,1,66.0,8.0,256.0,6.76,120,3,1.0,other,64.0,13.0,0,,1440,3200,True,25.04,519.0937798689067,12498.75,True,True
+704,realme,Realme C32,9499,65.0,False,False,False,tiger,8.0,1.82,5000.0,0,,4.0,64.0,6.52,60,3,1.0,android,13.0,5.0,1,1024.0,720,1600,True,14.56,269.1007631835743,2374.75,False,True
+705,huawei,Huawei Mate Xs 2,162990,89.0,False,True,True,snapdragon,8.0,2.84,4600.0,1,66.0,8.0,512.0,7.8,120,3,1.0,,50.0,10.7,0,,2200,2480,True,22.72,425.02272051268653,20373.75,True,False
+706,iqoo,iQOO Z7 Pro 5G,24999,80.0,True,False,False,snapdragon,8.0,2.36,5000.0,1,67.0,6.0,128.0,6.62,144,3,1.0,android,50.0,16.0,1,1024.0,1080,2412,True,18.88,399.20741841715187,4166.5,True,True
+707,apple,Apple iPhone 15,82990,72.0,False,True,False,bionic,,,3285.0,1,,6.0,128.0,6.06,60,2,1.0,ios,50.0,13.0,0,,1170,2532,True,,460.27252681566847,13831.666666666666,True,False
+708,infinix,Infinix Note 11S (8GB RAM + 128GB),15999,79.0,False,False,False,helio,8.0,2.05,5000.0,1,33.0,8.0,128.0,6.95,120,3,1.0,android,50.0,16.0,1,2048.0,1080,2460,True,16.4,386.5659829163415,1999.875,True,True
+709,tecno,Tecno Spark 8 (4GB RAM + 64GB),8999,64.0,False,False,False,helio,8.0,1.8,5000.0,0,,4.0,64.0,6.52,60,2,1.0,android,16.0,8.0,1,256.0,720,1600,True,14.4,269.1007631835743,2249.75,False,True
+710,oppo,Oppo A56 5G,17990,73.0,True,False,False,dimensity,8.0,2.2,5000.0,0,,6.0,128.0,6.5,60,2,1.0,android,13.0,8.0,1,,720,1600,True,17.6,269.92876553183146,2998.3333333333335,False,True
+711,vivo,Vivo X80 Pro Plus 5G,82990,,True,True,False,snapdragon,8.0,3.2,4500.0,1,120.0,12.0,256.0,6.78,120,4,1.0,android,50.0,32.0,0,,1440,3200,True,25.6,517.5625297807978,6915.833333333333,True,True
+712,xiaomi,Xiaomi Redmi 10 Prime (6GB RAM + 128GB),12999,77.0,False,False,True,helio,8.0,2.0,6000.0,1,18.0,6.0,128.0,6.5,90,4,1.0,android,50.0,8.0,1,512.0,1080,2400,True,16.0,404.89314829774725,2166.5,True,True
+713,huawei,Huawei Nova 9,29990,83.0,False,True,False,snapdragon,8.0,2.4,4300.0,1,66.0,8.0,128.0,6.57,120,4,1.0,other,50.0,32.0,0,,1080,2340,True,19.2,392.2690702267494,3748.75,True,True
+714,tecno,Tecno Pop 5 Go,6999,,False,False,False,spreadtrum,4.0,1.3,4000.0,0,,1.0,16.0,6.1,60,2,1.0,android,5.0,5.0,1,,720,1520,True,5.2,275.7219153000477,6999.0,False,True
+715,huawei,Huawei P50 Pro 4G,60999,,False,True,True,snapdragon,8.0,2.84,4360.0,1,66.0,8.0,256.0,6.6,120,4,1.0,other,50.0,13.0,1,256.0,1288,2700,True,22.72,453.2543279073665,7624.875,True,True
+716,xiaomi,Xiaomi Redmi K50 5G,27990,83.0,True,True,True,dimensity,8.0,2.85,5500.0,1,67.0,8.0,128.0,6.67,120,3,1.0,android,48.0,20.0,0,,1440,3200,True,22.8,526.0980437651888,3498.75,True,True
+717,nokia,Nokia C01 Plus,5249,,False,False,False,unisoc,8.0,1.6,3000.0,0,,2.0,16.0,5.45,60,1,1.0,android,5.0,5.0,1,256.0,720,1440,True,12.8,295.40714565134834,2624.5,False,True
+718,realme,Realme Q3,14999,80.0,True,False,False,snapdragon,8.0,2.2,5000.0,1,30.0,6.0,128.0,6.5,120,3,1.0,android,48.0,16.0,1,,1080,2400,True,17.6,404.89314829774725,2499.8333333333335,True,True
+719,oppo,OPPO Reno 6 Pro Plus 5G,44990,87.0,True,True,False,snapdragon,8.0,3.2,4500.0,1,65.0,8.0,128.0,6.55,90,4,1.0,android,50.0,32.0,0,,1080,2400,True,25.6,401.8023609061614,5623.75,True,True
+720,motorola,Motorola Edge S,22490,87.0,True,True,False,snapdragon,8.0,3.2,5000.0,1,20.0,6.0,128.0,6.7,90,4,2.0,android,64.0,16.0,1,,1080,2520,True,25.6,409.2057191210458,3748.3333333333335,True,True
+721,oppo,Oppo Find X3 Pro,50990,,True,True,False,snapdragon,8.0,2.84,4500.0,1,65.0,12.0,256.0,6.7,120,4,1.0,android,50.0,32.0,0,,1440,3216,True,22.72,525.9210168998101,4249.166666666667,True,True
+722,poco,Poco M3,11499,75.0,False,False,True,snapdragon,8.0,2.0,6000.0,1,18.0,6.0,64.0,6.53,60,3,1.0,android,48.0,8.0,1,512.0,1080,2340,True,16.0,394.6719435512624,1916.5,True,True
+723,itel,itel S16,5990,,False,False,False,unisoc,4.0,1.3,4000.0,0,,1.0,16.0,6.5,60,3,1.0,android,8.0,8.0,1,32.0,1600,720,True,5.2,269.92876553183146,5990.0,False,True
+724,vivo,Vivo V20 Pro,27000,84.0,True,False,False,snapdragon,8.0,2.4,4000.0,1,33.0,8.0,128.0,6.44,60,3,2.0,android,64.0,44.0,0,,1080,2400,True,19.2,408.66544471045916,3375.0,True,True
+725,xiaomi,Xiaomi Mi 10T Pro 5G,29999,86.0,True,True,True,snapdragon,8.0,2.84,5000.0,1,33.0,8.0,128.0,6.67,144,3,1.0,android,108.0,20.0,0,,1080,2400,True,22.72,394.57353282389164,3749.875,True,True
+726,vivo,Vivo V19 (8GB RAM + 256GB),27990,84.0,False,False,False,snapdragon,8.0,2.3,4500.0,1,33.0,8.0,256.0,6.44,60,4,2.0,android,48.0,32.0,1,512.0,1080,2400,True,18.4,408.66544471045916,3498.75,True,True
+727,samsung,Samsung Galaxy S20 5G,74999,89.0,True,True,False,exynos,8.0,2.73,4000.0,1,25.0,8.0,128.0,6.2,60,3,1.0,android,64.0,10.0,1,1024.0,1440,3200,True,21.84,565.9796696635176,9374.875,True,True
+728,vivo,Vivo U3,9990,72.0,False,False,False,snapdragon,8.0,2.0,5000.0,1,18.0,4.0,64.0,6.53,60,3,1.0,android,16.0,16.0,1,256.0,1080,2340,True,16.0,394.6719435512624,2497.5,True,True
+729,oppo,Oppo K5 (8GB RAM + 128GB),19990,82.0,False,False,False,snapdragon,8.0,2.2,4000.0,1,30.0,8.0,128.0,6.4,60,4,1.0,android,64.0,32.0,1,256.0,1080,2340,True,17.6,402.68871740464743,2498.75,True,True
+730,realme,Realme XT,13279,75.0,False,False,False,snapdragon,8.0,2.3,4000.0,1,20.0,4.0,64.0,6.4,60,4,1.0,android,64.0,16.0,1,256.0,1080,2340,True,18.4,402.68871740464743,3319.75,True,True
+731,vivo,Vivo Y12 (3GB RAM + 64GB),11000,68.0,False,False,False,helio,8.0,2.0,5000.0,0,,3.0,64.0,6.35,60,3,1.0,android,13.0,8.0,1,256.0,720,1544,True,16.0,268.287302636844,3666.6666666666665,False,True
+732,xiaomi,Xiaomi Poco F1 (6GB RAM + 128GB),12999,78.0,False,False,False,snapdragon,8.0,2.8,4000.0,1,,6.0,128.0,6.18,60,2,1.0,android,12.0,20.0,1,256.0,1080,2246,True,22.4,403.26390633779283,2166.5,True,True
+733,poco,Poco C50 (3GB RAM + 32GB),7299,61.0,False,False,False,helio,4.0,2.0,5000.0,1,10.0,3.0,32.0,6.52,60,2,1.0,android,8.0,5.0,1,512.0,720,1600,True,8.0,269.1007631835743,2433.0,True,True
+734,ikall,iKall Z19,7999,61.0,False,False,False,,4.0,1.6,5000.0,0,,4.0,32.0,6.5,60,1,1.0,android,20.0,13.0,1,128.0,720,1600,True,6.4,269.92876553183146,1999.75,False,True
+735,xiaomi,Xiaomi Redmi K60 Gaming Edition,54990,86.0,True,True,True,snapdragon,8.0,3.2,5000.0,1,67.0,8.0,128.0,6.73,120,3,1.0,android,50.0,20.0,0,,1440,3200,True,25.6,521.4077194522747,6873.75,True,True
+736,vivo,Vivo S17 Pro,49990,77.0,True,True,False,dimensity,8.0,,5000.0,1,120.0,12.0,256.0,6.67,120,3,1.0,android,50.0,32.0,0,,1080,2400,True,,394.57353282389164,4165.833333333333,True,False
+737,honor,Honor 80 Pro Plus,54990,,True,True,False,snapdragon,8.0,3.0,4500.0,1,100.0,12.0,256.0,6.78,120,3,1.0,android,200.0,50.0,0,,1200,2652,True,24.0,429.330334341274,4582.5,True,True
+738,apple,Apple iPhone SE 4,49990,60.0,True,True,False,bionic,6.0,3.22,,0,,4.0,64.0,6.1,60,1,1.0,ios,12.0,10.8,0,,750,1580,True,19.32,286.71657805239056,12497.5,False,False
+739,tecno,Tecno Pova Neo 5G,15499,71.0,False,False,False,dimensity,8.0,2.4,6000.0,1,18.0,4.0,128.0,6.8,120,2,1.0,android,50.0,8.0,1,1024.0,1080,2400,True,19.2,387.03021528461136,3874.75,True,True
+740,apple,Apple iPhone 14 Pro Max (512GB),169900,78.0,True,True,False,bionic,6.0,,4323.0,1,,6.0,512.0,6.7,120,3,1.0,ios,48.0,12.0,0,,1290,2796,True,,459.5879875379156,28316.666666666668,True,False
+741,google,Google Pixel 8,53990,75.0,True,True,False,google,8.0,,4830.0,1,67.0,8.0,128.0,6.6,120,2,1.0,android,50.0,10.1,0,,1080,2400,True,,398.7584036265693,6748.75,True,False
+742,vivo,Vivo T2x 5G,18990,80.0,True,False,False,dimensity,8.0,3.0,6000.0,1,44.0,8.0,128.0,6.58,120,2,1.0,android,50.0,16.0,0,,1080,2408,True,24.0,401.07946472241093,2373.75,True,True
+743,motorola,Motorola Moto G52 5G,16999,76.0,True,True,False,snapdragon,8.0,2.2,5000.0,1,33.0,4.0,64.0,6.6,90,3,1.0,android,50.0,16.0,1,,2460,1080,True,17.6,407.0656941316021,4249.75,True,True
+744,motorola,Motorola Edge 40 5G,34999,86.0,True,True,False,snapdragon,8.0,2.36,4200.0,1,67.0,8.0,128.0,6.5,144,3,1.0,android,50.0,32.0,0,,1080,2412,True,18.88,406.57740152639155,4374.875,True,True
+745,vivo,Vivo X Note 5G (12GB RAM + 512GB),82990,,True,True,True,snapdragon,8.0,3.0,5000.0,1,80.0,12.0,512.0,7.0,120,4,1.0,android,50.0,16.0,0,,1440,3080,True,24.0,485.7142857142857,6915.833333333333,True,True
+746,realme,Realme GT 2 Pro 5G (12GB RAM + 256GB),46999,89.0,True,True,False,snapdragon,8.0,3.0,5000.0,1,65.0,12.0,256.0,6.7,120,3,1.0,android,50.0,32.0,0,,1440,3216,True,24.0,525.9210168998101,3916.5833333333335,True,True
+747,vivo,Vivo Y15C,8499,66.0,False,False,False,helio,8.0,2.3,5000.0,0,,3.0,32.0,6.51,60,2,1.0,android,13.0,8.0,1,1024.0,720,1600,True,18.4,269.5141284111989,2833.0,False,True
+748,honor,Honor X8,16999,76.0,False,False,False,snapdragon,8.0,2.4,4000.0,1,22.0,6.0,128.0,6.7,90,4,1.0,android,64.0,16.0,0,,1080,2388,True,19.2,391.1741838969842,2833.1666666666665,True,True
+749,samsung,Samsung Galaxy A03 (4GB RAM + 64GB),11499,69.0,False,False,False,unisoc,8.0,1.6,5000.0,1,15.0,4.0,64.0,6.5,60,2,1.0,android,48.0,5.0,1,1024.0,720,1560,True,12.8,264.3290042451019,2874.75,True,True
+750,samsung,Samsung Galaxy S22 Plus 5G (8GB RAM + 256GB),88999,88.0,True,True,False,snapdragon,8.0,3.0,4500.0,1,45.0,8.0,256.0,6.6,120,3,1.0,android,50.0,10.0,0,,1080,2340,True,24.0,390.48602899844605,11124.875,True,True
+751,vivo,Vivo Y33T,15990,81.0,False,False,False,snapdragon,8.0,2.4,5000.0,1,18.0,8.0,128.0,6.58,90,3,1.0,android,50.0,16.0,1,1024.0,1080,2408,True,19.2,401.07946472241093,1998.75,True,True
+752,xiaomi,Xiaomi 11i 5G (8GB RAM + 128GB),24990,83.0,True,False,True,dimensity,8.0,2.5,5160.0,1,67.0,8.0,128.0,6.67,120,3,1.0,android,108.0,16.0,1,1024.0,2400,1080,True,20.0,394.57353282389164,3123.75,True,True
+753,oppo,Oppo Find X5 Pro 5G,79990,,True,True,False,snapdragon,8.0,3.0,5000.0,1,80.0,8.0,256.0,6.7,120,3,1.0,android,50.0,32.0,0,,1440,3216,True,24.0,525.9210168998101,9998.75,True,True
+754,tecno,Tecno Spark Go 2022,6249,61.0,False,False,False,,8.0,2.2,5000.0,0,,2.0,32.0,6.51,60,2,1.0,android,13.0,8.0,1,256.0,720,1600,True,17.6,269.5141284111989,3124.5,False,True
+755,vivo,Vivo Y21e,12499,69.0,False,False,False,snapdragon,8.0,2.4,5000.0,1,18.0,3.0,64.0,6.51,60,2,1.0,android,13.0,8.0,1,1024.0,720,1600,True,19.2,269.5141284111989,4166.333333333333,True,True
+756,xiaomi,Xiaomi Redmi 9A Sport,6499,61.0,False,False,False,helio,8.0,2.0,5000.0,0,,2.0,32.0,6.53,60,1,1.0,android,13.0,5.0,1,512.0,720,1600,True,16.0,268.68866400565156,3249.5,False,True
+757,apple,Apple iPhone 13 Pro Max (1TB),179900,86.0,True,True,False,bionic,6.0,3.22,4352.0,1,,6.0,1024.0,6.7,120,3,1.0,ios,12.0,12.0,0,,1284,2778,True,19.32,456.7734819486999,29983.333333333332,True,False
+758,vivo,Vivo Y12G (3GB RAM + 64GB),11990,68.0,False,False,False,snapdragon,8.0,2.0,5000.0,0,,3.0,64.0,6.51,60,3,1.0,android,13.0,8.0,1,,720,1600,True,16.0,269.5141284111989,3996.6666666666665,False,True
+759,vivo,Vivo V23e,26990,82.0,False,False,False,helio,8.0,2.05,4050.0,1,44.0,8.0,128.0,6.44,60,3,1.0,android,64.0,50.0,0,,1080,2400,True,16.4,408.66544471045916,3373.75,True,True
+760,samsung,Samsung Galaxy F22 (6GB RAM + 128GB),13499,76.0,False,False,False,helio,8.0,2.0,6000.0,0,,6.0,128.0,6.4,90,4,1.0,android,48.0,13.0,1,1024.0,720,1600,True,16.0,274.14640249326635,2249.8333333333335,False,True
+761,xiaomi,Xiaomi 12 Ultra 5G,75999,,True,True,True,snapdragon,8.0,3.2,4800.0,1,67.0,12.0,256.0,6.73,120,3,1.0,android,50.0,20.0,0,,1440,3200,True,25.6,521.4077194522747,6333.25,True,True
+762,micromax,Micromax IN 2C,5999,60.0,False,False,False,tiger,8.0,1.8,5000.0,0,,3.0,32.0,6.52,60,1,1.0,android,8.0,5.0,1,256.0,720,1600,True,14.4,269.1007631835743,1999.6666666666667,False,True
+763,samsung,Samsung Galaxy A03s,8499,67.0,False,False,False,helio,8.0,2.3,5000.0,1,15.0,3.0,32.0,6.5,60,3,1.0,android,13.0,5.0,1,1024.0,720,1600,True,18.4,269.92876553183146,2833.0,True,True
+764,oppo,OPPO A54 (4GB RAM + 128GB),11990,71.0,False,False,False,helio,8.0,2.3,5000.0,1,,4.0,128.0,6.51,60,3,1.0,android,13.0,16.0,1,256.0,1600,720,True,18.4,269.5141284111989,2997.5,True,True
+765,xiaomi,Xiaomi Redmi 20X,10990,77.0,True,False,True,dimensity,8.0,2.2,5000.0,1,18.0,4.0,128.0,6.43,90,4,1.0,android,48.0,13.0,1,,1080,2340,True,17.6,400.80992090042673,2747.5,True,True
+766,xiaomi,Xiaomi Mi Mix Fold,109990,,True,True,True,snapdragon,8.0,2.84,5020.0,1,67.0,12.0,256.0,8.01,90,3,1.0,android,108.0,20.0,0,,1860,2480,True,22.72,387.01622971285894,9165.833333333334,True,True
+767,realme,Realme Narzo 30 5G,16999,80.0,True,True,False,dimensity,8.0,2.2,5000.0,1,18.0,6.0,128.0,6.5,90,3,1.0,android,48.0,16.0,1,1024.0,1080,2400,True,17.6,404.89314829774725,2833.1666666666665,True,True
+768,oppo,OPPO A54,12199,70.0,False,False,False,helio,8.0,2.3,5000.0,1,,4.0,64.0,6.51,60,3,1.0,android,13.0,16.0,1,256.0,1600,720,True,18.4,269.5141284111989,3049.75,True,True
+769,oppo,Oppo A15s (4GB RAM + 128GB),11490,72.0,False,False,False,helio,8.0,2.3,4230.0,0,,4.0,128.0,6.52,60,3,1.0,android,13.0,8.0,1,256.0,720,1600,True,18.4,269.1007631835743,2872.5,False,True
+770,itel,itel A56,5490,,False,False,False,,4.0,1.3,4000.0,0,,1.0,16.0,6.0,60,2,1.0,android,8.0,5.0,1,32.0,720,1600,True,5.2,292.42282932615075,5490.0,False,True
+771,xiaomi,Xiaomi Redmi 9 Power,11499,74.0,False,False,True,snapdragon,8.0,2.0,6000.0,1,18.0,4.0,64.0,6.53,60,4,1.0,android,48.0,8.0,1,512.0,1080,2340,True,16.0,394.6719435512624,2874.75,True,True
+772,samsung,Samsung Galaxy S21 Plus,59450,88.0,True,True,False,exynos,8.0,2.9,4800.0,1,25.0,8.0,128.0,6.7,120,3,1.0,android,64.0,10.0,0,,1080,2400,True,23.2,392.8067856619936,7431.25,True,True
+773,poco,POCO M2 Pro,12799,76.0,False,False,True,snapdragon,8.0,2.3,5000.0,1,33.0,4.0,64.0,6.67,60,4,1.0,android,48.0,16.0,1,512.0,1080,2400,True,18.4,394.57353282389164,3199.75,True,True
+774,samsung,Samsung Galaxy S20 Plus,83000,88.0,False,True,False,exynos,8.0,2.73,4500.0,1,25.0,8.0,128.0,6.7,120,4,1.0,android,64.0,10.0,1,1024.0,1440,3200,True,21.84,523.742380882658,10375.0,True,True
+775,realme,Realme 6 Pro,14490,80.0,False,False,False,snapdragon,8.0,2.3,4300.0,1,30.0,6.0,64.0,6.6,90,4,2.0,android,64.0,16.0,1,256.0,1080,2400,True,18.4,398.7584036265693,2415.0,True,True
+776,huawei,Huawei P40 Pro,82990,,True,True,False,kirin,8.0,2.86,4200.0,1,40.0,8.0,256.0,6.58,90,4,2.0,android,50.0,32.0,1,256.0,1200,2640,True,22.88,440.71900207639777,10373.75,True,True
+777,vivo,Vivo Y11 (2019),9490,64.0,False,False,False,snapdragon,8.0,2.0,5000.0,0,,3.0,32.0,6.35,60,2,1.0,android,13.0,8.0,1,256.0,720,1544,True,16.0,268.287302636844,3163.3333333333335,False,True
+778,vivo,Vivo V15 Pro (8GB RAM +128GB),25000,78.0,False,False,False,snapdragon,8.0,2.0,3700.0,1,,8.0,128.0,6.39,60,3,1.0,android,48.0,32.0,1,256.0,1080,2316,True,16.0,399.9118243530421,3125.0,True,True
+779,vivo,Vivo Y95,15000,65.0,False,False,False,snapdragon,8.0,1.95,4030.0,0,,4.0,64.0,6.22,60,2,1.0,android,13.0,20.0,1,256.0,1520,720,True,15.6,270.4025214357381,3750.0,False,True
+780,vivo,Vivo V11i,20990,70.0,False,False,False,helio,8.0,2.0,3315.0,0,,4.0,128.0,6.3,60,2,1.0,android,16.0,25.0,1,256.0,1080,2280,True,16.0,400.4532579357836,5247.5,False,True
+781,samsung,Samsung Galaxy S9 Plus (128GB),34999,78.0,False,True,False,exynos,8.0,2.8,3500.0,1,,6.0,128.0,6.2,60,2,1.0,android,12.0,8.0,1,512.0,1440,2960,True,22.4,530.9171770694447,5833.166666666667,True,True
+782,realme,Realme GT Neo 4T,29999,80.0,True,False,False,snapdragon,8.0,3.0,5000.0,1,120.0,8.0,128.0,6.73,144,3,1.0,android,50.0,16.0,0,,1080,2400,True,24.0,391.0557895892061,3749.875,True,True
+783,vivo,Vivo Y53t,11999,67.0,True,False,False,dimensity,8.0,2.0,6000.0,1,15.0,4.0,128.0,6.51,60,2,1.0,android,13.0,5.0,0,,720,1600,True,16.0,269.5141284111989,2999.75,True,True
+784,samsung,Samsung Galaxy A04 (4GB RAM + 128GB),12999,72.0,False,False,False,helio,8.0,2.3,5000.0,1,,4.0,128.0,6.5,60,2,1.0,android,50.0,5.0,1,1024.0,720,1600,True,18.4,269.92876553183146,3249.75,True,True
+785,leitz,Leitz Phone 2,124990,89.0,True,True,False,snapdragon,8.0,3.0,5000.0,1,,12.0,256.0,6.6,240,2,1.0,android,47.2,12.6,1,1024.0,1260,2730,True,24.0,455.5670338315204,10415.833333333334,True,True
+786,xiaomi,Xiaomi Redmi K60i,28999,85.0,True,False,True,dimensity,8.0,3.1,5080.0,1,120.0,8.0,128.0,6.67,120,3,1.0,android,50.0,32.0,0,,1080,2460,True,24.8,402.79364037010095,3624.875,True,True
+787,infinix,Infinix Hot 20S,12999,77.0,False,False,False,helio,8.0,2.05,5000.0,1,18.0,8.0,128.0,6.78,60,2,1.0,android,50.0,8.0,1,,1080,2460,True,16.4,396.2586403050993,1624.875,True,True
+788,realme,Realme GT Neo 3T (8GB RAM + 256GB),28499,82.0,True,False,False,snapdragon,8.0,3.2,5000.0,1,80.0,8.0,256.0,6.62,120,3,1.0,android,64.0,16.0,0,,1080,2400,True,25.6,397.5536954585132,3562.375,True,True
+789,apple,Apple iPhone 14 Plus (512GB),104999,83.0,True,True,False,bionic,6.0,3.22,4325.0,1,,6.0,512.0,6.7,60,2,1.0,ios,12.0,12.0,0,,1284,2778,True,19.32,456.7734819486999,17499.833333333332,True,True
+790,apple,Apple iPhone 14 Pro (1TB),172999,77.0,True,True,False,bionic,6.0,,3200.0,1,,6.0,1024.0,6.1,120,3,1.0,ios,48.0,12.0,0,,1179,2556,True,,461.4448931470025,28833.166666666668,True,False
+791,xiaomi,Xiaomi Redmi 13 Prime 5G,17990,79.0,True,False,True,snapdragon,8.0,2.0,5100.0,1,18.0,6.0,128.0,6.73,120,2,1.0,android,64.0,16.0,1,1024.0,1080,2408,True,16.0,392.1401007241402,2998.3333333333335,True,True
+792,xiaomi,Xiaomi Redmi 11 Prime (6GB RAM + 128GB),13774,76.0,False,False,True,helio,8.0,2.2,5000.0,1,18.0,6.0,128.0,6.58,90,3,1.0,android,50.0,8.0,1,512.0,1080,2400,True,17.6,399.97043524853456,2295.6666666666665,True,True
+793,nokia,Nokia C21 Plus (4GB RAM + 64GB),8999,64.0,False,False,False,unisoc,8.0,1.6,5050.0,0,,4.0,64.0,6.52,60,2,1.0,android,13.0,5.0,1,,720,1600,True,12.8,269.1007631835743,2249.75,False,True
+794,oneplus,OnePlus Nord N300,18990,75.0,True,True,False,dimensity,8.0,2.4,5000.0,1,33.0,4.0,64.0,6.56,90,2,1.0,android,48.0,16.0,1,,720,1612,True,19.2,269.1291008656963,4747.5,True,True
+795,tecno,Tecno Camon 19 Neo,14999,77.0,False,True,False,helio,8.0,2.0,5000.0,1,18.0,6.0,128.0,6.8,90,3,1.0,android,48.0,32.0,0,,1080,2400,True,16.0,387.03021528461136,2499.8333333333335,True,True
+796,realme,Realme Narzo 50i Prime,7999,61.0,False,False,False,tiger,8.0,1.82,5000.0,1,10.0,3.0,32.0,6.5,60,1,1.0,android,8.0,5.0,1,1024.0,720,1600,True,14.56,269.92876553183146,2666.3333333333335,True,True
+797,xiaomi,Xiaomi Redmi K50 Ultra 5G,39999,85.0,True,True,True,snapdragon,8.0,3.2,5000.0,1,120.0,8.0,128.0,6.67,144,3,1.0,android,108.0,20.0,0,,1220,2712,True,25.6,445.8434858692056,4999.875,True,True
+798,oppo,OPPO A57 4G,11990,67.0,False,False,False,helio,8.0,2.3,5000.0,1,33.0,3.0,64.0,6.56,60,2,1.0,android,13.0,8.0,1,,720,1612,True,18.4,269.1291008656963,3996.6666666666665,True,True
+799,infinix,Infinix Note 12 (6GB RAM + 128GB),12999,77.0,False,False,False,helio,8.0,2.0,5000.0,1,33.0,6.0,128.0,6.7,60,3,1.0,android,50.0,16.0,1,512.0,2400,1080,True,16.0,392.8067856619936,2166.5,True,True
+800,samsung,Samsung Galaxy S23 FE 5G,54999,77.0,True,True,False,,8.0,,4500.0,1,,8.0,128.0,6.5,60,4,1.0,android,64.0,32.0,0,,1080,2400,True,,404.89314829774725,6874.875,True,False
+801,samsung,Samsung Galaxy M51s 5G,24990,72.0,True,False,False,,8.0,,6000.0,1,,6.0,128.0,6.7,60,3,1.0,android,64.0,32.0,1,1024.0,1080,2400,True,,392.8067856619936,4165.0,True,False
+802,vivo,Vivo X80 5G (12GB RAM + 256GB),59999,88.0,True,False,False,dimensity,8.0,3.05,4500.0,1,80.0,12.0,256.0,6.78,120,3,1.0,android,50.0,32.0,0,,1080,2400,True,24.4,388.1718973355984,4999.916666666667,True,True
+803,poco,Poco X6 Pro 5G,19999,72.0,True,False,False,snapdragon,8.0,,5000.0,1,,6.0,128.0,6.67,120,4,1.0,android,64.0,32.0,1,1024.0,1080,2400,True,,394.57353282389164,3333.1666666666665,True,False
+804,infinix,Infinix Note 12 (G96),16999,79.0,False,False,False,helio,8.0,2.05,5000.0,1,33.0,8.0,128.0,6.7,60,3,1.0,android,50.0,16.0,1,,1080,2400,True,16.4,392.8067856619936,2124.875,True,True
+805,samsung,Samsung Galaxy M14,14999,60.0,False,False,False,exynos,8.0,,6000.0,0,,4.0,64.0,6.5,60,3,1.0,android,48.0,8.0,1,512.0,720,1600,True,,269.92876553183146,3749.75,False,False
+806,vivo,Vivo T2 Pro 5G,29990,76.0,True,False,False,snapdragon,8.0,,4500.0,1,67.0,8.0,128.0,6.44,90,3,1.0,android,50.0,16.0,1,1024.0,1080,2408,True,,409.7985835207242,3748.75,True,False
+807,xiaomi,Xiaomi Redmi 10 Prime Plus 5G,13990,69.0,True,False,True,dimensity,8.0,2.2,5000.0,1,18.0,4.0,128.0,6.58,90,2,1.0,android,50.0,5.0,0,,1080,2408,True,17.6,401.07946472241093,3497.5,True,True
+808,xiaomi,Xiaomi Redmi Note 11 Pro 4G,17999,81.0,False,False,True,helio,8.0,2.05,5000.0,1,67.0,6.0,128.0,6.67,120,4,1.0,android,108.0,16.0,1,1024.0,1080,2400,True,16.4,394.57353282389164,2999.8333333333335,True,True
+809,realme,Realme Narzo 50A Prime,11399,73.0,False,False,False,tiger,8.0,1.82,5000.0,1,18.0,4.0,64.0,6.6,60,3,1.0,android,50.0,8.0,1,1024.0,1080,2408,True,14.56,399.8640724050703,2849.75,True,True
+810,vivo,Vivo Y55s 5G,19990,79.0,True,False,False,dimensity,8.0,2.2,6000.0,1,18.0,8.0,128.0,6.58,60,2,1.0,android,50.0,8.0,0,,1080,2408,True,17.6,401.07946472241093,2498.75,True,True
+811,vivo,Vivo Y21T,15499,74.0,False,False,False,snapdragon,8.0,2.4,5000.0,1,18.0,4.0,128.0,6.51,90,3,1.0,android,50.0,8.0,1,1024.0,1600,720,True,19.2,269.5141284111989,3874.75,True,True
+812,gionee,Gionee K10,6999,,False,False,False,tiger,4.0,2.0,4800.0,0,,3.0,32.0,6.8,60,1,1.0,android,13.0,5.0,1,,720,1600,True,8.0,258.02014352307424,2333.0,False,True
+813,xiaomi,Xiaomi Redmi Note 10 Lite (4GB RAM + 128GB),12499,77.0,False,False,True,snapdragon,8.0,2.3,5020.0,1,18.0,4.0,128.0,6.67,60,4,1.0,android,48.0,16.0,1,512.0,1080,2400,True,18.4,394.57353282389164,3124.75,True,True
+814,apple,Apple iPhone 13 (512GB),91999,80.0,True,True,False,bionic,6.0,3.22,3240.0,1,,4.0,512.0,6.1,60,2,1.0,ios,12.0,12.0,0,,1170,2532,True,19.32,457.2543463119592,22999.75,True,True
+815,infinix,Infinix Hot 11S,9690,71.0,False,False,False,helio,8.0,2.0,5000.0,0,,4.0,64.0,6.78,90,3,1.0,android,50.0,8.0,1,256.0,1080,2480,True,16.0,398.961417408772,2422.5,False,True
+816,realme,Realme GT Explorer Master Edition,32990,85.0,True,True,False,snapdragon,8.0,3.2,4500.0,1,65.0,8.0,128.0,6.55,120,3,1.0,android,50.0,32.0,0,,1080,2400,True,25.6,401.8023609061614,4123.75,True,True
+817,xiaomi,Xiaomi Mi 12 5G,42990,87.0,True,True,True,snapdragon,8.0,3.0,4500.0,1,67.0,8.0,128.0,6.28,120,3,1.0,android,50.0,32.0,0,,1080,2400,True,24.0,419.0773031744199,5373.75,True,True
+818,cat,CAT S22 Flip,14999,,False,False,False,snapdragon,4.0,1.3,2000.0,0,,2.0,16.0,4.0,60,1,1.0,,5.0,2.0,0,,480,640,True,5.2,200.0,7499.5,False,True
+819,xiaomi,Xiaomi Mi 11 Lite (8GB RAM + 128GB),18699,82.0,False,False,True,snapdragon,8.0,2.3,4250.0,1,33.0,8.0,128.0,6.55,90,3,1.0,android,64.0,16.0,1,512.0,1080,2400,True,18.4,401.8023609061614,2337.375,True,True
+820,realme,Realme Q3i 5G,10990,76.0,True,False,False,dimensity,8.0,2.2,5000.0,1,18.0,4.0,128.0,6.5,60,3,1.0,android,48.0,16.0,1,,1080,2400,True,17.6,404.89314829774725,2747.5,True,True
+821,xiaomi,Xiaomi Mi 11X Pro,30990,85.0,True,False,True,snapdragon,8.0,2.84,4520.0,1,33.0,8.0,128.0,6.67,120,3,1.0,android,108.0,20.0,0,,1080,2400,True,22.72,394.57353282389164,3873.75,True,True
+822,lenovo,Lenovo Legion Pro 2,59999,89.0,True,True,False,snapdragon,8.0,2.84,5000.0,1,120.0,16.0,512.0,6.5,144,2,1.0,android,64.0,20.0,0,,1080,2400,True,22.72,404.89314829774725,3749.9375,True,True
+823,samsung,Samsung Galaxy M62,23999,83.0,False,True,False,exynos,8.0,2.73,7000.0,1,,6.0,128.0,6.71,60,4,1.0,android,64.0,32.0,1,1024.0,1080,2400,True,21.84,392.22138061629767,3999.8333333333335,True,True
+824,realme,Realme Q2i,9999,69.0,True,False,False,dimensity,8.0,2.0,5000.0,1,18.0,4.0,128.0,6.5,60,3,1.0,android,13.0,8.0,0,,720,1600,True,16.0,269.92876553183146,2499.75,True,True
+825,apple,Apple iPhone 12 Pro (256GB),119900,80.0,True,True,False,bionic,6.0,3.1,,0,,6.0,256.0,6.1,60,3,1.0,ios,12.0,12.0,0,,1170,2532,True,18.6,457.2543463119592,19983.333333333332,False,False
+826,xiaomi,Xiaomi Redmi 9i (4GB RAM + 128GB),9299,67.0,False,False,False,helio,8.0,2.0,5000.0,1,10.0,4.0,128.0,6.53,60,1,1.0,android,13.0,5.0,1,512.0,720,1600,True,16.0,268.68866400565156,2324.75,True,True
+827,realme,Realme 6 (6GB RAM + 64GB),12989,77.0,False,False,False,helio,8.0,2.05,4300.0,1,30.0,6.0,64.0,6.5,90,4,1.0,android,64.0,16.0,1,256.0,1080,2400,True,16.4,404.89314829774725,2164.8333333333335,True,True
+828,samsung,Samsung Galaxy A01 Core,4999,,False,False,False,mediatek,4.0,1.5,3000.0,0,,1.0,16.0,5.3,60,1,1.0,android,8.0,5.0,1,,720,1480,True,6.0,310.53646205948655,4999.0,False,True
+829,oppo,Oppo Reno 5,29990,83.0,True,False,False,snapdragon,8.0,2.4,4300.0,1,65.0,8.0,128.0,6.43,60,4,1.0,android,64.0,32.0,0,,1080,2400,True,19.2,409.3010052776606,3748.75,True,True
+830,oppo,Oppo A31 2020 (6GB RAM + 128GB),12490,72.0,False,False,False,helio,8.0,2.3,4230.0,0,,6.0,128.0,6.5,60,3,1.0,android,12.0,8.0,1,256.0,720,1600,True,18.4,269.92876553183146,2081.6666666666665,False,True
+831,sony,Sony Xperia 10 II,27999,75.0,False,True,False,snapdragon,8.0,2.0,3600.0,1,18.0,4.0,128.0,6.0,90,3,1.0,android,12.0,8.0,1,,1080,2520,True,16.0,456.94638635183446,6999.75,True,True
+832,vivo,Vivo Y91c,8199,,False,False,False,helio,8.0,2.0,4030.0,0,,2.0,32.0,6.22,60,1,1.0,android,13.0,5.0,1,256.0,720,1520,True,16.0,270.4025214357381,4099.5,False,True
+833,huawei,Huawei Nova 7i,21990,81.0,False,False,False,kirin,8.0,2.2,4200.0,1,40.0,8.0,128.0,6.4,60,4,1.0,android,48.0,16.0,1,256.0,1080,2340,True,17.6,402.68871740464743,2748.75,True,True
+834,vivo,Vivo Y19,20000,73.0,False,False,False,helio,8.0,2.0,5000.0,1,18.0,4.0,128.0,6.53,60,3,1.0,android,16.0,16.0,1,256.0,1080,2340,True,16.0,394.6719435512624,5000.0,True,True
+835,vivo,Vivo U3 (6GB RAM + 64GB),11990,74.0,False,False,False,snapdragon,8.0,2.0,5000.0,1,18.0,6.0,64.0,6.53,60,3,1.0,android,16.0,16.0,1,256.0,1080,2340,True,16.0,394.6719435512624,1998.3333333333333,True,True
+836,xiaomi,Xiaomi Redmi Note 9,11989,75.0,False,False,True,helio,8.0,2.0,5020.0,1,22.0,4.0,64.0,6.53,60,4,1.0,android,48.0,13.0,1,512.0,1080,2340,True,16.0,394.6719435512624,2997.25,True,True
+837,xiaomi,Xiaomi Redmi 8 (4GB RAM + 64GB),11490,66.0,False,False,True,snapdragon,8.0,2.0,5000.0,1,18.0,4.0,64.0,6.22,60,2,1.0,android,12.0,8.0,1,512.0,720,1520,True,16.0,270.4025214357381,2872.5,True,True
+838,motorola,Motorola One Macro,11490,68.0,False,False,False,helio,8.0,2.0,4000.0,1,10.0,4.0,64.0,6.2,60,3,1.0,android,13.0,8.0,1,512.0,720,1520,True,16.0,271.27478763391787,2872.5,True,True
+839,google,Google Pixel 3a XL,15999,67.0,False,True,False,snapdragon,8.0,2.0,3700.0,1,18.0,4.0,64.0,6.0,60,1,1.0,android,12.2,8.0,0,,1080,2160,True,16.0,402.49223594996215,3999.75,True,True
+840,samsung,Samsung Galaxy A40,17990,69.0,False,False,False,exynos,8.0,2.2,3100.0,1,15.0,4.0,64.0,5.9,60,2,1.0,android,16.0,25.0,1,512.0,1080,2340,True,17.6,436.8148798965667,4497.5,True,True
+841,samsung,Samsung Galaxy S10 5G,78990,86.0,True,True,False,exynos,8.0,2.7,4500.0,1,25.0,8.0,256.0,6.7,60,3,1.0,android,16.0,10.0,1,512.0,1440,3040,True,21.6,502.0608009941167,9873.75,True,True
+842,huawei,Huawei Honor 9N,10949,66.0,False,False,False,kirin,8.0,2.36,3000.0,0,,4.0,64.0,5.84,60,2,1.0,android,13.0,16.0,1,256.0,1080,2280,True,18.88,431.99580907456107,2737.25,False,True
+843,xiaomi,Xiaomi Redmi Note 4,10300,65.0,False,False,False,snapdragon,8.0,2.0,4100.0,0,,4.0,64.0,5.5,60,1,1.0,android,13.0,5.0,1,128.0,1080,1920,True,16.0,400.52857637859967,2575.0,False,True
+844,doogee,Doogee V Max,45999,88.0,True,False,False,dimensity,8.0,2.6,22000.0,1,33.0,12.0,256.0,6.58,120,3,1.0,android,108.0,32.0,1,2048.0,1080,2408,True,20.8,401.07946472241093,3833.25,True,False
+845,huawei,Huawei Nova Y61,21990,63.0,False,False,False,,8.0,,5000.0,1,22.0,4.0,64.0,6.52,60,3,1.0,other,50.0,5.0,1,,720,1600,True,,269.1007631835743,5497.5,True,False
+846,iqoo,iQOO Z9,19990,76.0,True,False,False,snapdragon,8.0,,5000.0,1,45.0,8.0,128.0,6.67,120,3,1.0,android,64.0,16.0,1,1024.0,1080,2412,True,,396.2148590587024,2498.75,True,False
+847,vivo,Vivo V29,32990,84.0,True,False,False,snapdragon,8.0,2.4,5000.0,1,80.0,8.0,256.0,6.67,120,3,1.0,android,64.0,32.0,1,,1080,2400,True,19.2,394.57353282389164,4123.75,True,True
+848,poco,Poco M5 (6GB RAM + 128GB),14499,77.0,False,False,True,helio,8.0,2.2,5000.0,1,18.0,6.0,128.0,6.58,90,3,1.0,android,50.0,8.0,1,512.0,1080,2400,True,17.6,399.97043524853456,2416.5,True,True
+849,nokia,Nokia X30,41990,85.0,True,True,False,snapdragon,8.0,2.2,4200.0,1,33.0,6.0,128.0,6.43,90,2,1.0,android,50.0,16.0,1,1024.0,1080,2400,True,17.6,409.3010052776606,6998.333333333333,True,True
+850,tecno,Tecno Pova Neo 2,13990,67.0,False,False,False,helio,8.0,2.0,7000.0,0,,6.0,128.0,6.82,90,2,1.0,android,16.0,8.0,1,512.0,720,1600,True,16.0,257.2634862106898,2331.6666666666665,False,True
+851,vivo,Vivo Y15C (3GB RAM + 64GB),10490,67.0,False,False,False,helio,8.0,2.3,5000.0,0,,3.0,64.0,6.51,60,2,1.0,android,13.0,8.0,1,1024.0,720,1600,True,18.4,269.5141284111989,3496.6666666666665,False,True
+852,huawei,Huawei Nova 10,29990,82.0,False,False,False,snapdragon,8.0,2.4,4000.0,1,66.0,8.0,128.0,6.67,120,3,1.0,other,50.0,60.0,0,,1080,2400,True,19.2,394.57353282389164,3748.75,True,True
+853,huawei,Huawei Nova Y90,22990,82.0,False,True,False,snapdragon,8.0,2.4,5000.0,1,40.0,8.0,128.0,6.7,90,4,1.0,other,50.0,8.0,1,,1080,2388,True,19.2,391.1741838969842,2873.75,True,True
+854,samsung,Samsung Galaxy A92 5G,47990,80.0,True,False,False,dimensity,8.0,3.0,5000.0,1,,8.0,128.0,6.7,60,3,1.0,android,48.0,16.0,0,,1080,2400,True,24.0,392.8067856619936,5998.75,True,True
+855,infinix,Infinix Note 12 VIP,19999,84.0,False,False,False,helio,8.0,2.05,4500.0,1,120.0,8.0,128.0,6.7,120,3,1.0,android,108.0,16.0,1,256.0,1080,2400,True,16.4,392.8067856619936,2499.875,True,True
+856,oneplus,OnePlus Nord 4 5G,29999,83.0,True,True,False,snapdragon,8.0,2.36,4500.0,1,80.0,8.0,128.0,6.43,120,3,1.0,android,50.0,32.0,0,,1080,2412,True,18.88,411.00359407800084,3749.875,True,True
+857,realme,Realme Narzo 50A Prime (4GB RAM + 128GB),11879,74.0,False,False,False,tiger,8.0,1.82,5000.0,1,18.0,4.0,128.0,6.6,60,3,1.0,android,50.0,8.0,1,1024.0,1080,2408,True,14.56,399.8640724050703,2969.75,True,True
+858,oneplus,OnePlus Ace 5G,28990,84.0,True,True,False,dimensity,8.0,2.85,4500.0,1,150.0,8.0,128.0,6.7,120,3,1.0,android,50.0,16.0,0,,1080,2412,True,22.8,394.44076267485747,3623.75,True,True
+859,iqoo,iQOO 9 5G (12GB RAM + 256GB),39990,85.0,True,False,False,snapdragon,8.0,2.9,4350.0,1,120.0,12.0,256.0,6.56,120,3,1.0,android,48.0,16.0,0,,1080,2376,True,23.2,397.85639181347983,3332.5,True,True
+860,xiaomi,Xiaomi Redmi Note 12T 5G,15999,78.0,True,False,True,dimensity,8.0,2.0,5000.0,1,33.0,6.0,64.0,6.52,90,3,1.0,android,64.0,16.0,1,512.0,1080,2400,True,16.0,403.65114477536156,2666.5,True,True
+861,oppo,Oppo A96 5G,22990,82.0,True,False,False,snapdragon,8.0,2.2,4500.0,1,33.0,8.0,256.0,6.43,60,2,1.0,android,48.0,16.0,1,,1080,2400,True,17.6,409.3010052776606,2873.75,True,True
+862,royole,Royole FlexPai 3 5G,149999,87.0,True,False,False,snapdragon,8.0,2.84,3360.0,0,,8.0,128.0,7.2,60,3,1.0,,64.0,32.0,0,,1440,1920,True,22.72,333.3333333333333,18749.875,False,True
+863,tecno,Tecno Camon 18,11499,75.0,False,True,False,helio,8.0,2.0,5000.0,1,18.0,4.0,128.0,6.8,90,3,1.0,android,48.0,16.0,0,,1080,2460,True,16.0,395.09317371596666,2874.75,True,True
+864,tecno,Tecno Phantom X Pro,22999,84.0,False,False,False,helio,8.0,2.05,5000.0,1,44.0,8.0,256.0,6.7,120,4,2.0,android,50.0,48.0,0,,1080,2400,True,16.4,392.8067856619936,2874.875,True,True
+865,tecno,Tecno Spark 8T,7999,70.0,False,False,False,helio,8.0,2.3,5000.0,0,,4.0,64.0,6.6,60,2,1.0,android,50.0,8.0,1,,720,1600,True,18.4,265.83893575104617,1999.75,False,True
+866,realme,Realme GT Neo2 5G,31999,82.0,True,True,False,snapdragon,8.0,3.2,5000.0,1,65.0,8.0,128.0,6.62,120,3,1.0,android,64.0,16.0,0,,2400,1080,True,25.6,397.5536954585132,3999.875,True,True
+867,sony,Sony Xperia 10 III Lite 5G,30990,78.0,True,True,False,snapdragon,8.0,2.0,4500.0,1,30.0,6.0,64.0,6.0,60,3,1.0,android,12.0,8.0,1,,1080,2520,True,16.0,456.94638635183446,5165.0,True,True
+868,realme,Realme G1,7999,64.0,False,False,False,helio,8.0,2.3,6000.0,0,,3.0,32.0,6.52,60,3,1.0,android,13.0,5.0,1,256.0,720,1600,True,18.4,269.1007631835743,2666.3333333333335,False,True
+869,tecno,Tecno Pova 2,10999,74.0,False,False,False,helio,8.0,2.0,7000.0,1,18.0,4.0,64.0,6.95,60,4,1.0,android,48.0,8.0,1,256.0,1080,2460,True,16.0,386.5659829163415,2749.75,True,True
+870,poco,Poco X4,14990,79.0,True,False,False,dimensity,8.0,2.2,5000.0,1,67.0,6.0,128.0,6.67,120,3,1.0,android,50.0,16.0,1,1024.0,1080,2400,True,17.6,394.57353282389164,2498.3333333333335,True,True
+871,motorola,Motorola Moto G40 Fusion,14499,77.0,False,False,False,snapdragon,8.0,2.3,6000.0,1,20.0,4.0,64.0,6.78,120,3,1.0,android,64.0,16.0,1,256.0,1080,2460,True,18.4,396.2586403050993,3624.75,True,True
+872,oneplus,OnePlus 9T,44999,86.0,True,True,False,snapdragon,8.0,2.84,4500.0,1,65.0,8.0,128.0,6.55,120,4,1.0,android,108.0,16.0,0,,1080,2400,True,22.72,401.8023609061614,5624.875,True,True
+873,realme,Realme 8 (8GB RAM + 128GB),17999,83.0,False,False,False,helio,8.0,2.0,5000.0,1,30.0,8.0,128.0,6.4,60,4,1.0,android,64.0,16.0,1,256.0,1080,2400,True,16.0,411.2196037398995,2249.875,True,True
+874,realme,Realme Narzo 30 Pro 5G (8GB RAM +128GB),19999,83.0,True,False,False,dimensity,8.0,2.4,5000.0,1,30.0,8.0,128.0,6.5,120,3,1.0,android,48.0,16.0,1,256.0,1080,2400,True,19.2,404.89314829774725,2499.875,True,True
+875,itel,Itel A23 Pro,3999,,False,False,False,spreadtrum,4.0,1.4,2400.0,0,,1.0,8.0,5.0,60,1,1.0,android,5.0,2.0,0,,854,480,True,5.6,195.93019164998537,3999.0,False,True
+876,samsung,Samsung Galaxy S21 Ultra 5G (12GB RAM + 128GB),101999,,True,True,False,exynos,8.0,2.9,5000.0,1,25.0,12.0,128.0,6.8,120,4,1.0,android,108.0,40.0,0,,1440,3200,True,23.2,516.0402870461485,8499.916666666666,True,True
+877,oppo,Oppo Reno 5 Pro 5G,38700,84.0,True,False,False,dimensity,8.0,2.6,4350.0,1,65.0,8.0,128.0,6.53,90,4,1.0,android,64.0,32.0,0,,1080,2400,True,20.8,403.03299600847737,4837.5,True,True
+878,oneplus,OnePlus Nord SE,19999,73.0,False,False,False,snapdragon,8.0,2.0,4500.0,1,65.0,4.0,64.0,6.3,60,4,1.0,android,48.0,13.0,1,256.0,1080,2400,True,16.0,417.7468990373583,4999.75,True,True
+879,samsung,Samsung Galaxy M12,10999,72.0,False,False,False,exynos,8.0,2.0,6000.0,1,15.0,4.0,64.0,6.5,90,4,1.0,android,48.0,8.0,1,1024.0,720,1600,True,16.0,269.92876553183146,2749.75,True,True
+880,oneplus,OnePlus Nord N100,16990,68.0,False,False,False,snapdragon,8.0,1.8,5000.0,1,18.0,4.0,64.0,6.52,90,3,1.0,android,13.0,8.0,1,256.0,720,1600,True,14.4,269.1007631835743,4247.5,True,True
+881,apple,Apple iPhone 12 Mini (256GB),55999,75.0,True,True,False,bionic,6.0,3.1,,0,,4.0,256.0,5.4,60,2,1.0,ios,12.0,12.0,0,,1080,2340,True,18.6,477.26070210921176,13999.75,False,False
+882,apple,Apple iPhone 12 (256GB),67999,76.0,True,True,False,bionic,6.0,3.1,,0,,4.0,256.0,6.1,60,2,1.0,ios,12.0,12.0,0,,1170,2532,True,18.6,457.2543463119592,16999.75,False,False
+883,oppo,OPPO A15,9999,66.0,False,False,False,helio,8.0,2.3,4230.0,0,,3.0,32.0,6.52,60,3,1.0,android,13.0,5.0,1,256.0,720,1600,True,18.4,269.1007631835743,3333.0,False,True
+884,xiaomi,Xiaomi Redmi Note 9 Pro (4GB RAM + 128GB),14439,77.0,False,False,True,snapdragon,8.0,2.3,5020.0,1,18.0,4.0,128.0,6.67,60,4,1.0,android,48.0,16.0,1,512.0,1080,2400,True,18.4,394.57353282389164,3609.75,True,True
+885,oppo,Oppo A12,9990,64.0,False,False,False,helio,8.0,1.8,4230.0,0,,3.0,32.0,6.22,60,2,1.0,android,13.0,5.0,1,256.0,1520,720,True,14.4,270.4025214357381,3330.0,False,True
+886,realme,Realme X50 Pro 5G (8GB RAM + 128GB),24999,85.0,True,True,False,snapdragon,8.0,2.84,4200.0,1,65.0,8.0,128.0,6.44,90,4,2.0,android,64.0,32.0,0,,1080,2400,True,22.72,408.66544471045916,3124.875,True,True
+887,samsung,Samsung Galaxy S20 Plus 5G,85990,,True,True,False,exynos,8.0,2.73,4500.0,1,25.0,8.0,128.0,6.7,60,4,1.0,android,64.0,10.0,1,1024.0,1440,3200,True,21.84,523.742380882658,10748.75,True,True
+888,xiaomi,Xiaomi Redmi K20 Pro Signature Edition,480000,88.0,False,True,False,snapdragon,8.0,2.8,4000.0,1,27.0,8.0,256.0,6.39,60,3,1.0,android,48.0,20.0,0,,1080,2340,True,22.4,403.31890319088325,60000.0,True,False
+889,xiaomi,Xiaomi Redmi Note 8 Pro,16999,78.0,False,False,True,helio,8.0,2.05,4500.0,1,18.0,6.0,64.0,6.53,60,4,1.0,android,64.0,20.0,1,512.0,1080,2340,True,16.4,394.6719435512624,2833.1666666666665,True,True
+890,realme,Realme A1,8999,,False,False,False,helio,8.0,2.1,4000.0,0,,2.0,16.0,6.2,60,2,1.0,android,13.0,8.0,1,256.0,720,1520,True,16.8,271.27478763391787,4499.5,False,True
+891,oppo,OPPO A73,15990,62.0,False,False,False,helio,8.0,2.5,3200.0,0,,3.0,32.0,6.0,60,1,1.0,android,13.0,16.0,1,,1080,2160,True,20.0,402.49223594996215,5330.0,False,True
+892,lyf,Lyf Earth 2,3890,,False,False,False,snapdragon,8.0,1.5,2500.0,0,,3.0,32.0,5.0,60,1,1.0,android,13.0,13.0,1,64.0,1080,1920,True,12.0,440.58143401645964,1296.6666666666667,False,True
+893,apple,Apple iPhone 15 Plus,84990,75.0,True,True,False,bionic,6.0,,4532.0,1,,8.0,128.0,6.71,120,2,1.0,ios,12.0,12.0,0,,1284,2778,True,,456.09274650615345,10623.75,True,False
+894,vivo,Vivo Y55s 2023,21999,78.0,True,True,False,dimensity,8.0,2.2,5000.0,1,18.0,4.0,128.0,6.58,60,3,1.0,android,50.0,8.0,1,,1080,2408,True,17.6,401.07946472241093,5499.75,True,True
+895,lava,Lava Blaze NXT,8999,66.0,False,False,False,helio,8.0,2.3,5000.0,0,,4.0,64.0,6.5,60,3,1.0,android,13.0,8.0,1,256.0,720,1600,True,18.4,269.92876553183146,2249.75,False,True
+896,tecno,Tecno Camon 20 Premier,20999,79.0,True,True,False,dimensity,8.0,2.2,5000.0,1,33.0,6.0,128.0,6.83,120,3,1.0,android,50.0,16.0,0,,1080,2460,True,17.6,393.3577717816359,3499.8333333333335,True,True
+897,oppo,OPPO Reno 8 House of Dragon Edition,32990,84.0,True,True,False,dimensity,8.0,3.0,4500.0,1,80.0,8.0,128.0,6.43,90,3,1.0,android,50.0,32.0,0,,1080,2400,True,24.0,409.3010052776606,4123.75,True,True
+898,motorola,Motorola Moto E22s,9022,70.0,False,False,False,helio,8.0,2.3,5000.0,1,10.0,4.0,64.0,6.5,90,2,1.0,android,16.0,8.0,1,,720,1600,True,18.4,269.92876553183146,2255.5,True,True
+899,xiaomi,Xiaomi Redmi A1 Plus (3GB RAM + 32GB),8399,61.0,False,False,False,helio,4.0,2.0,5000.0,1,10.0,3.0,32.0,6.52,60,2,1.0,android,8.0,5.0,1,512.0,720,1600,True,8.0,269.1007631835743,2799.6666666666665,True,True
+900,infinix,Infinix Hot 20i,9999,64.0,False,False,False,helio,8.0,2.0,5000.0,0,,3.0,64.0,6.6,60,2,1.0,android,13.0,8.0,1,,720,1612,True,16.0,267.49801540590414,3333.0,False,True
+901,tecno,Tecno Spark 9 (3GB RAM + 64GB),8390,63.0,False,False,False,helio,8.0,2.3,5000.0,0,,3.0,64.0,6.6,90,2,1.0,android,13.0,8.0,1,256.0,720,1600,True,18.4,265.83893575104617,2796.6666666666665,False,True
+902,zte,ZTE Axon 30S,19999,82.0,True,True,False,snapdragon,8.0,3.2,4200.0,1,55.0,6.0,128.0,6.9,120,4,1.0,android,50.0,16.0,1,,1080,2460,True,25.6,389.3671856910976,3333.1666666666665,True,True
+903,honor,Honor X6,13999,71.0,False,False,False,helio,8.0,2.0,5000.0,1,10.0,4.0,64.0,6.5,60,3,1.0,android,50.0,5.0,1,,720,1600,True,16.0,269.92876553183146,3499.75,True,True
+904,xiaomi,Xiaomi Civi 2,29999,85.0,True,True,True,snapdragon,8.0,2.4,4500.0,1,67.0,8.0,128.0,6.55,120,3,2.0,android,50.0,32.0,0,,1080,2400,True,19.2,401.8023609061614,3749.875,True,True
+905,tcl,TCL Ion X,8990,60.0,False,False,False,helio,8.0,2.0,3000.0,1,10.0,3.0,32.0,6.0,60,1,1.0,android,13.0,5.0,1,,720,1440,True,16.0,268.32815729997475,2996.6666666666665,True,True
+906,samsung,Samsung Galaxy Z Fold 4 (12GB RAM + 1TB),163980,,True,True,False,snapdragon,8.0,3.2,4400.0,1,25.0,12.0,1024.0,7.6,120,3,2.0,android,50.0,10.0,0,,1812,2176,True,25.6,372.58734498086375,13665.0,True,False
+907,nothing,Nothing Phone 1 Lite,24990,80.0,True,True,False,snapdragon,8.0,2.5,5000.0,1,33.0,6.0,128.0,6.55,120,2,1.0,android,50.0,16.0,0,,1080,2400,True,20.0,401.8023609061614,4165.0,True,True
+908,motorola,Motorola Moto Edge X30 Pro,59990,,True,True,False,snapdragon,8.0,3.2,4450.0,1,125.0,8.0,128.0,6.67,144,3,1.0,android,200.0,60.0,0,,1080,2340,True,25.6,386.38797472110105,7498.75,True,True
+909,oneplus,OnePlus Ace Pro,47990,86.0,True,True,False,snapdragon,8.0,3.2,4800.0,1,150.0,12.0,256.0,6.7,120,3,1.0,android,50.0,16.0,0,,1080,2412,True,25.6,394.44076267485747,3999.1666666666665,True,True
+910,realme,Realme GT 2 Explorer Master Edition,40990,86.0,True,True,False,snapdragon,8.0,3.2,5000.0,1,100.0,8.0,128.0,6.7,120,3,1.0,android,50.0,16.0,0,,1080,2412,True,25.6,394.44076267485747,5123.75,True,True
+911,samsung,Samsung Galaxy M35,22999,74.0,False,True,False,,8.0,,6000.0,1,,8.0,128.0,6.5,60,3,1.0,android,64.0,32.0,1,1024.0,1080,2400,True,,404.89314829774725,2874.875,True,False
+912,samsung,Samsung Galaxy A05,12990,63.0,False,False,False,,8.0,,5000.0,1,18.0,4.0,64.0,6.5,60,2,1.0,android,48.0,5.0,1,1024.0,720,1560,True,,264.3290042451019,3247.5,True,False
+913,infinix,Infinix Note 12 Turbo,14999,79.0,False,False,False,helio,8.0,2.0,5000.0,1,33.0,8.0,128.0,6.7,60,3,1.0,android,50.0,16.0,1,512.0,2400,1080,True,16.0,392.8067856619936,1874.875,True,True
+914,poco,POCO F5 GT 5G,42999,86.0,True,True,True,dimensity,8.0,3.0,4500.0,1,150.0,8.0,128.0,6.67,120,3,1.0,android,64.0,20.0,0,,1080,2412,True,24.0,396.2148590587024,5374.875,True,True
+915,iqoo,iQOO Z8 5G,14999,78.0,True,False,False,snapdragon,8.0,2.2,5000.0,1,18.0,4.0,128.0,6.58,120,3,1.0,android,50.0,16.0,1,1024.0,1080,2412,True,17.6,401.6342112342774,3749.75,True,True
+916,vivo,Vivo Y55 4G,22990,83.0,False,False,False,snapdragon,8.0,2.4,5000.0,1,44.0,8.0,128.0,6.44,120,3,1.0,android,50.0,16.0,1,1024.0,1080,2400,True,19.2,408.66544471045916,2873.75,True,True
+917,vivo,Vivo X Fold 5G (12GB RAM + 512GB),118990,,True,True,False,snapdragon,8.0,3.0,4600.0,1,66.0,12.0,512.0,8.03,120,4,1.0,android,50.0,16.0,0,,1916,2160,True,24.0,359.56747090184024,9915.833333333334,True,True
+918,oppo,Oppo K10 Pro 5G,29990,81.0,True,False,False,snapdragon,8.0,2.84,5000.0,1,80.0,8.0,128.0,6.62,120,3,1.0,android,50.0,16.0,0,,1080,2400,True,22.72,397.5536954585132,3748.75,True,True
+919,tecno,Tecno Spark 8C,7399,62.0,False,False,False,unisoc,8.0,2.0,5000.0,0,,3.0,64.0,6.6,90,2,1.0,android,13.0,8.0,1,256.0,720,1612,True,16.0,267.49801540590414,2466.3333333333335,False,True
+920,iqoo,iQOO Z7 5G,17999,80.0,True,False,False,snapdragon,8.0,2.2,4200.0,1,55.0,8.0,128.0,6.67,120,3,1.0,android,50.0,16.0,0,,1080,2400,True,17.6,394.57353282389164,2249.875,True,True
+921,infinix,Infinix Note 11 (6GB RAM + 128GB),12799,77.0,False,False,False,helio,8.0,2.0,5000.0,1,33.0,6.0,128.0,6.7,60,3,1.0,android,50.0,16.0,1,,1080,2400,True,16.0,392.8067856619936,2133.1666666666665,True,True
+922,xiaomi,Xiaomi 11i HyperCharge 5G (8GB RAM + 128GB),26999,86.0,True,False,True,dimensity,8.0,2.5,4500.0,1,120.0,8.0,128.0,6.67,120,3,1.0,android,108.0,16.0,1,1024.0,2400,1080,True,20.0,394.57353282389164,3374.875,True,True
+923,samsung,Samsung Galaxy F42 5G (8GB RAM + 128GB),22999,82.0,True,False,False,dimensity,8.0,2.2,5000.0,1,15.0,8.0,128.0,6.6,90,3,1.0,android,64.0,8.0,1,1024.0,1080,2408,True,17.6,399.8640724050703,2874.875,True,True
+924,apple,Apple iPhone 13 Pro (1TB),147900,84.0,True,True,False,bionic,6.0,3.22,3095.0,1,,6.0,1024.0,6.1,120,3,1.0,ios,12.0,12.0,0,,1170,2532,True,19.32,457.2543463119592,24650.0,True,True
+925,nubia,Nubia Red Magic 6S 5G,44999,84.0,True,True,False,snapdragon,8.0,2.9,5050.0,1,30.0,8.0,128.0,6.8,165,3,1.0,android,64.0,8.0,0,,1080,2400,True,23.2,387.03021528461136,5624.875,True,True
+926,micromax,Micromax IN 2B (6GB RAM + 64GB),7790,68.0,False,False,False,unisoc,8.0,1.8,5000.0,0,,6.0,64.0,6.52,60,2,1.0,android,13.0,5.0,1,256.0,720,1600,True,14.4,269.1007631835743,1298.3333333333333,False,True
+927,nokia,Nokia X60 5G,39990,87.0,True,False,False,snapdragon,8.0,3.2,6000.0,1,33.0,6.0,128.0,6.51,144,4,1.0,other,200.0,16.0,1,,1080,2400,True,25.6,404.2711926167984,6665.0,True,True
+928,vivo,Vivo Y12a,9999,65.0,False,False,False,snapdragon,8.0,2.0,5000.0,0,,3.0,32.0,6.51,60,2,1.0,android,13.0,8.0,1,,720,1600,True,16.0,269.5141284111989,3333.0,False,True
+929,oppo,Oppo Reno 5A,22990,80.0,True,False,False,snapdragon,8.0,2.4,4000.0,1,18.0,6.0,128.0,6.5,90,4,1.0,android,64.0,16.0,1,1024.0,1080,2400,True,19.2,404.89314829774725,3831.6666666666665,True,True
+930,poco,Poco F3 GT,32999,79.0,True,False,True,dimensity,8.0,3.0,5065.0,1,67.0,6.0,128.0,6.67,120,3,1.0,android,64.0,16.0,0,,1080,2400,True,24.0,394.57353282389164,5499.833333333333,True,True
+931,honor,Honor 50,32990,85.0,True,True,False,snapdragon,8.0,2.4,4300.0,1,66.0,6.0,128.0,6.57,120,4,1.0,android,108.0,32.0,0,,1080,2340,True,19.2,392.2690702267494,5498.333333333333,True,True
+932,oppo,OPPO A54 (6GB RAM + 128GB),14999,74.0,False,False,False,helio,8.0,2.3,5000.0,1,,6.0,128.0,6.51,60,3,1.0,android,13.0,16.0,1,256.0,1600,720,True,18.4,269.5141284111989,2499.8333333333335,True,True
+933,realme,Realme 8i,12499,74.0,False,False,False,helio,8.0,2.05,5000.0,1,18.0,4.0,64.0,6.6,120,3,1.0,android,50.0,16.0,1,256.0,1080,2412,True,16.4,400.4171378669008,3124.75,True,True
+934,iqoo,iQOO 7 Legend,39990,84.0,True,True,False,snapdragon,8.0,2.84,4000.0,1,66.0,8.0,128.0,6.62,120,3,1.0,android,48.0,16.0,0,,1080,2400,True,22.72,397.5536954585132,4998.75,True,True
+935,realme,Realme C11 2021,6499,61.0,False,False,False,sc9863a,8.0,1.6,5000.0,0,,2.0,32.0,6.52,60,1,1.0,android,8.0,5.0,1,,720,1600,True,12.8,269.1007631835743,3249.5,False,True
+936,samsung,Samsung Galaxy A22,18499,76.0,False,False,False,helio,8.0,2.0,5000.0,1,15.0,6.0,128.0,6.4,60,4,1.0,android,48.0,13.0,1,1024.0,720,1600,True,16.0,274.14640249326635,3083.1666666666665,True,True
+937,realme,Realme GT 5G,30994,85.0,True,True,False,snapdragon,8.0,2.84,4500.0,1,65.0,8.0,128.0,6.43,120,3,1.0,android,64.0,16.0,0,,1080,2400,True,22.72,409.3010052776606,3874.25,True,True
+938,google,Google Pixel 5A,32999,78.0,True,True,False,snapdragon,8.0,2.4,4620.0,1,18.0,6.0,128.0,6.34,60,2,1.0,android,16.0,8.0,0,,1080,2400,True,19.2,415.11127191409423,5499.833333333333,True,True
+939,samsung,Samsung Galaxy F12,10499,73.0,False,False,False,exynos,8.0,2.0,6000.0,1,15.0,4.0,64.0,6.5,90,4,1.0,android,48.0,8.0,1,512.0,720,1600,True,16.0,269.92876553183146,2624.75,True,True
+940,samsung,Samsung Galaxy F41 (6GB RAM + 128GB),19999,82.0,False,False,False,exynos,8.0,2.3,6000.0,1,15.0,6.0,128.0,6.4,60,3,1.0,android,64.0,32.0,1,512.0,1080,2340,True,18.4,402.68871740464743,3333.1666666666665,True,True
+941,samsung,Samsung Galaxy A21s (6GB RAM + 128GB),17499,75.0,False,False,False,exynos,8.0,2.0,5000.0,0,,6.0,128.0,6.5,60,4,1.0,android,48.0,13.0,1,512.0,720,1600,True,16.0,269.92876553183146,2916.5,False,True
+942,xiaomi,Xiaomi Redmi 9A (6GB RAM + 128GB),10990,69.0,False,False,False,helio,8.0,2.0,5000.0,0,,6.0,128.0,6.53,60,1,1.0,android,13.0,5.0,1,512.0,720,1600,True,16.0,268.68866400565156,1831.6666666666667,False,True
+943,vivo,Vivo V20 SE,19000,82.0,False,False,False,snapdragon,8.0,2.0,4100.0,1,33.0,8.0,128.0,6.44,60,3,1.0,android,48.0,32.0,1,,1080,2400,True,16.0,408.66544471045916,2375.0,True,True
+944,oppo,OPPO A53 2020 (6GB RAM + 128GB),13990,70.0,False,False,False,snapdragon,8.0,1.8,5000.0,1,18.0,6.0,128.0,6.5,90,3,1.0,android,13.0,16.0,1,256.0,1600,720,True,14.4,269.92876553183146,2331.6666666666665,True,True
+945,realme,Realme Narzo 20,10499,72.0,False,False,False,helio,8.0,2.0,6000.0,1,18.0,4.0,64.0,6.5,60,3,1.0,android,48.0,8.0,1,256.0,720,1600,True,16.0,269.92876553183146,2624.75,True,True
+946,itel,itel Vision 1 (3GB RAM + 32GB),5890,,False,False,False,unisoc,8.0,1.6,4000.0,0,,3.0,32.0,6.09,60,2,1.0,android,8.0,5.0,1,128.0,1520,720,True,12.8,276.17466064536796,1963.3333333333333,False,True
+947,realme,Realme C11,6490,61.0,False,False,False,helio,8.0,2.3,5000.0,0,,2.0,32.0,6.5,60,2,1.0,android,13.0,5.0,1,256.0,720,1600,True,18.4,269.92876553183146,3245.0,False,True
+948,xiaomi,Xiaomi Mi 10 5G (8GB RAM + 256GB),54999,88.0,True,True,True,snapdragon,8.0,2.84,4780.0,1,30.0,8.0,256.0,6.67,90,4,1.0,android,108.0,20.0,0,,1080,2340,True,22.72,386.38797472110105,6874.875,True,True
+949,vivo,Vivo Y21 (2020),9990,65.0,False,False,False,snapdragon,8.0,1.8,5000.0,0,,4.0,64.0,6.5,60,2,1.0,android,13.0,13.0,1,256.0,720,1544,True,14.4,262.09605719137835,2497.5,False,True
+950,oneplus,OnePlus Z,24999,79.0,False,False,False,snapdragon,8.0,2.4,4300.0,1,30.0,8.0,128.0,6.55,90,3,1.0,android,64.0,16.0,0,,1080,2400,True,19.2,401.8023609061614,3124.875,True,True
+951,sharp,Sharp Aquos R5G,59990,88.0,False,True,False,snapdragon,8.0,2.84,3730.0,1,,12.0,256.0,6.5,60,3,1.0,android,48.0,16.0,1,1024.0,1440,3168,True,22.72,535.3718831377287,4999.166666666667,True,True
+952,huawei,Huawei Mate 30 RS Porsche Design,214990,,True,True,True,kirin,8.0,2.86,4500.0,1,,12.0,512.0,6.53,60,4,2.0,android,40.0,32.0,1,256.0,1176,2400,True,22.88,409.2855520929662,17915.833333333332,True,False
+953,samsung,Samsung Galaxy A11,9990,63.0,False,False,False,,8.0,1.8,4000.0,1,15.0,2.0,32.0,6.4,60,3,1.0,android,13.0,8.0,1,512.0,720,1560,True,14.4,268.4591449364316,4995.0,True,True
+954,realme,Realme C2,6999,,False,False,False,helio,8.0,2.0,4000.0,0,,2.0,16.0,6.1,60,2,1.0,android,13.0,5.0,1,256.0,1560,720,True,16.0,281.6620537037971,3499.5,False,True
+955,huawei,Huawei Mate X,169000,,True,True,True,kirin,8.0,2.86,4500.0,1,55.0,8.0,512.0,8.0,60,4,,,48.0,,0,,2200,2480,True,22.88,414.3971524998694,21125.0,True,False
+956,samsung,Samsung Galaxy A9 Pro (2019),39990,78.0,False,True,False,snapdragon,8.0,2.2,3400.0,1,,6.0,128.0,6.4,60,3,1.0,android,24.0,24.0,1,512.0,1080,2340,True,17.6,402.68871740464743,6665.0,True,True
+957,samsung,Samsung Galaxy A7 (2018),21490,70.0,False,False,False,exynos,8.0,2.2,3300.0,0,,4.0,64.0,6.0,60,3,1.0,android,24.0,24.0,1,512.0,2220,1080,True,17.6,411.46081222881963,5372.5,False,True
+958,vivo,Vivo Y55S,13490,,False,False,False,snapdragon,4.0,1.2,2730.0,0,,3.0,16.0,5.2,60,1,1.0,android,13.0,5.0,1,,720,1280,True,4.8,282.42399616439724,4496.666666666667,False,True
+959,poco,Poco C55,7999,70.0,False,False,False,helio,8.0,2.0,5000.0,0,,4.0,64.0,6.71,60,2,1.0,android,50.0,5.0,1,512.0,720,1650,True,16.0,268.2935890672578,1999.75,False,True
+960,blackview,Blackview BV5200 Pro,8990,67.0,True,True,False,helio,8.0,2.3,5180.0,1,10.0,4.0,64.0,6.1,60,2,1.0,android,13.0,8.0,1,,720,1560,True,18.4,281.6620537037971,2247.5,True,True
+961,honor,Honor X7a,13999,75.0,False,False,False,helio,8.0,2.3,5000.0,1,22.0,6.0,128.0,6.75,90,4,1.0,android,50.0,8.0,1,,720,1600,True,18.4,259.93140384546734,2333.1666666666665,True,True
+962,oppo,OPPO A58x,13990,72.0,True,False,False,dimensity,8.0,2.2,5000.0,1,10.0,6.0,128.0,6.56,90,2,1.0,android,13.0,8.0,1,1024.0,720,1612,True,17.6,269.1291008656963,2331.6666666666665,True,True
+963,doogee,Doogee S99,14999,84.0,False,True,False,helio,8.0,2.05,6000.0,1,33.0,8.0,128.0,6.3,60,3,1.0,android,108.0,32.0,1,1024.0,1080,2340,True,16.4,409.08060180789585,1874.875,True,True
+964,lava,Lava X3,6999,,False,False,False,helio,4.0,2.0,4000.0,0,,3.0,32.0,6.5,60,2,1.0,android,8.0,5.0,1,512.0,1600,720,True,8.0,269.92876553183146,2333.0,False,True
+965,motorola,Motorola Edge 40 Fusion,42990,87.0,True,True,False,snapdragon,8.0,3.2,4500.0,1,68.0,8.0,128.0,6.67,144,3,1.0,android,50.0,32.0,0,,1080,2400,True,25.6,394.57353282389164,5373.75,True,True
+966,ikall,iKall Z18,6799,61.0,False,False,False,,4.0,1.3,5000.0,0,,4.0,64.0,6.82,60,1,1.0,android,20.0,13.0,1,64.0,720,1560,True,5.2,251.92647032157802,1699.75,False,True
+967,oukitel,Oukitel WP9,25899,72.0,False,True,False,helio,8.0,2.0,8000.0,0,,6.0,128.0,5.86,60,3,1.0,android,16.0,8.0,1,,720,1520,True,16.0,287.01428043179027,4316.5,False,True
+968,xiaomi,Xiaomi 14,54999,89.0,True,True,True,snapdragon,8.0,3.2,5000.0,1,67.0,12.0,256.0,6.43,120,3,1.0,android,50.0,32.0,0,,1440,3200,True,25.6,545.7346737035473,4583.25,True,True
+969,motorola,Motorola ThinkPhone,49990,89.0,True,True,False,snapdragon,8.0,3.2,5000.0,1,68.0,8.0,128.0,6.6,144,3,2.0,android,50.0,32.0,0,,1080,2400,True,25.6,398.7584036265693,6248.75,True,True
+970,xiaomi,Xiaomi Civi 3,32990,86.0,True,True,True,dimensity,8.0,3.1,5000.0,1,80.0,8.0,256.0,6.7,120,3,2.0,android,64.0,32.0,0,,1080,2400,True,24.8,392.8067856619936,4123.75,True,True
+971,realme,Realme Narzo 50i Prime (4GB RAM + 64GB),8720,64.0,False,False,False,tiger,8.0,1.82,5000.0,1,10.0,4.0,64.0,6.5,60,1,1.0,android,8.0,5.0,1,1024.0,720,1600,True,14.56,269.92876553183146,2180.0,True,True
+972,oppo,Oppo Find X6,69990,89.0,True,True,False,snapdragon,8.0,3.2,4700.0,1,120.0,8.0,256.0,6.73,120,3,1.0,android,50.0,32.0,0,,1080,2400,True,25.6,391.0557895892061,8748.75,True,True
+973,itel,itel A23s,4787,,False,False,False,spreadtrum,4.0,1.4,3020.0,0,,2.0,32.0,5.0,60,1,,android,2.0,,0,,854,480,True,5.6,195.93019164998537,2393.5,False,True
+974,google,Google Pixel 8 Pro,70990,80.0,True,True,False,google,8.0,,5000.0,1,67.0,12.0,256.0,6.73,120,3,1.0,android,50.0,12.0,0,,1440,3120,True,,510.59094430703186,5915.833333333333,True,False
+975,vivo,Vivo X Fold 2,119990,,True,True,False,snapdragon,8.0,3.2,4800.0,1,66.0,12.0,256.0,8.03,120,3,1.0,android,50.0,32.0,0,,1916,2160,True,25.6,359.56747090184024,9999.166666666666,True,True
+976,motorola,Motorola Moto Edge S30 Pro,34990,83.0,True,False,False,snapdragon,8.0,3.0,5000.0,1,68.0,8.0,128.0,6.67,120,3,1.0,android,64.0,16.0,0,,1080,2460,True,24.0,402.79364037010095,4373.75,True,True
+977,honor,Honor X8 5G,14990,75.0,True,False,False,snapdragon,8.0,2.2,5000.0,1,22.0,6.0,128.0,6.5,60,3,1.0,android,48.0,8.0,1,1024.0,720,1600,True,17.6,269.92876553183146,2498.3333333333335,True,True
+978,poco,POCO X4 GT 5G (8GB RAM + 256GB),28990,85.0,True,True,True,dimensity,8.0,2.85,5080.0,1,67.0,8.0,256.0,6.6,144,3,1.0,android,64.0,16.0,0,,1080,2460,True,22.8,407.0656941316021,3623.75,True,True
+979,motorola,Motorola Moto G91 5G,19990,80.0,True,True,False,snapdragon,8.0,2.2,5000.0,1,,6.0,128.0,6.8,60,3,1.0,android,108.0,32.0,1,1024.0,1080,2400,True,17.6,387.03021528461136,3331.6666666666665,True,True
+980,samsung,Samsung Galaxy M52s 5G,24990,74.0,True,False,False,,8.0,,5000.0,1,,8.0,128.0,6.5,60,3,1.0,android,64.0,32.0,1,1024.0,1080,2400,True,,404.89314829774725,3123.75,True,False

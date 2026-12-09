@@ -1,0 +1,64 @@
+{
+  "cleaning": {
+    "rows_raw": 980,
+    "duplicate_rows_removed": 0,
+    "missing_before": {
+      "battery_capacity": 11,
+      "fast_charging": 211,
+      "internal_memory": 0,
+      "os": 14,
+      "price": 0,
+      "primary_camera_rear": 0,
+      "processor_brand": 20,
+      "ram_capacity": 0,
+      "rating": 101
+    },
+    "implausible_flags": {
+      "price": 0,
+      "battery_capacity": 0,
+      "ram_capacity": 0,
+      "internal_memory": 0,
+      "screen_size": 0,
+      "primary_camera_rear": 0
+    },
+    "rows_clean": 980,
+    "rows_mcda_candidates": 916,
+    "excluded_outside_scope": {
+      "price_above_limit": 10,
+      "battery_above_limit": 2
+    },
+    "excluded_missing_criteria": 52
+  },
+  "eda": {
+    "phones": 980,
+    "brands": 46,
+    "average_price_inr": 32521.0,
+    "median_price_inr": 19994.5,
+    "mcda_candidates": 916,
+    "share_5g": 0.56
+  },
+  "ahp_consistency_ratio": 0.0022,
+  "ahp_consistent": true,
+  "run_id": 1,
+  "figures": [
+    "reports\\figures\\price_distribution.png",
+    "reports\\figures\\brand_distribution.png",
+    "reports\\figures\\price_vs_cpu.png",
+    "reports\\figures\\price_by_ram.png",
+    "reports\\figures\\correlation.png"
+  ],
+  "integrity": {
+    "counts": {
+      "smartphones": 980,
+      "specifications": 980,
+      "mcda_runs": 1,
+      "criteria_weights": 6,
+      "mcda_results": 1832,
+      "user_preferences": 0,
+      "recommendation_results": 0
+    },
+    "foreign_key_violations": 0,
+    "phones_without_specifications": 0,
+    "healthy": true
+  }
+}

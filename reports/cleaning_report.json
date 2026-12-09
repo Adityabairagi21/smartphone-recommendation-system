@@ -1,0 +1,30 @@
+{
+  "rows_raw": 980,
+  "duplicate_rows_removed": 0,
+  "missing_before": {
+    "battery_capacity": 11,
+    "fast_charging": 211,
+    "internal_memory": 0,
+    "os": 14,
+    "price": 0,
+    "primary_camera_rear": 0,
+    "processor_brand": 20,
+    "ram_capacity": 0,
+    "rating": 101
+  },
+  "implausible_flags": {
+    "price": 0,
+    "battery_capacity": 0,
+    "ram_capacity": 0,
+    "internal_memory": 0,
+    "screen_size": 0,
+    "primary_camera_rear": 0
+  },
+  "rows_clean": 980,
+  "rows_mcda_candidates": 916,
+  "excluded_outside_scope": {
+    "price_above_limit": 10,
+    "battery_above_limit": 2
+  },
+  "excluded_missing_criteria": 52
+}

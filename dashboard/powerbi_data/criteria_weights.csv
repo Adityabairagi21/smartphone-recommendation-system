@@ -1,0 +1,7 @@
+criterion,kind,weight,source
+price,cost,0.32736065606308473,ahp
+cpu,benefit,0.18829447813782776,ahp
+battery,benefit,0.18829447813782776,ahp
+camera,benefit,0.09868346255375325,ahp
+ram,benefit,0.09868346255375325,ahp
+storage,benefit,0.09868346255375325,ahp
